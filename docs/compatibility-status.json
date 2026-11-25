@@ -1,6 +1,6 @@
-{
-  "asOf": "2026-11-17",
-  "scope": "Prepared, software tested, practical testing and Verified are separate evidence levels. Software tests do not emulate or certify hardware.",
+﻿{
+  "asOf": "2026-11-24",
+  "scope": "Prepared, software tested, practical testing and Verified are separate evidence levels. Software tests do not emulate or certify hardware. This catalogue includes compatibility evidence from FluJado candidate 0.9.0-beta.18.26.23. Check your released FluJado version for availability of each route. The commercial candidate remains an internal build.",
   "combinations": [
     {
       "profileId": "gspro-bluetees-rainmaker",
@@ -8,6 +8,16 @@
       "simulator": "GSPro",
       "connectors": [],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "documented-assisted",
+      "sources": [
+        "https://blueteesgolf.gorgias.help/en-US/is-the-rainmaker-launch-monitor-compatible-with-golf-simulator-software-like-gspro-or-e6-5086127"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -15,10 +25,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "awesomegolf-bushnell-lp",
@@ -26,6 +33,18 @@
       "simulator": "Awesome Golf",
       "connectors": [],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "documented-assisted",
+      "sources": [
+        "https://insights.awesome-golf.com/docs/reference/compatibility/launch-monitor/list",
+        "https://insights.awesome-golf.com/docs/guides/connection/bushnell-lp",
+        "https://insights.awesome-golf.com/docs/reference/licenses/with-launch-monitor"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -33,10 +52,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "gspro-foresight-launch-pro",
@@ -44,6 +60,17 @@
       "simulator": "GSPro",
       "connectors": [],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "documented-unverified",
+      "sources": [
+        "https://gsprogolf.com/foresight-bushnell.html",
+        "https://gspro.gitbook.io/gspro-knowledge-base/setup-and-installation/foresight-sports-and-bushnell-launch-pro-guide"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -51,10 +78,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "awesomegolf-bushnell-lpi",
@@ -62,6 +86,18 @@
       "simulator": "Awesome Golf",
       "connectors": [],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "documented-assisted",
+      "sources": [
+        "https://insights.awesome-golf.com/docs/reference/compatibility/launch-monitor/list",
+        "https://insights.awesome-golf.com/docs/guides/connection/bushnell-lpi",
+        "https://insights.awesome-golf.com/docs/reference/licenses/with-launch-monitor"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -69,10 +105,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "drills-bushnell-lpi-rela",
@@ -84,6 +117,17 @@
       "plugins": [
         "OtherForesightPlugin.dll"
       ],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "discord-confirmed",
+      "sources": [
+        "https://docs.rela.golf/rela/user-guide/",
+        "https://docs.rela.golf/rela/faq/"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -91,10 +135,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "muni-bushnell-lpi-rela",
@@ -106,6 +147,17 @@
       "plugins": [
         "OtherForesightPlugin.dll"
       ],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "rela-adapter-inferred",
+      "sources": [
+        "https://docs.rela.golf/rela/user-guide/",
+        "https://docs.rela.golf/rela/faq/"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -113,10 +165,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "drills-flightscope-gen2-rela",
@@ -126,6 +175,17 @@
         "rēlā"
       ],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "documented-bridge-combination",
+      "sources": [
+        "https://docs.rela.golf/rela/user-guide/",
+        "https://docs.rela.golf/rela/faq/"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -133,10 +193,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "muni-flightscope-gen2-rela",
@@ -146,6 +203,17 @@
         "rēlā"
       ],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "rela-adapter-inferred",
+      "sources": [
+        "https://docs.rela.golf/rela/user-guide/",
+        "https://docs.rela.golf/rela/faq/"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -153,10 +221,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "shotforge-flightscope-gen2",
@@ -166,6 +231,18 @@
         "rēlā"
       ],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "community",
+      "sources": [
+        "https://docs.rela.golf/rela/user-guide/",
+        "https://docs.rela.golf/rela/faq/#devices",
+        "https://docs.rela.golf/rela/installation/"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -173,10 +250,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "shotforge2-flightscope-gen2",
@@ -196,8 +270,17 @@
       ],
       "softwareTestDate": "2026-11-05",
       "practicallyTested": false,
+      "verified": false,
+      "status": "Not tested",
+      "implementationStatus": "Implemented",
       "practicalEvidence": "",
-      "verified": false
+      "verificationEvidence": "",
+      "sourceClassification": "prepared",
+      "sources": [
+        "https://docs.rela.golf/rela/user-guide/",
+        "https://docs.rela.golf/rela/faq/#devices",
+        "https://docs.rela.golf/rela/installation/"
+      ]
     },
     {
       "profileId": "shotforgeClassic-flightscope-gen2",
@@ -217,8 +300,17 @@
       ],
       "softwareTestDate": "2026-11-05",
       "practicallyTested": false,
+      "verified": false,
+      "status": "Not tested",
+      "implementationStatus": "Implemented",
       "practicalEvidence": "",
-      "verified": false
+      "verificationEvidence": "",
+      "sourceClassification": "prepared",
+      "sources": [
+        "https://docs.rela.golf/rela/user-guide/",
+        "https://docs.rela.golf/rela/faq/#devices",
+        "https://docs.rela.golf/rela/installation/"
+      ]
     },
     {
       "profileId": "awesomegolf-flightscope-mevo-gen2",
@@ -226,6 +318,18 @@
       "simulator": "Awesome Golf",
       "connectors": [],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "documented-assisted",
+      "sources": [
+        "https://insights.awesome-golf.com/docs/reference/compatibility/launch-monitor/list",
+        "https://insights.awesome-golf.com/docs/guides/connection/flightscope-mevo-gen2",
+        "https://insights.awesome-golf.com/docs/reference/licenses/with-launch-monitor"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -233,10 +337,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "gspro-flightscope-mevo-gen2",
@@ -244,6 +345,17 @@
       "simulator": "GSPro",
       "connectors": [],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "documented-unverified",
+      "sources": [
+        "https://gsprogolf.com/home/",
+        "https://gspro.gitbook.io/gspro-knowledge-base/setup-and-installation/flightscope-guide"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -251,10 +363,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "awesomegolf-flightscope-mevo-range",
@@ -262,6 +371,18 @@
       "simulator": "Awesome Golf",
       "connectors": [],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "documented-assisted",
+      "sources": [
+        "https://insights.awesome-golf.com/docs/reference/compatibility/launch-monitor/list",
+        "https://insights.awesome-golf.com/docs/guides/connection/flightscope-mevo-range",
+        "https://insights.awesome-golf.com/docs/reference/licenses/with-launch-monitor"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -269,10 +390,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "awesomegolf-flightscope-mevo-plus",
@@ -280,6 +398,18 @@
       "simulator": "Awesome Golf",
       "connectors": [],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "documented-assisted",
+      "sources": [
+        "https://insights.awesome-golf.com/docs/reference/compatibility/launch-monitor/list",
+        "https://insights.awesome-golf.com/docs/guides/connection/flightscope-mevo-plus",
+        "https://insights.awesome-golf.com/docs/reference/licenses/with-launch-monitor"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -287,10 +417,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "drills-mevo-plus-rela",
@@ -300,6 +427,17 @@
         "rēlā"
       ],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "documented-bridge-combination",
+      "sources": [
+        "https://docs.rela.golf/rela/user-guide/",
+        "https://docs.rela.golf/rela/faq/"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -307,10 +445,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "gspro-flightscope-mevo-plus",
@@ -318,6 +453,17 @@
       "simulator": "GSPro",
       "connectors": [],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "documented-unverified",
+      "sources": [
+        "https://gsprogolf.com/home/",
+        "https://gspro.gitbook.io/gspro-knowledge-base/setup-and-installation/flightscope-guide"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -325,10 +471,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "muni-mevo-plus-rela",
@@ -338,6 +481,17 @@
         "rēlā"
       ],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "rela-adapter-inferred",
+      "sources": [
+        "https://docs.rela.golf/rela/user-guide/",
+        "https://docs.rela.golf/rela/faq/"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -345,10 +499,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "shotforge-flightscope-mevo-plus",
@@ -358,6 +509,18 @@
         "rēlā"
       ],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "community",
+      "sources": [
+        "https://docs.rela.golf/rela/user-guide/",
+        "https://docs.rela.golf/rela/faq/#devices",
+        "https://docs.rela.golf/rela/installation/"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -365,10 +528,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "shotforge2-flightscope-mevo-plus",
@@ -388,8 +548,17 @@
       ],
       "softwareTestDate": "2026-11-05",
       "practicallyTested": false,
+      "verified": false,
+      "status": "Not tested",
+      "implementationStatus": "Implemented",
       "practicalEvidence": "",
-      "verified": false
+      "verificationEvidence": "",
+      "sourceClassification": "prepared",
+      "sources": [
+        "https://docs.rela.golf/rela/user-guide/",
+        "https://docs.rela.golf/rela/faq/#devices",
+        "https://docs.rela.golf/rela/installation/"
+      ]
     },
     {
       "profileId": "shotforgeClassic-flightscope-mevo-plus",
@@ -409,8 +578,17 @@
       ],
       "softwareTestDate": "2026-11-05",
       "practicallyTested": false,
+      "verified": false,
+      "status": "Not tested",
+      "implementationStatus": "Implemented",
       "practicalEvidence": "",
-      "verified": false
+      "verificationEvidence": "",
+      "sourceClassification": "prepared",
+      "sources": [
+        "https://docs.rela.golf/rela/user-guide/",
+        "https://docs.rela.golf/rela/faq/#devices",
+        "https://docs.rela.golf/rela/installation/"
+      ]
     },
     {
       "profileId": "infinite-tees-mevo-rela",
@@ -420,6 +598,18 @@
         "rēlā for Infinite Tees"
       ],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "documented-assisted",
+      "sources": [
+        "https://docs.rela.golf/rela/user-guide/",
+        "https://docs.rela.golf/rela/faq/",
+        "https://downloads.rela.golf/get/rela/windows-x64/beta"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -427,10 +617,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "awesomegolf-flightscope-range",
@@ -438,6 +625,18 @@
       "simulator": "Awesome Golf",
       "connectors": [],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "documented-assisted",
+      "sources": [
+        "https://insights.awesome-golf.com/docs/reference/compatibility/launch-monitor/list",
+        "https://insights.awesome-golf.com/docs/guides/connection/flightscope-x3",
+        "https://insights.awesome-golf.com/docs/reference/licenses/with-launch-monitor"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -445,10 +644,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "awesomegolf-flightscope-range-gen2",
@@ -456,6 +652,18 @@
       "simulator": "Awesome Golf",
       "connectors": [],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "documented-assisted",
+      "sources": [
+        "https://insights.awesome-golf.com/docs/reference/compatibility/launch-monitor/list",
+        "https://insights.awesome-golf.com/docs/guides/connection/flightscope-x3",
+        "https://insights.awesome-golf.com/docs/reference/licenses/with-launch-monitor"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -463,10 +671,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "awesomegolf-flightscope-x2",
@@ -474,6 +679,18 @@
       "simulator": "Awesome Golf",
       "connectors": [],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "documented-assisted",
+      "sources": [
+        "https://insights.awesome-golf.com/docs/reference/compatibility/launch-monitor/list",
+        "https://insights.awesome-golf.com/docs/guides/connection/flightscope-x2",
+        "https://insights.awesome-golf.com/docs/reference/licenses/with-launch-monitor"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -481,10 +698,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "drills-flightscope-x2-rela",
@@ -494,6 +708,17 @@
         "rēlā"
       ],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "documented-bridge-combination",
+      "sources": [
+        "https://docs.rela.golf/rela/user-guide/",
+        "https://docs.rela.golf/rela/faq/"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -501,10 +726,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "gspro-flightscope-x2",
@@ -512,6 +734,17 @@
       "simulator": "GSPro",
       "connectors": [],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "documented-unverified",
+      "sources": [
+        "https://gsprogolf.com/home/",
+        "https://gspro.gitbook.io/gspro-knowledge-base/setup-and-installation/flightscope-guide"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -519,10 +752,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "muni-flightscope-x2-rela",
@@ -532,6 +762,17 @@
         "rēlā"
       ],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "rela-adapter-inferred",
+      "sources": [
+        "https://docs.rela.golf/rela/user-guide/",
+        "https://docs.rela.golf/rela/faq/"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -539,10 +780,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "shotforge-flightscope-x2",
@@ -552,6 +790,18 @@
         "rēlā"
       ],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "community",
+      "sources": [
+        "https://docs.rela.golf/rela/user-guide/",
+        "https://docs.rela.golf/rela/faq/#devices",
+        "https://docs.rela.golf/rela/installation/"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -559,10 +809,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "shotforge2-flightscope-x2",
@@ -582,8 +829,17 @@
       ],
       "softwareTestDate": "2026-11-05",
       "practicallyTested": false,
+      "verified": false,
+      "status": "Not tested",
+      "implementationStatus": "Implemented",
       "practicalEvidence": "",
-      "verified": false
+      "verificationEvidence": "",
+      "sourceClassification": "prepared",
+      "sources": [
+        "https://docs.rela.golf/rela/user-guide/",
+        "https://docs.rela.golf/rela/faq/#devices",
+        "https://docs.rela.golf/rela/installation/"
+      ]
     },
     {
       "profileId": "shotforgeClassic-flightscope-x2",
@@ -603,8 +859,17 @@
       ],
       "softwareTestDate": "2026-11-05",
       "practicallyTested": false,
+      "verified": false,
+      "status": "Not tested",
+      "implementationStatus": "Implemented",
       "practicalEvidence": "",
-      "verified": false
+      "verificationEvidence": "",
+      "sourceClassification": "prepared",
+      "sources": [
+        "https://docs.rela.golf/rela/user-guide/",
+        "https://docs.rela.golf/rela/faq/#devices",
+        "https://docs.rela.golf/rela/installation/"
+      ]
     },
     {
       "profileId": "awesomegolf-flightscope-x2-elite",
@@ -612,6 +877,18 @@
       "simulator": "Awesome Golf",
       "connectors": [],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "documented-assisted",
+      "sources": [
+        "https://insights.awesome-golf.com/docs/reference/compatibility/launch-monitor/list",
+        "https://insights.awesome-golf.com/docs/guides/connection/flightscope-x2-elite",
+        "https://insights.awesome-golf.com/docs/reference/licenses/with-launch-monitor"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -619,10 +896,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "awesomegolf-flightscope-x3",
@@ -630,6 +904,18 @@
       "simulator": "Awesome Golf",
       "connectors": [],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "documented-assisted",
+      "sources": [
+        "https://insights.awesome-golf.com/docs/reference/compatibility/launch-monitor/list",
+        "https://insights.awesome-golf.com/docs/guides/connection/flightscope-x3",
+        "https://insights.awesome-golf.com/docs/reference/licenses/with-launch-monitor"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -637,10 +923,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "gspro-flightscope-x3",
@@ -648,6 +931,17 @@
       "simulator": "GSPro",
       "connectors": [],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "documented-unverified",
+      "sources": [
+        "https://gsprogolf.com/home/",
+        "https://gspro.gitbook.io/gspro-knowledge-base/setup-and-installation/flightscope-guide"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -655,10 +949,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "awesomegolf-flightscope-x3c",
@@ -666,6 +957,18 @@
       "simulator": "Awesome Golf",
       "connectors": [],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "documented-assisted",
+      "sources": [
+        "https://insights.awesome-golf.com/docs/reference/compatibility/launch-monitor/list",
+        "https://insights.awesome-golf.com/docs/guides/connection/flightscope-x3c",
+        "https://insights.awesome-golf.com/docs/reference/licenses/with-launch-monitor"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -673,10 +976,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "awesomegolf-flightscope-xi",
@@ -684,6 +984,18 @@
       "simulator": "Awesome Golf",
       "connectors": [],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "documented-assisted",
+      "sources": [
+        "https://insights.awesome-golf.com/docs/reference/compatibility/launch-monitor/list",
+        "https://insights.awesome-golf.com/docs/guides/connection/flightscope-xi",
+        "https://insights.awesome-golf.com/docs/reference/licenses/with-launch-monitor"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -691,10 +1003,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "drills-flightscope-xi-rela",
@@ -704,6 +1013,17 @@
         "rēlā"
       ],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "documented-bridge-combination",
+      "sources": [
+        "https://docs.rela.golf/rela/user-guide/",
+        "https://docs.rela.golf/rela/faq/"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -711,10 +1031,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "gspro-flightscope-xi",
@@ -722,6 +1039,17 @@
       "simulator": "GSPro",
       "connectors": [],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "documented-unverified",
+      "sources": [
+        "https://gsprogolf.com/home/",
+        "https://gspro.gitbook.io/gspro-knowledge-base/setup-and-installation/flightscope-guide"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -729,10 +1057,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "muni-flightscope-xi-rela",
@@ -742,6 +1067,17 @@
         "rēlā"
       ],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "rela-adapter-inferred",
+      "sources": [
+        "https://docs.rela.golf/rela/user-guide/",
+        "https://docs.rela.golf/rela/faq/"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -749,10 +1085,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "shotforge-flightscope-xi",
@@ -762,6 +1095,18 @@
         "rēlā"
       ],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "community",
+      "sources": [
+        "https://docs.rela.golf/rela/user-guide/",
+        "https://docs.rela.golf/rela/faq/#devices",
+        "https://docs.rela.golf/rela/installation/"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -769,10 +1114,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "shotforge2-flightscope-xi",
@@ -792,8 +1134,17 @@
       ],
       "softwareTestDate": "2026-11-05",
       "practicallyTested": false,
+      "verified": false,
+      "status": "Not tested",
+      "implementationStatus": "Implemented",
       "practicalEvidence": "",
-      "verified": false
+      "verificationEvidence": "",
+      "sourceClassification": "prepared",
+      "sources": [
+        "https://docs.rela.golf/rela/user-guide/",
+        "https://docs.rela.golf/rela/faq/#devices",
+        "https://docs.rela.golf/rela/installation/"
+      ]
     },
     {
       "profileId": "shotforgeClassic-flightscope-xi",
@@ -813,8 +1164,17 @@
       ],
       "softwareTestDate": "2026-11-05",
       "practicallyTested": false,
+      "verified": false,
+      "status": "Not tested",
+      "implementationStatus": "Implemented",
       "practicalEvidence": "",
-      "verified": false
+      "verificationEvidence": "",
+      "sourceClassification": "prepared",
+      "sources": [
+        "https://docs.rela.golf/rela/user-guide/",
+        "https://docs.rela.golf/rela/faq/#devices",
+        "https://docs.rela.golf/rela/installation/"
+      ]
     },
     {
       "profileId": "infinite-tees-flightscope-xi-x2-rela",
@@ -824,6 +1184,18 @@
         "rēlā for Infinite Tees"
       ],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "documented-assisted",
+      "sources": [
+        "https://docs.rela.golf/rela/user-guide/",
+        "https://docs.rela.golf/rela/faq/",
+        "https://downloads.rela.golf/get/rela/windows-x64/beta"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -831,10 +1203,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "awesomegolf-flightscope-xi-range",
@@ -842,6 +1211,18 @@
       "simulator": "Awesome Golf",
       "connectors": [],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "documented-assisted",
+      "sources": [
+        "https://insights.awesome-golf.com/docs/reference/compatibility/launch-monitor/list",
+        "https://insights.awesome-golf.com/docs/guides/connection/flightscope-x3",
+        "https://insights.awesome-golf.com/docs/reference/licenses/with-launch-monitor"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -849,10 +1230,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "awesomegolf-flightscope-xi-tour",
@@ -860,6 +1238,18 @@
       "simulator": "Awesome Golf",
       "connectors": [],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "documented-assisted",
+      "sources": [
+        "https://insights.awesome-golf.com/docs/reference/compatibility/launch-monitor/list",
+        "https://insights.awesome-golf.com/docs/guides/connection/flightscope-xi-tour",
+        "https://insights.awesome-golf.com/docs/reference/licenses/with-launch-monitor"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -867,10 +1257,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "awesomegolf-flightscope-xi-plus",
@@ -878,6 +1265,18 @@
       "simulator": "Awesome Golf",
       "connectors": [],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "documented-assisted",
+      "sources": [
+        "https://insights.awesome-golf.com/docs/reference/compatibility/launch-monitor/list",
+        "https://insights.awesome-golf.com/docs/guides/connection/flightscope-xi-plus",
+        "https://insights.awesome-golf.com/docs/reference/licenses/with-launch-monitor"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -885,10 +1284,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "awesomegolf-foresight-falcon",
@@ -896,6 +1292,18 @@
       "simulator": "Awesome Golf",
       "connectors": [],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "documented-assisted",
+      "sources": [
+        "https://insights.awesome-golf.com/docs/reference/compatibility/launch-monitor/list",
+        "https://insights.awesome-golf.com/docs/guides/connection/foresight-sports-falcon",
+        "https://insights.awesome-golf.com/docs/reference/licenses/with-launch-monitor"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -903,10 +1311,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "gspro-foresight-falcon",
@@ -914,6 +1319,17 @@
       "simulator": "GSPro",
       "connectors": [],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "documented-unverified",
+      "sources": [
+        "https://gsprogolf.com/foresight-bushnell.html",
+        "https://gspro.gitbook.io/gspro-knowledge-base/setup-and-installation/foresight-sports-and-bushnell-launch-pro-guide"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -921,10 +1337,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "drills-foresight-gc2-rela",
@@ -934,6 +1347,17 @@
         "rēlā"
       ],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "documented-bridge-combination",
+      "sources": [
+        "https://docs.rela.golf/rela/user-guide/",
+        "https://docs.rela.golf/rela/faq/"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -941,10 +1365,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "muni-foresight-gc2-rela",
@@ -954,6 +1375,17 @@
         "rēlā"
       ],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "rela-adapter-inferred",
+      "sources": [
+        "https://docs.rela.golf/rela/user-guide/",
+        "https://docs.rela.golf/rela/faq/"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -961,10 +1393,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "shotforge-foresight-gc2",
@@ -974,6 +1403,18 @@
         "rēlā"
       ],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "community",
+      "sources": [
+        "https://docs.rela.golf/rela/user-guide/",
+        "https://docs.rela.golf/rela/faq/#devices",
+        "https://docs.rela.golf/rela/installation/"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -981,10 +1422,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "shotforge2-foresight-gc2",
@@ -1004,8 +1442,17 @@
       ],
       "softwareTestDate": "2026-11-05",
       "practicallyTested": false,
+      "verified": false,
+      "status": "Not tested",
+      "implementationStatus": "Implemented",
       "practicalEvidence": "",
-      "verified": false
+      "verificationEvidence": "",
+      "sourceClassification": "prepared",
+      "sources": [
+        "https://docs.rela.golf/rela/user-guide/",
+        "https://docs.rela.golf/rela/faq/#devices",
+        "https://docs.rela.golf/rela/installation/"
+      ]
     },
     {
       "profileId": "shotforgeClassic-foresight-gc2",
@@ -1025,8 +1472,17 @@
       ],
       "softwareTestDate": "2026-11-05",
       "practicallyTested": false,
+      "verified": false,
+      "status": "Not tested",
+      "implementationStatus": "Implemented",
       "practicalEvidence": "",
-      "verified": false
+      "verificationEvidence": "",
+      "sourceClassification": "prepared",
+      "sources": [
+        "https://docs.rela.golf/rela/user-guide/",
+        "https://docs.rela.golf/rela/faq/#devices",
+        "https://docs.rela.golf/rela/installation/"
+      ]
     },
     {
       "profileId": "infinite-tees-foresight-gc2-rela",
@@ -1036,6 +1492,18 @@
         "rēlā for Infinite Tees"
       ],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "documented-assisted",
+      "sources": [
+        "https://docs.rela.golf/rela/user-guide/",
+        "https://docs.rela.golf/rela/faq/",
+        "https://downloads.rela.golf/get/rela/windows-x64/beta"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -1043,10 +1511,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "awesomegolf-foresight-gc3",
@@ -1054,6 +1519,18 @@
       "simulator": "Awesome Golf",
       "connectors": [],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "documented-assisted",
+      "sources": [
+        "https://insights.awesome-golf.com/docs/reference/compatibility/launch-monitor/list",
+        "https://insights.awesome-golf.com/docs/guides/connection/foresight-sports-gc3",
+        "https://insights.awesome-golf.com/docs/reference/licenses/with-launch-monitor"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -1061,10 +1538,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "gspro-foresight-gc3",
@@ -1072,6 +1546,17 @@
       "simulator": "GSPro",
       "connectors": [],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "documented-unverified",
+      "sources": [
+        "https://gsprogolf.com/foresight-bushnell.html",
+        "https://gspro.gitbook.io/gspro-knowledge-base/setup-and-installation/foresight-sports-and-bushnell-launch-pro-guide"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -1079,10 +1564,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "muni-foresight-gc3-rela",
@@ -1094,35 +1576,49 @@
       "plugins": [
         "OtherForesightPlugin.dll"
       ],
-      "flowPrepared": true,
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
       "practicallyTested": false,
-      "practicalEvidence": "",
       "verified": false,
+      "sourceClassification": "catalog-profile",
+      "sources": [],
+      "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
-        "Isolated required plug-in present/absent checks. Field test pending."
+        "Isolated required plug-in present/absent checks. Field test pending.",
+        "Evidence recorded in the November 17 inventory. The source does not give an execution date."
       ],
-      "softwareTestDate": null
+      "softwareTestDate": "2026-11-17",
+      "practicalEvidence": "",
+      "verificationEvidence": ""
     },
     {
       "profileId": "pureplay-foresight-gc3-rela",
       "launchMonitor": "Foresight GC3",
       "simulator": "PurePlay",
       "connectors": [
+        "PurePlay",
+        "PurePlay Launcher",
         "rēlā"
       ],
       "plugins": [
         "OtherForesightPlugin.dll"
       ],
-      "flowPrepared": true,
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
       "practicallyTested": false,
-      "practicalEvidence": "",
       "verified": false,
+      "sourceClassification": "catalog-profile",
+      "sources": [],
+      "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
-        "Isolated required plug-in present/absent checks. Field test pending."
+        "Isolated required plug-in present/absent checks. Field test pending.",
+        "Evidence recorded in the November 17 inventory. The source does not give an execution date."
       ],
-      "softwareTestDate": null
+      "softwareTestDate": "2026-11-17",
+      "practicalEvidence": "",
+      "verificationEvidence": ""
     },
     {
       "profileId": "awesomegolf-foresight-gc3s",
@@ -1130,6 +1626,18 @@
       "simulator": "Awesome Golf",
       "connectors": [],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "documented-assisted",
+      "sources": [
+        "https://insights.awesome-golf.com/docs/reference/compatibility/launch-monitor/list",
+        "https://insights.awesome-golf.com/docs/guides/connection/foresight-sports-gc3s",
+        "https://insights.awesome-golf.com/docs/reference/licenses/with-launch-monitor"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -1137,10 +1645,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "awesomegolf-foresight-gchawk",
@@ -1148,6 +1653,18 @@
       "simulator": "Awesome Golf",
       "connectors": [],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "documented-assisted",
+      "sources": [
+        "https://insights.awesome-golf.com/docs/reference/compatibility/launch-monitor/list",
+        "https://insights.awesome-golf.com/docs/guides/connection/foresight-sports-gchawk",
+        "https://insights.awesome-golf.com/docs/reference/licenses/with-launch-monitor"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -1155,10 +1672,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "gspro-foresight-gchawk",
@@ -1166,6 +1680,17 @@
       "simulator": "GSPro",
       "connectors": [],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "documented-unverified",
+      "sources": [
+        "https://gsprogolf.com/foresight-bushnell.html",
+        "https://gspro.gitbook.io/gspro-knowledge-base/setup-and-installation/foresight-sports-and-bushnell-launch-pro-guide"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -1173,10 +1698,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "awesomegolf-foresight-gcquad",
@@ -1184,6 +1706,18 @@
       "simulator": "Awesome Golf",
       "connectors": [],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "documented-assisted",
+      "sources": [
+        "https://insights.awesome-golf.com/docs/reference/compatibility/launch-monitor/list",
+        "https://insights.awesome-golf.com/docs/guides/connection/foresight-sports-gcquad",
+        "https://insights.awesome-golf.com/docs/reference/licenses/with-launch-monitor"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -1191,10 +1725,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "gspro-foresight-gcquad",
@@ -1202,6 +1733,17 @@
       "simulator": "GSPro",
       "connectors": [],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "documented-unverified",
+      "sources": [
+        "https://gsprogolf.com/foresight-bushnell.html",
+        "https://gspro.gitbook.io/gspro-knowledge-base/setup-and-installation/foresight-sports-and-bushnell-launch-pro-guide"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -1209,10 +1751,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "awesomegolf-foresight-quadmax",
@@ -1220,6 +1759,18 @@
       "simulator": "Awesome Golf",
       "connectors": [],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "documented-assisted",
+      "sources": [
+        "https://insights.awesome-golf.com/docs/reference/compatibility/launch-monitor/list",
+        "https://insights.awesome-golf.com/docs/guides/connection/foresight-sports-quadmax",
+        "https://insights.awesome-golf.com/docs/reference/licenses/with-launch-monitor"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -1227,10 +1778,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "gspro-foresight-quadmax",
@@ -1238,6 +1786,17 @@
       "simulator": "GSPro",
       "connectors": [],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "documented-unverified",
+      "sources": [
+        "https://gsprogolf.com/foresight-bushnell.html",
+        "https://gspro.gitbook.io/gspro-knowledge-base/setup-and-installation/foresight-sports-and-bushnell-launch-pro-guide"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -1245,10 +1804,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "drills-full-swing-kit-rela",
@@ -1258,6 +1814,17 @@
         "rēlā"
       ],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "documented-bridge-combination",
+      "sources": [
+        "https://docs.rela.golf/rela/user-guide/",
+        "https://docs.rela.golf/rela/faq/"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -1265,10 +1832,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "gspro-full-swing-kit",
@@ -1276,6 +1840,18 @@
       "simulator": "GSPro",
       "connectors": [],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "documented-unverified",
+      "sources": [
+        "https://gsprogolf.com/home/",
+        "https://kitsupport.fullswinggolf.com/hc/en-us/sections/1500002193721-Guides",
+        "https://manuals.plus/m/3bcec62dad851016fe1f67ab23634e732d948c27e834823441f1c4525effd787.pdf"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -1283,10 +1859,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "muni-full-swing-kit-rela",
@@ -1296,6 +1869,17 @@
         "rēlā"
       ],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "rela-adapter-inferred",
+      "sources": [
+        "https://docs.rela.golf/rela/user-guide/",
+        "https://docs.rela.golf/rela/faq/"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -1303,10 +1887,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "shotforge-full-swing-kit",
@@ -1316,6 +1897,18 @@
         "rēlā"
       ],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "community",
+      "sources": [
+        "https://docs.rela.golf/rela/user-guide/",
+        "https://docs.rela.golf/rela/faq/#devices",
+        "https://docs.rela.golf/rela/installation/"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -1323,10 +1916,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "shotforge2-full-swing-kit",
@@ -1346,8 +1936,17 @@
       ],
       "softwareTestDate": "2026-11-05",
       "practicallyTested": false,
+      "verified": false,
+      "status": "Not tested",
+      "implementationStatus": "Implemented",
       "practicalEvidence": "",
-      "verified": false
+      "verificationEvidence": "",
+      "sourceClassification": "prepared",
+      "sources": [
+        "https://docs.rela.golf/rela/user-guide/",
+        "https://docs.rela.golf/rela/faq/#devices",
+        "https://docs.rela.golf/rela/installation/"
+      ]
     },
     {
       "profileId": "shotforgeClassic-full-swing-kit",
@@ -1367,8 +1966,17 @@
       ],
       "softwareTestDate": "2026-11-05",
       "practicallyTested": false,
+      "verified": false,
+      "status": "Not tested",
+      "implementationStatus": "Implemented",
       "practicalEvidence": "",
-      "verified": false
+      "verificationEvidence": "",
+      "sourceClassification": "prepared",
+      "sources": [
+        "https://docs.rela.golf/rela/user-guide/",
+        "https://docs.rela.golf/rela/faq/#devices",
+        "https://docs.rela.golf/rela/installation/"
+      ]
     },
     {
       "profileId": "infinite-tees-full-swing-kit-rela",
@@ -1378,6 +1986,18 @@
         "rēlā for Infinite Tees"
       ],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "documented-assisted",
+      "sources": [
+        "https://docs.rela.golf/rela/user-guide/",
+        "https://docs.rela.golf/rela/faq/",
+        "https://downloads.rela.golf/get/rela/windows-x64/beta"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -1385,10 +2005,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "awesomegolf-garmin-r10",
@@ -1396,6 +2013,18 @@
       "simulator": "Awesome Golf",
       "connectors": [],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "documented-assisted",
+      "sources": [
+        "https://insights.awesome-golf.com/docs/reference/compatibility/launch-monitor/list",
+        "https://insights.awesome-golf.com/docs/guides/connection/garmin-approach-r10",
+        "https://insights.awesome-golf.com/docs/reference/licenses/with-launch-monitor"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -1403,10 +2032,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "gspro-garmin-r10",
@@ -1414,6 +2040,16 @@
       "simulator": "GSPro",
       "connectors": [],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "documented-unverified",
+      "sources": [
+        "https://gspro.gitbook.io/gspro-knowledge-base/setup-and-installation/garmin-approach-r10-connection-guide"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -1421,10 +2057,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "awesomegolf-garmin-r10-assistant",
@@ -1432,6 +2065,18 @@
       "simulator": "Awesome Golf",
       "connectors": [],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "documented-assisted",
+      "sources": [
+        "https://insights.awesome-golf.com/docs/reference/compatibility/launch-monitor/list",
+        "https://insights.awesome-golf.com/docs/guides/connection/garmin-approach-r10",
+        "https://insights.awesome-golf.com/docs/reference/licenses/with-launch-monitor"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -1439,10 +2084,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "awesomegolf-garmin-r50",
@@ -1450,6 +2092,18 @@
       "simulator": "Awesome Golf",
       "connectors": [],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "documented-assisted",
+      "sources": [
+        "https://insights.awesome-golf.com/docs/reference/compatibility/launch-monitor/list",
+        "https://insights.awesome-golf.com/docs/guides/connection/garmin-approach-r50",
+        "https://insights.awesome-golf.com/docs/reference/licenses/with-launch-monitor"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -1457,10 +2111,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "gspro-garmin-r50",
@@ -1468,6 +2119,16 @@
       "simulator": "GSPro",
       "connectors": [],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "documented-unverified",
+      "sources": [
+        "https://gspro.gitbook.io/gspro-knowledge-base/setup-and-installation/garmin-approach-r50-connection-guide"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -1475,10 +2136,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "drills-garmin-r10-rela",
@@ -1488,6 +2146,17 @@
         "rēlā"
       ],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "discord-confirmed",
+      "sources": [
+        "https://docs.rela.golf/rela/user-guide/",
+        "https://docs.rela.golf/rela/faq/"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -1495,10 +2164,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "muni-garmin-r10-rela",
@@ -1508,6 +2174,17 @@
         "rēlā"
       ],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "rela-adapter-inferred",
+      "sources": [
+        "https://docs.rela.golf/rela/user-guide/",
+        "https://docs.rela.golf/rela/faq/"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -1515,10 +2192,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "shotforge-garmin-r10",
@@ -1528,6 +2202,18 @@
         "rēlā"
       ],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "community",
+      "sources": [
+        "https://docs.rela.golf/rela/user-guide/",
+        "https://docs.rela.golf/rela/faq/#devices",
+        "https://docs.rela.golf/rela/installation/"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -1535,10 +2221,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "shotforge2-garmin-r10",
@@ -1558,8 +2241,17 @@
       ],
       "softwareTestDate": "2026-11-05",
       "practicallyTested": false,
+      "verified": false,
+      "status": "Not tested",
+      "implementationStatus": "Implemented",
       "practicalEvidence": "",
-      "verified": false
+      "verificationEvidence": "",
+      "sourceClassification": "prepared",
+      "sources": [
+        "https://docs.rela.golf/rela/user-guide/",
+        "https://docs.rela.golf/rela/faq/#devices",
+        "https://docs.rela.golf/rela/installation/"
+      ]
     },
     {
       "profileId": "shotforgeClassic-garmin-r10",
@@ -1579,8 +2271,17 @@
       ],
       "softwareTestDate": "2026-11-05",
       "practicallyTested": false,
+      "verified": false,
+      "status": "Not tested",
+      "implementationStatus": "Implemented",
       "practicalEvidence": "",
-      "verified": false
+      "verificationEvidence": "",
+      "sourceClassification": "prepared",
+      "sources": [
+        "https://docs.rela.golf/rela/user-guide/",
+        "https://docs.rela.golf/rela/faq/#devices",
+        "https://docs.rela.golf/rela/installation/"
+      ]
     },
     {
       "profileId": "infinite-tees-garmin-r10-rela",
@@ -1590,6 +2291,18 @@
         "rēlā for Infinite Tees"
       ],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "documented-assisted",
+      "sources": [
+        "https://docs.rela.golf/rela/user-guide/",
+        "https://docs.rela.golf/rela/faq/",
+        "https://downloads.rela.golf/get/rela/windows-x64/beta"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -1597,10 +2310,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "drills-golfjoy-rela",
@@ -1610,6 +2320,17 @@
         "rēlā"
       ],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "documented-bridge-combination",
+      "sources": [
+        "https://docs.rela.golf/rela/user-guide/",
+        "https://docs.rela.golf/rela/faq/"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -1617,10 +2338,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "muni-golfjoy-rela",
@@ -1630,6 +2348,17 @@
         "rēlā"
       ],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "rela-adapter-inferred",
+      "sources": [
+        "https://docs.rela.golf/rela/user-guide/",
+        "https://docs.rela.golf/rela/faq/"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -1637,10 +2366,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "gspro-golfjoy-gds-pro",
@@ -1648,6 +2374,18 @@
       "simulator": "GSPro",
       "connectors": [],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "documented-unverified",
+      "sources": [
+        "https://golfjoy.eu/golfjoy-launch-monitors-now-work-natively-with-gspro/",
+        "https://golfjoyca.com/pages/gspro-native-support-for-golfjoy-launch-monitors",
+        "https://gsprogolf.com/home/"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -1655,10 +2393,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "gspro-golfjoy-gr2",
@@ -1666,6 +2401,18 @@
       "simulator": "GSPro",
       "connectors": [],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "documented-unverified",
+      "sources": [
+        "https://golfjoy.eu/golfjoy-launch-monitors-now-work-natively-with-gspro/",
+        "https://golfjoyca.com/pages/gspro-native-support-for-golfjoy-launch-monitors",
+        "https://gsprogolf.com/home/"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -1673,10 +2420,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "gspro-golfjoy-gr3",
@@ -1684,6 +2428,18 @@
       "simulator": "GSPro",
       "connectors": [],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "documented-unverified",
+      "sources": [
+        "https://golfjoy.eu/golfjoy-launch-monitors-now-work-natively-with-gspro/",
+        "https://golfjoyca.com/pages/gspro-native-support-for-golfjoy-launch-monitors",
+        "https://gsprogolf.com/home/"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -1691,10 +2447,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "gspro-golfjoy-gr3-pro",
@@ -1702,6 +2455,18 @@
       "simulator": "GSPro",
       "connectors": [],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "documented-unverified",
+      "sources": [
+        "https://golfjoy.eu/golfjoy-launch-monitors-now-work-natively-with-gspro/",
+        "https://golfjoyca.com/pages/gspro-native-support-for-golfjoy-launch-monitors",
+        "https://gsprogolf.com/home/"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -1709,10 +2474,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "gspro-golfjoy-spica3",
@@ -1720,6 +2482,18 @@
       "simulator": "GSPro",
       "connectors": [],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "documented-unverified",
+      "sources": [
+        "https://golfjoy.eu/golfjoy-launch-monitors-now-work-natively-with-gspro/",
+        "https://golfjoyca.com/pages/gspro-native-support-for-golfjoy-launch-monitors",
+        "https://gsprogolf.com/home/"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -1727,10 +2501,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "shotforge-golfjoy-spica3",
@@ -1740,6 +2511,18 @@
         "rēlā"
       ],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "community",
+      "sources": [
+        "https://docs.rela.golf/rela/user-guide/",
+        "https://docs.rela.golf/rela/faq/#devices",
+        "https://docs.rela.golf/rela/installation/"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -1747,10 +2530,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "shotforge2-golfjoy-spica3",
@@ -1770,8 +2550,17 @@
       ],
       "softwareTestDate": "2026-11-05",
       "practicallyTested": false,
+      "verified": false,
+      "status": "Not tested",
+      "implementationStatus": "Implemented",
       "practicalEvidence": "",
-      "verified": false
+      "verificationEvidence": "",
+      "sourceClassification": "prepared",
+      "sources": [
+        "https://docs.rela.golf/rela/user-guide/",
+        "https://docs.rela.golf/rela/faq/#devices",
+        "https://docs.rela.golf/rela/installation/"
+      ]
     },
     {
       "profileId": "shotforgeClassic-golfjoy-spica3",
@@ -1791,8 +2580,17 @@
       ],
       "softwareTestDate": "2026-11-05",
       "practicallyTested": false,
+      "verified": false,
+      "status": "Not tested",
+      "implementationStatus": "Implemented",
       "practicalEvidence": "",
-      "verified": false
+      "verificationEvidence": "",
+      "sourceClassification": "prepared",
+      "sources": [
+        "https://docs.rela.golf/rela/user-guide/",
+        "https://docs.rela.golf/rela/faq/#devices",
+        "https://docs.rela.golf/rela/installation/"
+      ]
     },
     {
       "profileId": "gspro-golftrak",
@@ -1800,6 +2598,16 @@
       "simulator": "GSPro",
       "connectors": [],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "documented-unverified",
+      "sources": [
+        "https://help.golftrak.app/en-US/how-to-connect-to-gspro-5364306"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -1807,10 +2615,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "gspro-vtrack",
@@ -1820,6 +2625,16 @@
         "VTrackToolKit (LPGAgent)"
       ],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "documented-assisted",
+      "sources": [
+        "https://swingcraft.golf/vtrack-setup/"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -1827,10 +2642,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "shotforge-vtrack-bridge",
@@ -1841,6 +2653,17 @@
         "VTrack → ShotForge bridge"
       ],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "community-assisted",
+      "sources": [
+        "https://github.com/teuluseren/vtrack-shot-tracker/releases/tag/connector-v0.1.0-beta.1",
+        "https://github.com/teuluseren/vtrack-shot-tracker/blob/connector-v0.1.0-beta.1/shotforge_vtrack_connector/README.md"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -1848,10 +2671,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "shotforge2-vtrack-bridge",
@@ -1872,8 +2692,16 @@
       ],
       "softwareTestDate": "2026-11-05",
       "practicallyTested": false,
+      "verified": false,
+      "status": "Not tested",
+      "implementationStatus": "Implemented",
       "practicalEvidence": "",
-      "verified": false
+      "verificationEvidence": "",
+      "sourceClassification": "prepared",
+      "sources": [
+        "https://github.com/teuluseren/vtrack-shot-tracker/releases/tag/connector-v0.1.0-beta.1",
+        "https://github.com/teuluseren/vtrack-shot-tracker/blob/connector-v0.1.0-beta.1/shotforge_vtrack_connector/README.md"
+      ]
     },
     {
       "profileId": "shotforgeClassic-vtrack-bridge",
@@ -1894,8 +2722,16 @@
       ],
       "softwareTestDate": "2026-11-05",
       "practicallyTested": false,
+      "verified": false,
+      "status": "Not tested",
+      "implementationStatus": "Implemented",
       "practicalEvidence": "",
-      "verified": false
+      "verificationEvidence": "",
+      "sourceClassification": "prepared",
+      "sources": [
+        "https://github.com/teuluseren/vtrack-shot-tracker/releases/tag/connector-v0.1.0-beta.1",
+        "https://github.com/teuluseren/vtrack-shot-tracker/blob/connector-v0.1.0-beta.1/shotforge_vtrack_connector/README.md"
+      ]
     },
     {
       "profileId": "infinite-tees-vtrack-bridge",
@@ -1905,6 +2741,14 @@
         "Infinite Tees VTrack Bridge (untested)"
       ],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "ui-inspected-hardware-untested",
+      "sources": [],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -1912,10 +2756,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "infinite-tees-vtrack-auto",
@@ -1925,6 +2766,14 @@
         "Infinite Tees VTrack Bridge (untested)"
       ],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "experimental-ocr-hardware-untested",
+      "sources": [],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -1932,10 +2781,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "infinite-tees-nova-rela",
@@ -1945,6 +2791,18 @@
         "rēlā for Infinite Tees"
       ],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "documented-assisted",
+      "sources": [
+        "https://docs.rela.golf/rela/user-guide/",
+        "https://docs.rela.golf/rela/faq/",
+        "https://downloads.rela.golf/get/rela/windows-x64/beta"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -1952,10 +2810,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "gspro-nvisage-n1",
@@ -1965,6 +2820,16 @@
         "NVisage N-Connect"
       ],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "documented-assisted",
+      "sources": [
+        "https://nvisagetech.com/n1-launch-monitor-guide"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -1972,10 +2837,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "drills-nova-rela",
@@ -1985,6 +2847,17 @@
         "rēlā"
       ],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "documented-bridge-combination",
+      "sources": [
+        "https://docs.rela.golf/rela/user-guide/",
+        "https://docs.rela.golf/rela/faq/"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -1992,10 +2865,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "gspro-openlaunch-nova",
@@ -2005,6 +2875,17 @@
         "OpenLaunch NOVA Windows app"
       ],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "documented-assisted",
+      "sources": [
+        "https://openlaunch.io/pages/troubleshooting",
+        "https://openlaunch.io/pages/faq"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -2012,10 +2893,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "muni-nova-rela",
@@ -2025,6 +2903,17 @@
         "rēlā"
       ],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "rela-adapter-inferred",
+      "sources": [
+        "https://docs.rela.golf/rela/user-guide/",
+        "https://docs.rela.golf/rela/faq/"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -2032,28 +2921,28 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "awesomegolf-protee-labs",
       "launchMonitor": "ProTee VX",
       "simulator": "Awesome Golf",
-      "connectors": [
-        "ProTee Labs"
-      ],
+      "connectors": [],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Verified",
+      "practicallyTested": true,
+      "verified": true,
+      "sourceClassification": "catalog-profile",
+      "sources": [],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
         "Clean beta.18.25 MSI live VX workflow. Startup and the return to GSPro passed after the VX restart. The Remote direction retry delivered one tap."
       ],
       "softwareTestDate": "2026-11-17",
-      "practicallyTested": true,
       "practicalEvidence": "12 November: connection, ball detection, one user-confirmed shot and tile close passed. 16 November: the Hub automatically connected Awesome Golf via ProTee Labs and completed GSPro to Awesome Golf to GSPro without shots. Both simulators closed on switching and GSPro detected the ball after returning. 2026-11-17: Startup and the return to GSPro passed after the VX restart. The Remote direction retry delivered one tap. The release acceptance run used no shots.",
-      "verified": false
+      "verificationEvidence": "12 and 16 November: user-confirmed real VX shot, automatic Labs connection, ball detection, tile close and GSPro round trip."
     },
     {
       "profileId": "drills-protee-rela",
@@ -2065,6 +2954,14 @@
       "plugins": [
         "ProTeeVXPlugin.dll"
       ],
+      "implementationStatus": "Implemented",
+      "status": "Tested",
+      "practicallyTested": true,
+      "verified": false,
+      "practicalEvidence": "20 October 2026: Drills real shots and Drills > GSPro > Drills shots confirmed. 2026-11-17: Open Range loaded and the safe aim input was delivered. The release acceptance run used no shots.",
+      "verificationEvidence": "",
+      "sourceClassification": "catalog-profile",
+      "sources": [],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -2073,15 +2970,15 @@
         "Proposal preview and apply round-trip",
         "Clean beta.18.25 MSI live VX workflow. Open Range loaded and the safe aim input was delivered."
       ],
-      "softwareTestDate": "2026-11-17",
-      "practicallyTested": true,
-      "practicalEvidence": "20 October 2026: Drills real shots and Drills > GSPro > Drills shots confirmed. 2026-11-17: Open Range loaded and the safe aim input was delivered. The release acceptance run used no shots.",
-      "verified": false
+      "softwareTestDate": "2026-11-17"
     },
     {
       "profileId": "drills-protee-socket-relay",
-      "launchMonitor": "ProTee VX",
       "simulator": "Drills Golf Sim",
+      "status": "Verified",
+      "practicallyTested": true,
+      "verified": true,
+      "launchMonitor": "ProTee VX",
       "connectors": [
         "rēlā"
       ],
@@ -2090,20 +2987,41 @@
       ],
       "flowPrepared": true,
       "softwareTested": true,
+      "softwareTestDate": "2026-11-05",
       "softwareTestScope": [
         "Configuration validation",
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": true,
+      "practicalTestDate": "2026-11-01",
+      "practicalTestScope": [
+        {
+          "route": "drills-protee-socket-relay",
+          "startupWorkerSeconds": 23,
+          "shotsConfirmedByUser": 2,
+          "ballsAndDataCorrect": true
+        },
+        {
+          "route": "drills-protee-socket-relay",
+          "transition": "Web VX to desktop VX",
+          "startupWorkerSeconds": 39.8,
+          "shotsConfirmedByUser": 1,
+          "ballsAndDataCorrect": true
+        }
+      ],
+      "implementationStatus": "Implemented",
       "practicalEvidence": "1 November 2026: two desktop VX shots, desktop to Web VX (two shots) and Web to desktop VX (one shot) confirmed with balls and data through the isolated native Hub. Full managed Open Range tile-close passed after the background-exit fix: Drills and owned rela gone, shared Labs retained. 2 November 2026: induced live Labs/plugin restart recovery completed automatically and one subsequent real VX shot was confirmed with ball and data. Full Verified checklist remains pending.",
-      "verified": false
+      "verificationEvidence": "1–2 November: real VX shots with ball data, desktop-to-Web and back, owned cleanup and one successful shot after Labs relay recovery.",
+      "sourceClassification": "catalog-profile",
+      "sources": []
     },
     {
       "profileId": "drills-web-protee-rela",
-      "launchMonitor": "ProTee VX",
       "simulator": "Drills Web",
+      "status": "Verified",
+      "practicallyTested": true,
+      "verified": true,
+      "launchMonitor": "ProTee VX",
       "connectors": [
         "Drills Web Bridge",
         "Drills Web browser (separate profile)",
@@ -2114,32 +3032,52 @@
       ],
       "flowPrepared": true,
       "softwareTested": true,
+      "softwareTestDate": "2026-11-17",
       "softwareTestScope": [
         "Configuration validation",
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip",
         "Clean beta.18.25 MSI live VX workflow. The live startup and safe aim input passed. The operator separately reported a real shot in the web range."
       ],
-      "softwareTestDate": "2026-11-17",
-      "practicallyTested": true,
-      "practicalEvidence": "1 November 2026: desktop to Web VX two shots and Web to desktop VX one shot confirmed with balls and data. Web opened fullscreen on projector; dedicated browser, bridge and managed connector cleanup tested without shots. Login persisted. No new clean-install/reboot hardware checklist; Verified not granted. 2026-11-17: The live startup and safe aim input passed. The operator separately reported a real shot in the web range. The release acceptance run used no shots.",
-      "verified": false
+      "practicalTestDate": "2026-11-01",
+      "practicalTestScope": [
+        {
+          "route": "drills-web-protee-rela",
+          "transition": "desktop VX to Web VX",
+          "startupWorkerSeconds": 55.6,
+          "shotsConfirmedByUser": 2,
+          "ballsAndDataCorrect": true
+        }
+      ],
+      "implementationStatus": "Implemented",
+      "practicalEvidence": "1 November 2026: desktop to Web VX two shots and Web to desktop VX one shot confirmed with balls and data. Web opened fullscreen on projector; dedicated browser, bridge and managed connector cleanup tested without shots. Login persisted. No new clean-install/reboot hardware checklist; Verified not granted. 2026-11-17: The live startup and safe aim input passed. The operator separately reported a real shot in the web range. The release acceptance run used no shots. The owner subsequently reconfirmed real VX shot registration on this route. 24 November: the operator again confirmed real shots in Open Range after starting the VX tile from the internal 18.26.19 test Hub. The browser and bridge opened, but the Hub reported DeviceConnectionFailed at step 33 after 236 seconds. Shot delivery passed and full automatic startup acceptance remains open (internal session 20261124-154028-19bb88b8).",
+      "verificationEvidence": "1–2 November and 24 November: actual VX shots registered in the exact Drills Web Bridge workflow. Earlier tests documented start, desktop/Web switching and managed shutdown. The owner and release management approved Verified on the combined evidence; the Hub readiness timeout is a separate known limitation.",
+      "sourceClassification": "catalog-profile",
+      "sources": [],
+      "limitation": "The Hub can report a startup timeout even when Drills Web is playable. This behavior is separate from verified shot delivery."
     },
     {
       "profileId": "golfcore-protee-labs",
       "launchMonitor": "ProTee VX",
       "simulator": "GolfCore",
       "connectors": [
-        "ProTee Labs native"
+        "GolfCore"
       ],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "sourceClassification": "catalog-profile",
+      "sources": [
+        "https://csc.protee-united.com/hc/en-us/articles/10194104166684-ProTee-Labs-Changelog"
+      ],
       "flowPrepared": true,
       "softwareTested": false,
-      "softwareTestScope": null,
-      "softwareTestDate": null,
-      "practicallyTested": false,
-      "practicalEvidence": null,
-      "verified": false
+      "softwareTestScope": [],
+      "softwareTestDate": "",
+      "practicalEvidence": "",
+      "verificationEvidence": ""
     },
     {
       "profileId": "gspro-default",
@@ -2147,6 +3085,14 @@
       "simulator": "GSPro",
       "connectors": [],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Verified",
+      "practicallyTested": true,
+      "verified": true,
+      "practicalEvidence": "Operator confirmed ProTee VX to GSPro startup and software switching worked. Local development setup; closed-beta clean installation and reboot checklist pending. 2026-11-17: Started and returned to GSPro with the VX. Safe aim input was delivered. The release acceptance run used no shots.",
+      "verificationEvidence": "17 and 24 November: native VX route started, detected the ball and switched back successfully. On 24 November the operator confirmed real shots on this installed and tested route.",
+      "sourceClassification": "catalog-profile",
+      "sources": [],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -2155,10 +3101,7 @@
         "Proposal preview and apply round-trip",
         "Clean beta.18.25 MSI live VX workflow. Started and returned to GSPro with the VX. Safe aim input was delivered."
       ],
-      "softwareTestDate": "2026-11-17",
-      "practicallyTested": true,
-      "practicalEvidence": "Operator confirmed ProTee VX to GSPro startup and software switching worked. Local development setup; closed-beta clean installation and reboot checklist pending. 2026-11-17: Started and returned to GSPro with the VX. Safe aim input was delivered. The release acceptance run used no shots.",
-      "verified": false
+      "softwareTestDate": "2026-11-17"
     },
     {
       "profileId": "muni-protee-openconnect",
@@ -2166,17 +3109,22 @@
       "simulator": "Muni Golf Sim",
       "connectors": [],
       "plugins": [],
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
       "flowPrepared": true,
       "softwareTested": true,
+      "softwareTestDate": "2026-11-05",
       "softwareTestScope": [
         "Configuration validation",
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
+      "implementationStatus": "Implemented",
       "practicalEvidence": "",
-      "verified": false
+      "verificationEvidence": "",
+      "sourceClassification": "catalog-profile",
+      "sources": []
     },
     {
       "profileId": "muni-protee-rela",
@@ -2188,6 +3136,14 @@
       "plugins": [
         "ProTeeVXPlugin.dll"
       ],
+      "implementationStatus": "Implemented",
+      "status": "Verified",
+      "practicallyTested": true,
+      "verified": true,
+      "practicalEvidence": "20 October 2026: two VX shots in Muni and Muni > GSPro > Muni switching with real shots confirmed. Automatic startup passed after one initial Labs startup miss. 2026-11-17: The simulator launched on the projector and the safe aim input was delivered. The release acceptance run used no shots.",
+      "verificationEvidence": "20 October: two real VX shots and GSPro round trip. On 24 November the same rēlā Open Connect 9210 route became ready on Optoma and switched back to GSPro.",
+      "sourceClassification": "catalog-profile",
+      "sources": [],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -2196,10 +3152,7 @@
         "Proposal preview and apply round-trip",
         "Clean beta.18.25 MSI live VX workflow. The simulator launched on the projector and the safe aim input was delivered."
       ],
-      "softwareTestDate": "2026-11-17",
-      "practicallyTested": true,
-      "practicalEvidence": "20 October 2026: two VX shots in Muni and Muni > GSPro > Muni switching with real shots confirmed. Automatic startup passed after one initial Labs startup miss. 2026-11-17: The simulator launched on the projector and the safe aim input was delivered. The release acceptance run used no shots.",
-      "verified": false
+      "softwareTestDate": "2026-11-17"
     },
     {
       "profileId": "protee-default",
@@ -2207,6 +3160,14 @@
       "simulator": "ProTee Labs",
       "connectors": [],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Tested",
+      "practicallyTested": true,
+      "verified": false,
+      "practicalEvidence": "Operator confirmed the standalone ProTee tile and switching worked on the local simulator PC. 2026-11-17: PurePlay to ProTee Labs passed. The video-forward command was delivered. The release acceptance run used no shots.",
+      "verificationEvidence": "",
+      "sourceClassification": "catalog-profile",
+      "sources": [],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -2215,28 +3176,35 @@
         "Proposal preview and apply round-trip",
         "Clean beta.18.25 MSI live VX workflow. PurePlay to ProTee Labs passed. The video-forward command was delivered."
       ],
-      "softwareTestDate": "2026-11-17",
-      "practicallyTested": true,
-      "practicalEvidence": "Operator confirmed the standalone ProTee tile and switching worked on the local simulator PC. 2026-11-17: PurePlay to ProTee Labs passed. The video-forward command was delivered. The release acceptance run used no shots.",
-      "verified": false
+      "softwareTestDate": "2026-11-17"
     },
     {
       "profileId": "pureplay-protee-labs",
       "launchMonitor": "ProTee VX",
       "simulator": "PurePlay",
       "connectors": [
-        "ProTee Labs native"
+        "PurePlay",
+        "PurePlay Launcher"
       ],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Verified",
+      "practicallyTested": true,
+      "verified": true,
+      "sourceClassification": "catalog-profile",
+      "sources": [
+        "https://csc.protee-united.com/hc/en-us/articles/10194104166684-ProTee-Labs-Changelog",
+        "https://pureplaygolf.com/faq"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
         "Clean beta.18.25 MSI live VX workflow. The automatic VX flow and switch from PurePlay to ProTee Labs passed. Safe aim input was delivered."
       ],
       "softwareTestDate": "2026-11-17",
-      "practicallyTested": true,
       "practicalEvidence": "2026-11-17: The automatic VX flow and switch from PurePlay to ProTee Labs passed. Safe aim input was delivered. The release acceptance run used no shots.",
-      "verified": false
+      "verificationEvidence": "17 and 24 November: actual game and automatic Labs connection, GSPro round trip and game/launcher close. Operator confirms real VX shots. Manual window selection may occasionally be needed.",
+      "limitation": "PurePlay may occasionally lose focus after startup. Use Back to PurePlay in FluJado Remote or select the PurePlay window."
     },
     {
       "profileId": "shotforge-protee-rela",
@@ -2248,6 +3216,18 @@
       "plugins": [
         "ProTeeVXPlugin.dll"
       ],
+      "implementationStatus": "Implemented",
+      "status": "Tested",
+      "practicallyTested": true,
+      "verified": false,
+      "practicalEvidence": "26 October 2026: project owner confirms practical operation of the exact ProTee VX / rela / ShotForge route. This is not completion of the Verified hardware checklist.",
+      "verificationEvidence": "",
+      "sourceClassification": "community-assisted",
+      "sources": [
+        "ShotForge Discord #protee: eKsiSLe, 10–11 October 2026",
+        "https://docs.rela.golf/rela/user-guide/",
+        "https://gofile.io/d/wHAyzoy3"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -2255,10 +3235,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": true,
-      "practicalEvidence": "26 October 2026: project owner confirms practical operation of the exact ProTee VX / rela / ShotForge route. This is not completion of the Verified hardware checklist.",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "shotforge-default",
@@ -2269,6 +3246,14 @@
         "VX Connector"
       ],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Verified",
+      "practicallyTested": true,
+      "verified": true,
+      "practicalEvidence": "Operator tested a real shot and later confirmed ProTee VX switching worked. Readiness and connector restart fixes were tested locally; the earlier clean-install beta checklist was outside the recorded test.",
+      "verificationEvidence": "The owner confirmed real VX shots and successful switching on this ShotForge route. The recorded route uses ProTee Labs, VGPConnect and VX Connector. The versioned ShotForge Classic and 2.x alternatives are separate profiles.",
+      "sourceClassification": "catalog-profile",
+      "sources": [],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -2276,32 +3261,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": true,
-      "practicalEvidence": "Operator tested a real shot and later confirmed ProTee VX switching worked. Readiness and connector restart fixes were tested locally; clean-install beta checklist pending.",
-      "verified": false
-    },
-    {
-      "profileId": "shotforge2-protee-direct",
-      "launchMonitor": "ProTee VX",
-      "simulator": "ShotForge 2.x",
-      "connectors": [
-        "ProTee Labs",
-        "Official GSPro ProTee connector"
-      ],
-      "plugins": [],
-      "flowPrepared": true,
-      "softwareTested": true,
-      "softwareTestScope": [
-        "Configuration validation",
-        "Isolated settings preparation / restoration and conflicts",
-        "Exact ShotForge backend receiver and paired Labs TCP ownership",
-        "Clean beta.18.25 MSI live VX workflow. Classic to 2.x passed after the VX restart, with safe aim input delivered."
-      ],
-      "softwareTestDate": "2026-11-17",
-      "practicallyTested": true,
-      "practicalEvidence": "2026-11-17: Classic to 2.x passed after the VX restart, with safe aim input delivered. The release acceptance run used no shots.",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "shotforge2-protee-rela",
@@ -2323,8 +3283,48 @@
       ],
       "softwareTestDate": "2026-11-05",
       "practicallyTested": false,
+      "verified": false,
+      "status": "Not tested",
+      "implementationStatus": "Implemented",
       "practicalEvidence": "",
-      "verified": false
+      "verificationEvidence": "",
+      "sourceClassification": "prepared",
+      "sources": [
+        "ShotForge Discord #protee: eKsiSLe, 10–11 October 2026",
+        "https://docs.rela.golf/rela/user-guide/",
+        "https://gofile.io/d/wHAyzoy3"
+      ]
+    },
+    {
+      "profileId": "shotforge2-protee-direct",
+      "launchMonitor": "ProTee VX",
+      "simulator": "ShotForge 2.x",
+      "connectors": [
+        "ShotForge 2.x",
+        "VGPConnect"
+      ],
+      "plugins": [],
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Isolated settings preparation / restoration and conflicts",
+        "Exact ShotForge backend receiver and paired Labs TCP ownership",
+        "Clean beta.18.25 MSI live VX workflow. Classic to 2.x passed after the VX restart, with safe aim input delivered."
+      ],
+      "softwareTestDate": "2026-11-17",
+      "practicallyTested": true,
+      "verified": false,
+      "status": "Tested",
+      "implementationStatus": "Implemented",
+      "practicalEvidence": "2026-11-17: Classic to 2.x passed after the VX restart, with safe aim input delivered. The release acceptance run used no shots.",
+      "verificationEvidence": "",
+      "sourceClassification": "prepared",
+      "sources": [
+        "ShotForge Discord #protee: eKsiSLe, 10–11 October 2026",
+        "https://docs.rela.golf/rela/user-guide/",
+        "https://gofile.io/d/wHAyzoy3"
+      ]
     },
     {
       "profileId": "shotforge2-default",
@@ -2345,8 +3345,13 @@
       ],
       "softwareTestDate": "2026-11-05",
       "practicallyTested": false,
+      "verified": false,
+      "status": "Not tested",
+      "implementationStatus": "Implemented",
       "practicalEvidence": "",
-      "verified": false
+      "verificationEvidence": "",
+      "sourceClassification": "prepared",
+      "sources": []
     },
     {
       "profileId": "shotforgeClassic-protee-rela",
@@ -2369,8 +3374,17 @@
       ],
       "softwareTestDate": "2026-11-17",
       "practicallyTested": true,
+      "verified": false,
+      "status": "Tested",
+      "implementationStatus": "Implemented",
       "practicalEvidence": "2026-11-17: Classic started after switching. This profile has no Play shortcuts. The release acceptance run used no shots.",
-      "verified": false
+      "verificationEvidence": "",
+      "sourceClassification": "prepared",
+      "sources": [
+        "ShotForge Discord #protee: eKsiSLe, 10–11 October 2026",
+        "https://docs.rela.golf/rela/user-guide/",
+        "https://gofile.io/d/wHAyzoy3"
+      ]
     },
     {
       "profileId": "shotforgeClassic-default",
@@ -2391,8 +3405,13 @@
       ],
       "softwareTestDate": "2026-11-05",
       "practicallyTested": false,
+      "verified": false,
+      "status": "Not tested",
+      "implementationStatus": "Implemented",
       "practicalEvidence": "",
-      "verified": false
+      "verificationEvidence": "",
+      "sourceClassification": "prepared",
+      "sources": []
     },
     {
       "profileId": "infinite-tees-protee-vx",
@@ -2402,6 +3421,16 @@
         "VX Connector for Infinite Tees"
       ],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "documented-assisted",
+      "sources": [
+        "https://github.com/zonkey-acoustic/vx-connector"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -2409,10 +3438,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "infinite-tees-protee-rela",
@@ -2424,6 +3450,17 @@
       "plugins": [
         "ProTeeVXPlugin.dll"
       ],
+      "implementationStatus": "Implemented",
+      "status": "Verified",
+      "practicallyTested": true,
+      "verified": true,
+      "practicalEvidence": "2026-10-17: beta.14 assisted Hub workflow tested locally with ProTee VX, Infinite Tees Flat Range and a separate rela test installation. Device and simulator both reported Connected and Ready. A real shot appeared correctly in Infinite Tees, confirmed by the operator. Clean-install and reboot were outside this trial. 2026-10-17 beta.15 local startup/switch follow-up: automatic device/simulator connection without Continue, switching to the existing GSPro/ProTee VX route and back passed. No new real-shot test in this follow-up; no GSPro/Square Omni hardware claim.",
+      "verificationEvidence": "The 17 October beta.14 trial confirmed a real VX shot via rēlā and the ProTee VX plug-in. The beta.15 follow-up verified the automatic start/connection and GSPro round trip on that rēlā route. The owner reconfirmed physical shot registration.",
+      "sourceClassification": "practically-tested-local",
+      "sources": [
+        "https://docs.rela.golf/rela/user-guide/",
+        "https://github.com/eKsiSLe/rela-OtherLM"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -2432,9 +3469,7 @@
         "Proposal preview and apply round-trip"
       ],
       "softwareTestDate": "2026-11-05",
-      "practicallyTested": true,
-      "practicalEvidence": "2026-10-17: beta.14 assisted Hub workflow tested locally with ProTee VX, Infinite Tees Flat Range and a separate rela test installation. Device and simulator both reported Connected and Ready. A real shot appeared correctly in Infinite Tees, confirmed by the operator. Clean-install/reboot checklist not completed; this is practical testing, not universal certification. 2026-10-17 beta.15 local startup/switch follow-up: automatic device/simulator connection without Continue, switching to the existing GSPro/ProTee VX route and back passed. No new real-shot test in this follow-up; no GSPro/Square Omni hardware claim.",
-      "verified": false
+      "limitation": "The local Infinite Tees trial expired after the recorded tests. Verification describes the previously tested workflow."
     },
     {
       "profileId": "awesomegolf-rapsodo-mlm2pro",
@@ -2442,6 +3477,18 @@
       "simulator": "Awesome Golf",
       "connectors": [],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "documented-assisted",
+      "sources": [
+        "https://insights.awesome-golf.com/docs/reference/compatibility/launch-monitor/list",
+        "https://insights.awesome-golf.com/docs/guides/connection/rapsodo-mlm2pro",
+        "https://insights.awesome-golf.com/docs/reference/licenses/with-launch-monitor"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -2449,46 +3496,59 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "drills-mlm2pro-usb-rela",
       "launchMonitor": "Rapsodo MLM2PRO",
       "simulator": "Drills Golf Sim",
       "connectors": [
-        "rēlā"
+        "rēlā for Rapsodo MLM2PRO (USB)"
       ],
       "plugins": [
         "MLM2ProPlugin.dll"
       ],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "sourceClassification": "catalog-profile",
+      "sources": [
+        "https://docs.rela.golf/rela/user-guide/#other-lm-requirements-and-setup"
+      ],
       "flowPrepared": true,
       "softwareTested": false,
-      "softwareTestScope": null,
-      "softwareTestDate": null,
-      "practicallyTested": false,
-      "practicalEvidence": null,
-      "verified": false
+      "softwareTestScope": [],
+      "softwareTestDate": "",
+      "practicalEvidence": "",
+      "verificationEvidence": ""
     },
     {
       "profileId": "drillsWeb-mlm2pro-usb-rela",
       "launchMonitor": "Rapsodo MLM2PRO",
       "simulator": "Drills Web",
       "connectors": [
-        "rēlā"
+        "Drills Web Bridge",
+        "Drills Web browser (separate profile)",
+        "rēlā for Rapsodo MLM2PRO (USB)"
       ],
       "plugins": [
         "MLM2ProPlugin.dll"
       ],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "sourceClassification": "catalog-profile",
+      "sources": [
+        "https://docs.rela.golf/rela/user-guide/#other-lm-requirements-and-setup"
+      ],
       "flowPrepared": true,
       "softwareTested": false,
-      "softwareTestScope": null,
-      "softwareTestDate": null,
-      "practicallyTested": false,
-      "practicalEvidence": null,
-      "verified": false
+      "softwareTestScope": [],
+      "softwareTestDate": "",
+      "practicalEvidence": "",
+      "verificationEvidence": ""
     },
     {
       "profileId": "gspro-rapsodo-mlm2pro",
@@ -2496,6 +3556,17 @@
       "simulator": "GSPro",
       "connectors": [],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "documented-unverified",
+      "sources": [
+        "https://gspro.gitbook.io/gspro-knowledge-base/setup-and-installation/rapsodo-mlm2pro-connection-guide",
+        "https://gsprogolf.com/home/"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -2503,64 +3574,83 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "infiniteTees-mlm2pro-usb-rela",
       "launchMonitor": "Rapsodo MLM2PRO",
       "simulator": "Infinite Tees",
       "connectors": [
-        "rēlā"
+        "rēlā for Rapsodo MLM2PRO (USB)"
       ],
       "plugins": [
         "MLM2ProPlugin.dll"
       ],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "sourceClassification": "catalog-profile",
+      "sources": [
+        "https://docs.rela.golf/rela/user-guide/#other-lm-requirements-and-setup"
+      ],
       "flowPrepared": true,
       "softwareTested": false,
-      "softwareTestScope": null,
-      "softwareTestDate": null,
-      "practicallyTested": false,
-      "practicalEvidence": null,
-      "verified": false
+      "softwareTestScope": [],
+      "softwareTestDate": "",
+      "practicalEvidence": "",
+      "verificationEvidence": ""
     },
     {
       "profileId": "muni-mlm2pro-usb-rela",
       "launchMonitor": "Rapsodo MLM2PRO",
       "simulator": "Muni Golf Sim",
       "connectors": [
-        "rēlā"
+        "rēlā for Rapsodo MLM2PRO (USB)"
       ],
       "plugins": [
         "MLM2ProPlugin.dll"
       ],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "sourceClassification": "catalog-profile",
+      "sources": [
+        "https://docs.rela.golf/rela/user-guide/#other-lm-requirements-and-setup",
+        "https://munigolfsim.com/"
+      ],
       "flowPrepared": true,
       "softwareTested": false,
-      "softwareTestScope": null,
-      "softwareTestDate": null,
-      "practicallyTested": false,
-      "practicalEvidence": null,
-      "verified": false
+      "softwareTestScope": [],
+      "softwareTestDate": "",
+      "practicalEvidence": "",
+      "verificationEvidence": ""
     },
     {
       "profileId": "shotforge-mlm2pro-usb-rela",
       "launchMonitor": "Rapsodo MLM2PRO",
       "simulator": "ShotForge",
       "connectors": [
-        "rēlā"
+        "rēlā for Rapsodo MLM2PRO (USB)"
       ],
       "plugins": [
         "MLM2ProPlugin.dll"
       ],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "sourceClassification": "catalog-profile",
+      "sources": [
+        "https://docs.rela.golf/rela/user-guide/#other-lm-requirements-and-setup"
+      ],
       "flowPrepared": true,
       "softwareTested": false,
-      "softwareTestScope": null,
-      "softwareTestDate": null,
-      "practicallyTested": false,
-      "practicalEvidence": null,
-      "verified": false
+      "softwareTestScope": [],
+      "softwareTestDate": "",
+      "practicalEvidence": "",
+      "verificationEvidence": ""
     },
     {
       "profileId": "shotforge-rapsodo-mlm2pro",
@@ -2572,6 +3662,16 @@
       "plugins": [
         "MLM2ProPlugin.dll"
       ],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "community",
+      "sources": [
+        "https://gofile.io/d/wHAyzoy3"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -2579,28 +3679,33 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "shotforge2-mlm2pro-usb-rela",
       "launchMonitor": "Rapsodo MLM2PRO",
       "simulator": "ShotForge 2.x",
       "connectors": [
-        "rēlā"
+        "ShotForge 2.x",
+        "rēlā for Rapsodo MLM2PRO (USB)"
       ],
       "plugins": [
         "MLM2ProPlugin.dll"
       ],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "sourceClassification": "catalog-profile",
+      "sources": [
+        "https://docs.rela.golf/rela/user-guide/#other-lm-requirements-and-setup"
+      ],
       "flowPrepared": true,
       "softwareTested": false,
-      "softwareTestScope": null,
-      "softwareTestDate": null,
-      "practicallyTested": false,
-      "practicalEvidence": null,
-      "verified": false
+      "softwareTestScope": [],
+      "softwareTestDate": "",
+      "practicalEvidence": "",
+      "verificationEvidence": ""
     },
     {
       "profileId": "shotforge2-rapsodo-mlm2pro",
@@ -2622,26 +3727,41 @@
       ],
       "softwareTestDate": "2026-11-05",
       "practicallyTested": false,
+      "verified": false,
+      "status": "Not tested",
+      "implementationStatus": "Implemented",
       "practicalEvidence": "",
-      "verified": false
+      "verificationEvidence": "",
+      "sourceClassification": "prepared",
+      "sources": [
+        "https://gofile.io/d/wHAyzoy3"
+      ]
     },
     {
       "profileId": "shotforgeClassic-mlm2pro-usb-rela",
       "launchMonitor": "Rapsodo MLM2PRO",
       "simulator": "ShotForge Classic",
       "connectors": [
-        "rēlā"
+        "ShotForge Classic",
+        "rēlā for Rapsodo MLM2PRO (USB)"
       ],
       "plugins": [
         "MLM2ProPlugin.dll"
       ],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "sourceClassification": "catalog-profile",
+      "sources": [
+        "https://docs.rela.golf/rela/user-guide/#other-lm-requirements-and-setup"
+      ],
       "flowPrepared": true,
       "softwareTested": false,
-      "softwareTestScope": null,
-      "softwareTestDate": null,
-      "practicallyTested": false,
-      "practicalEvidence": null,
-      "verified": false
+      "softwareTestScope": [],
+      "softwareTestDate": "",
+      "practicalEvidence": "",
+      "verificationEvidence": ""
     },
     {
       "profileId": "shotforgeClassic-rapsodo-mlm2pro",
@@ -2663,8 +3783,42 @@
       ],
       "softwareTestDate": "2026-11-05",
       "practicallyTested": false,
+      "verified": false,
+      "status": "Not tested",
+      "implementationStatus": "Implemented",
       "practicalEvidence": "",
-      "verified": false
+      "verificationEvidence": "",
+      "sourceClassification": "prepared",
+      "sources": [
+        "https://gofile.io/d/wHAyzoy3"
+      ]
+    },
+    {
+      "profileId": "awesomegolf-rapsodo-mlm2pro-assistant",
+      "launchMonitor": "Rapsodo MLM2PRO via Assistant",
+      "simulator": "Awesome Golf",
+      "connectors": [],
+      "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "documented-assisted",
+      "sources": [
+        "https://insights.awesome-golf.com/docs/reference/compatibility/launch-monitor/list",
+        "https://insights.awesome-golf.com/docs/guides/connection/rapsodo-mlm2pro",
+        "https://insights.awesome-golf.com/docs/reference/licenses/with-launch-monitor"
+      ],
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "ChatGPT context export and request import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "infinite-tees-mlm2pro-bluetooth",
@@ -2674,6 +3828,17 @@
         "MLM2PRO Bluetooth connector for Infinite Tees"
       ],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "documented-assisted",
+      "sources": [
+        "https://github.com/Duwaynef/MLM2PRO-BT-APP",
+        "https://github.com/Duwaynef/MLM2PRO-BT-APP/releases"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -2681,28 +3846,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
-    },
-    {
-      "profileId": "awesomegolf-rapsodo-mlm2pro-assistant",
-      "launchMonitor": "Rapsodo MLM2PRO via Assistant",
-      "simulator": "Awesome Golf",
-      "connectors": [],
-      "plugins": [],
-      "flowPrepared": true,
-      "softwareTested": true,
-      "softwareTestScope": [
-        "Configuration validation",
-        "ChatGPT context export and request import",
-        "Proposal preview and apply round-trip"
-      ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "awesomegolf-rapsodo-mlm2xpro",
@@ -2710,33 +3854,21 @@
       "simulator": "Awesome Golf",
       "connectors": [],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "sourceClassification": "documented-assisted",
+      "sources": [
+        "https://insights.awesome-golf.com/docs/guides/connection/rapsodo-mlm2xpro",
+        "https://insights.awesome-golf.com/docs/reference/licenses/with-launch-monitor"
+      ],
       "flowPrepared": true,
       "softwareTested": false,
-      "softwareTestScope": null,
-      "softwareTestDate": null,
-      "practicallyTested": false,
-      "practicalEvidence": null,
-      "verified": false
-    },
-    {
-      "profileId": "infinite-tees-skytrak-rela",
-      "launchMonitor": "SkyTrak — assisted beta",
-      "simulator": "Infinite Tees",
-      "connectors": [
-        "rēlā for Infinite Tees"
-      ],
-      "plugins": [],
-      "flowPrepared": true,
-      "softwareTested": true,
-      "softwareTestScope": [
-        "Configuration validation",
-        "ChatGPT context export and request import",
-        "Proposal preview and apply round-trip"
-      ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
+      "softwareTestScope": [],
+      "softwareTestDate": "",
       "practicalEvidence": "",
-      "verified": false
+      "verificationEvidence": ""
     },
     {
       "profileId": "gspro-skytrak-plus",
@@ -2746,6 +3878,17 @@
         "SkyTrak with OpenSkyPlus2"
       ],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "community-assisted",
+      "sources": [
+        "https://openskyplus2.github.io/OpenSkyPlus2/README-OpenSkyPlus2.html",
+        "https://openskyplus2.github.io/OpenSkyPlus2/FAQs-OpenSkyPlus2.html"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -2753,10 +3896,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "drills-skytrak-max-rela",
@@ -2766,6 +3906,17 @@
         "rēlā"
       ],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "discord-confirmed",
+      "sources": [
+        "https://docs.rela.golf/rela/user-guide/",
+        "https://docs.rela.golf/rela/faq/"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -2773,30 +3924,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
-    },
-    {
-      "profileId": "muni-skytrak-max-rela",
-      "launchMonitor": "SkyTrak Max",
-      "simulator": "Muni Golf Sim",
-      "connectors": [
-        "rēlā"
-      ],
-      "plugins": [],
-      "flowPrepared": true,
-      "softwareTested": true,
-      "softwareTestScope": [
-        "Configuration validation",
-        "ChatGPT context export and request import",
-        "Proposal preview and apply round-trip"
-      ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "gspro-skytrak-max",
@@ -2806,6 +3934,17 @@
         "SkyTrak with OpenSkyPlus2"
       ],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "community-assisted",
+      "sources": [
+        "https://openskyplus2.github.io/OpenSkyPlus2/README-OpenSkyPlus2.html",
+        "https://openskyplus2.github.io/OpenSkyPlus2/FAQs-OpenSkyPlus2.html"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -2813,10 +3952,35 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
+      "softwareTestDate": "2026-11-05"
+    },
+    {
+      "profileId": "muni-skytrak-max-rela",
+      "launchMonitor": "SkyTrak Max",
+      "simulator": "Muni Golf Sim",
+      "connectors": [
+        "rēlā"
+      ],
+      "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
       "practicallyTested": false,
+      "verified": false,
       "practicalEvidence": "",
-      "verified": false
+      "verificationEvidence": "",
+      "sourceClassification": "rela-adapter-inferred",
+      "sources": [
+        "https://docs.rela.golf/rela/user-guide/",
+        "https://docs.rela.golf/rela/faq/"
+      ],
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "ChatGPT context export and request import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "drills-skytrak-og-rela",
@@ -2826,6 +3990,17 @@
         "rēlā"
       ],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "discord-confirmed",
+      "sources": [
+        "https://docs.rela.golf/rela/user-guide/",
+        "https://docs.rela.golf/rela/faq/"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -2833,10 +4008,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "gspro-skytrak-og",
@@ -2846,6 +4018,17 @@
         "SkyTrak with OpenSkyPlus2"
       ],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "community-assisted",
+      "sources": [
+        "https://openskyplus2.github.io/OpenSkyPlus2/README-OpenSkyPlus2.html",
+        "https://openskyplus2.github.io/OpenSkyPlus2/FAQs-OpenSkyPlus2.html"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -2853,10 +4036,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "muni-skytrak-og-rela",
@@ -2866,6 +4046,17 @@
         "rēlā"
       ],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "rela-adapter-inferred",
+      "sources": [
+        "https://docs.rela.golf/rela/user-guide/",
+        "https://docs.rela.golf/rela/faq/"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -2873,10 +4064,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "shotforge-skytrak-og",
@@ -2886,6 +4074,18 @@
         "rēlā"
       ],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "community",
+      "sources": [
+        "https://docs.rela.golf/rela/user-guide/",
+        "https://docs.rela.golf/rela/faq/#devices",
+        "https://docs.rela.golf/rela/installation/"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -2893,10 +4093,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "shotforge2-skytrak-og",
@@ -2916,8 +4113,17 @@
       ],
       "softwareTestDate": "2026-11-05",
       "practicallyTested": false,
+      "verified": false,
+      "status": "Not tested",
+      "implementationStatus": "Implemented",
       "practicalEvidence": "",
-      "verified": false
+      "verificationEvidence": "",
+      "sourceClassification": "prepared",
+      "sources": [
+        "https://docs.rela.golf/rela/user-guide/",
+        "https://docs.rela.golf/rela/faq/#devices",
+        "https://docs.rela.golf/rela/installation/"
+      ]
     },
     {
       "profileId": "shotforgeClassic-skytrak-og",
@@ -2937,8 +4143,46 @@
       ],
       "softwareTestDate": "2026-11-05",
       "practicallyTested": false,
+      "verified": false,
+      "status": "Not tested",
+      "implementationStatus": "Implemented",
       "practicalEvidence": "",
-      "verified": false
+      "verificationEvidence": "",
+      "sourceClassification": "prepared",
+      "sources": [
+        "https://docs.rela.golf/rela/user-guide/",
+        "https://docs.rela.golf/rela/faq/#devices",
+        "https://docs.rela.golf/rela/installation/"
+      ]
+    },
+    {
+      "profileId": "infinite-tees-skytrak-rela",
+      "launchMonitor": "SkyTrak — assisted beta",
+      "simulator": "Infinite Tees",
+      "connectors": [
+        "rēlā for Infinite Tees"
+      ],
+      "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "documented-assisted",
+      "sources": [
+        "https://docs.rela.golf/rela/user-guide/",
+        "https://docs.rela.golf/rela/faq/",
+        "https://downloads.rela.golf/get/rela/windows-x64/beta"
+      ],
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "ChatGPT context export and request import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "drills-skytrak-plus-rela",
@@ -2948,6 +4192,17 @@
         "rēlā"
       ],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "discord-confirmed",
+      "sources": [
+        "https://docs.rela.golf/rela/user-guide/",
+        "https://docs.rela.golf/rela/faq/"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -2955,10 +4210,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "muni-skytrak-plus-rela",
@@ -2968,6 +4220,17 @@
         "rēlā"
       ],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "rela-adapter-inferred",
+      "sources": [
+        "https://docs.rela.golf/rela/user-guide/",
+        "https://docs.rela.golf/rela/faq/"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -2975,10 +4238,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "shotforge-skytrak-plus",
@@ -2988,6 +4248,18 @@
         "rēlā"
       ],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "community",
+      "sources": [
+        "https://docs.rela.golf/rela/user-guide/",
+        "https://docs.rela.golf/rela/faq/#devices",
+        "https://docs.rela.golf/rela/installation/"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -2995,10 +4267,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "shotforge2-skytrak-plus",
@@ -3018,8 +4287,17 @@
       ],
       "softwareTestDate": "2026-11-05",
       "practicallyTested": false,
+      "verified": false,
+      "status": "Not tested",
+      "implementationStatus": "Implemented",
       "practicalEvidence": "",
-      "verified": false
+      "verificationEvidence": "",
+      "sourceClassification": "prepared",
+      "sources": [
+        "https://docs.rela.golf/rela/user-guide/",
+        "https://docs.rela.golf/rela/faq/#devices",
+        "https://docs.rela.golf/rela/installation/"
+      ]
     },
     {
       "profileId": "shotforgeClassic-skytrak-plus",
@@ -3039,8 +4317,17 @@
       ],
       "softwareTestDate": "2026-11-05",
       "practicallyTested": false,
+      "verified": false,
+      "status": "Not tested",
+      "implementationStatus": "Implemented",
       "practicalEvidence": "",
-      "verified": false
+      "verificationEvidence": "",
+      "sourceClassification": "prepared",
+      "sources": [
+        "https://docs.rela.golf/rela/user-guide/",
+        "https://docs.rela.golf/rela/faq/#devices",
+        "https://docs.rela.golf/rela/installation/"
+      ]
     },
     {
       "profileId": "infinite-tees-skytrak-plus-rela",
@@ -3050,6 +4337,18 @@
         "rēlā for Infinite Tees"
       ],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "documented-assisted",
+      "sources": [
+        "https://docs.rela.golf/rela/user-guide/",
+        "https://docs.rela.golf/rela/faq/",
+        "https://downloads.rela.golf/get/rela/windows-x64/beta"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -3057,10 +4356,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "infinite-tees-square-he-rela",
@@ -3070,6 +4366,18 @@
         "rēlā for Infinite Tees"
       ],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "documented-assisted",
+      "sources": [
+        "https://docs.rela.golf/rela/user-guide/",
+        "https://docs.rela.golf/rela/faq/",
+        "https://downloads.rela.golf/get/rela/windows-x64/beta"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -3077,10 +4385,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "awesomegolf-square-home",
@@ -3088,6 +4393,18 @@
       "simulator": "Awesome Golf",
       "connectors": [],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "documented-assisted",
+      "sources": [
+        "https://insights.awesome-golf.com/docs/reference/compatibility/launch-monitor/list",
+        "https://insights.awesome-golf.com/docs/guides/connection/square-golf-lm",
+        "https://insights.awesome-golf.com/docs/reference/licenses/with-launch-monitor"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -3095,10 +4412,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "drills-square-he-rela",
@@ -3108,6 +4422,17 @@
         "rēlā"
       ],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "discord-confirmed",
+      "sources": [
+        "https://docs.rela.golf/rela/user-guide/",
+        "https://docs.rela.golf/rela/faq/"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -3115,10 +4440,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "gspro-square-home",
@@ -3126,6 +4448,17 @@
       "simulator": "GSPro",
       "connectors": [],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "documented-unverified",
+      "sources": [
+        "https://gsprogolf.com/home/",
+        "https://squaregolf.com/pages/support"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -3133,10 +4466,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "muni-square-he-rela",
@@ -3146,6 +4476,17 @@
         "rēlā"
       ],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "rela-adapter-inferred",
+      "sources": [
+        "https://docs.rela.golf/rela/user-guide/",
+        "https://docs.rela.golf/rela/faq/"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -3153,10 +4494,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "shotforge-square-home",
@@ -3166,6 +4504,18 @@
         "rēlā"
       ],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "community",
+      "sources": [
+        "https://docs.rela.golf/rela/user-guide/",
+        "https://docs.rela.golf/rela/faq/#devices",
+        "https://docs.rela.golf/rela/installation/"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -3173,10 +4523,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "shotforge2-square-home",
@@ -3196,8 +4543,17 @@
       ],
       "softwareTestDate": "2026-11-05",
       "practicallyTested": false,
+      "verified": false,
+      "status": "Not tested",
+      "implementationStatus": "Implemented",
       "practicalEvidence": "",
-      "verified": false
+      "verificationEvidence": "",
+      "sourceClassification": "prepared",
+      "sources": [
+        "https://docs.rela.golf/rela/user-guide/",
+        "https://docs.rela.golf/rela/faq/#devices",
+        "https://docs.rela.golf/rela/installation/"
+      ]
     },
     {
       "profileId": "shotforgeClassic-square-home",
@@ -3217,8 +4573,17 @@
       ],
       "softwareTestDate": "2026-11-05",
       "practicallyTested": false,
+      "verified": false,
+      "status": "Not tested",
+      "implementationStatus": "Implemented",
       "practicalEvidence": "",
-      "verified": false
+      "verificationEvidence": "",
+      "sourceClassification": "prepared",
+      "sources": [
+        "https://docs.rela.golf/rela/user-guide/",
+        "https://docs.rela.golf/rela/faq/#devices",
+        "https://docs.rela.golf/rela/installation/"
+      ]
     },
     {
       "profileId": "awesomegolf-default",
@@ -3226,6 +4591,14 @@
       "simulator": "Awesome Golf",
       "connectors": [],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Verified",
+      "practicallyTested": true,
+      "verified": true,
+      "practicalEvidence": "Project owner confirms Square Omni / Awesome Golf practical testing. Status retained on 26 October 2026; no additional real-shot, reboot or certification claim is inferred from this update.",
+      "verificationEvidence": "24 November: automatic native Omni selection, fullscreen Optoma practice, Ready to Hit and user-confirmed real shots. PurePlay-to-Awesome Golf switch verified.",
+      "sourceClassification": "catalog-profile",
+      "sources": [],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -3233,10 +4606,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": true,
-      "practicalEvidence": "Project owner confirms Square Omni / Awesome Golf practical testing. Status retained on 26 October 2026; no additional real-shot, reboot or certification claim is inferred from this update.",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "drills-square-omni-rela",
@@ -3246,6 +4616,14 @@
         "rēlā"
       ],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Verified",
+      "practicallyTested": true,
+      "verified": true,
+      "practicalEvidence": "20 October 2026: Drills real shots and return from GSPro confirmed; no GSPro Omni shot claim. 1 November 2026: Web Omni to desktop Omni two shots confirmed with ball and data; this does not add a GSPro Omni shot claim.",
+      "verificationEvidence": "20 October and 1–2 November: real Omni desktop shots with ball data, switch from GSPro and Web-to-desktop return.",
+      "sourceClassification": "catalog-profile",
+      "sources": [],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -3254,14 +4632,24 @@
         "Proposal preview and apply round-trip"
       ],
       "softwareTestDate": "2026-11-05",
-      "practicallyTested": true,
-      "practicalEvidence": "20 October 2026: Drills real shots and return from GSPro confirmed; no GSPro Omni shot claim. 1 November 2026: Web Omni to desktop Omni two shots confirmed with ball and data; this does not add a GSPro Omni shot claim.",
-      "verified": false
+      "practicalTestDate": "2026-11-01",
+      "practicalTestScope": [
+        {
+          "route": "drills-square-omni-rela",
+          "transition": "Web Omni to desktop Omni",
+          "startupWorkerSeconds": 31.5,
+          "shotsConfirmedByUser": 2,
+          "ballsAndDataCorrect": true
+        }
+      ]
     },
     {
       "profileId": "drills-web-square-omni-rela",
-      "launchMonitor": "Square Omni",
       "simulator": "Drills Web",
+      "status": "Verified",
+      "practicallyTested": true,
+      "verified": true,
+      "launchMonitor": "Square Omni",
       "connectors": [
         "Drills Web Bridge",
         "Drills Web browser (separate profile)",
@@ -3270,15 +4658,28 @@
       "plugins": [],
       "flowPrepared": true,
       "softwareTested": true,
+      "softwareTestDate": "2026-11-05",
       "softwareTestScope": [
         "Configuration validation",
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": true,
-      "practicalEvidence": "1 November 2026: two Web Omni shots and two desktop Omni return shots confirmed with balls and data. Web start/restart, fullscreen projector and own-browser/bridge cleanup tested without shots. 2 November 2026: desktop Omni shot and subsequent desktop-to-Web Omni switch with two real Web shots confirmed with balls and data. Later no-ball startup used transport connection only, not false ball Ready. Verified checklist remains pending.",
-      "verified": false
+      "practicalTestDate": "2026-11-01",
+      "practicalTestScope": [
+        {
+          "route": "drills-web-square-omni-rela",
+          "transition": "Desktop VX to Web Omni",
+          "startupWorkerSeconds": 47,
+          "shotsConfirmedByUser": 2,
+          "ballsAndDataCorrect": true
+        }
+      ],
+      "implementationStatus": "Implemented",
+      "practicalEvidence": "1 November 2026: two Web Omni shots and two desktop Omni return shots confirmed with balls and data. Web start/restart, fullscreen projector and own-browser/bridge cleanup tested without shots. 2 November 2026: desktop Omni shot and subsequent desktop-to-Web Omni switch with two real Web shots confirmed with balls and data. Later no-ball startup used transport connection only, not false ball Ready. The documented tests covered the dedicated browser and Bridge route.",
+      "verificationEvidence": "1–2 November: Web Omni start/restart, fullscreen browser, browser/bridge cleanup and desktop-to-Web and Web-to-desktop switches were confirmed, with multiple real shots and ball data. The owner reconfirmed real Omni shots. The later Socket Relay startup failure was recorded on the VX route.",
+      "sourceClassification": "catalog-profile",
+      "sources": [],
+      "limitation": "Connection status is separate from physical ball-presence detection. Automatic recovery from a connection loss during play was outside this verification."
     },
     {
       "profileId": "gspro-square-omni",
@@ -3286,6 +4687,14 @@
       "simulator": "GSPro",
       "connectors": [],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Verified",
+      "practicallyTested": true,
+      "verified": true,
+      "practicalEvidence": "Operator explicitly confirmed a real Square Omni shot arrived in GSPro through the direct native route.",
+      "verificationEvidence": "The owner explicitly confirmed real Omni shots in GSPro on the direct native route. The documented direct start and shot evidence apply to this profile only.",
+      "sourceClassification": "catalog-profile",
+      "sources": [],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -3293,10 +4702,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": true,
-      "practicalEvidence": "Operator explicitly confirmed a real Square Omni shot arrived in GSPro through the direct native route.",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "muni-square-omni-native",
@@ -3306,17 +4712,22 @@
         "Muni Launch Monitor Connect"
       ],
       "plugins": [],
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
       "flowPrepared": true,
       "softwareTested": true,
+      "softwareTestDate": "2026-11-05",
       "softwareTestScope": [
         "Configuration validation",
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
+      "implementationStatus": "Implemented",
       "practicalEvidence": "",
-      "verified": false
+      "verificationEvidence": "",
+      "sourceClassification": "catalog-profile",
+      "sources": []
     },
     {
       "profileId": "muni-square-omni-rela",
@@ -3326,6 +4737,14 @@
         "rēlā"
       ],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Verified",
+      "practicallyTested": true,
+      "verified": true,
+      "practicalEvidence": "20 October 2026: four Omni shots in Muni with data and no interruption confirmed; automatic startup and ball detection passed. GSPro switching excluded by user.",
+      "verificationEvidence": "20 October: automatic startup and ball detection followed by four real shots without interruption. The tested route uses rēlā and Muni Open Connect on TCP 9210. The owner reconfirmed real shots. A separate GSPro cross-switch was outside that test.",
+      "sourceClassification": "catalog-profile",
+      "sources": [],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -3333,28 +4752,32 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": true,
-      "practicalEvidence": "20 October 2026: four Omni shots in Muni with data and no interruption confirmed; automatic startup and ball detection passed. GSPro switching excluded by user.",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "pureplay-square-omni-native",
       "launchMonitor": "Square Omni",
       "simulator": "PurePlay",
       "connectors": [
-        "Built-in Bluetooth"
+        "PurePlay Launcher",
+        "PurePlay"
       ],
       "plugins": [],
-      "flowPrepared": true,
+      "implementationStatus": "Implemented",
+      "status": "Verified",
       "practicallyTested": true,
-      "practicalEvidence": "Operator confirmed a real Omni shot on the PurePlay range after restarting with Omni already on.",
-      "verified": false,
+      "verified": true,
+      "sourceClassification": "catalog-profile",
+      "sources": [],
+      "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
-        "Independent starts with the Square Omni route and device selection."
+        "Enabled profile validation with corrected VX Connector close step. Legacy configurations with the old identifier recover in memory. Earlier independent starts, Bluetooth device selection and practical shot evidence remain separate."
       ],
-      "softwareTestDate": null
+      "softwareTestDate": "2026-11-21",
+      "practicalEvidence": "Operator confirmed a real Omni shot on the PurePlay range after restarting with Omni already on.",
+      "verificationEvidence": "24 November: native Bluetooth, Optoma Floating Island, right-handed BallDetected to NotReady to BallDetected and user-confirmed shots, followed by confirmed game/launcher close when switching to Awesome Golf. Manual window selection may occasionally be needed.",
+      "limitation": "PurePlay may occasionally lose focus after startup. Use Back to PurePlay in FluJado Remote or select the PurePlay window."
     },
     {
       "profileId": "shotforge-square-omni",
@@ -3364,6 +4787,14 @@
         "rēlā"
       ],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Verified",
+      "practicallyTested": true,
+      "verified": true,
+      "practicalEvidence": "Operator confirmed the installed rela connection and startup route worked locally. The earlier full clean-install and reboot checklist was outside the recorded test. The owner separately confirmed real shots.",
+      "verificationEvidence": "The owner confirmed that the installed ShotForge launcher/game flow and its rēlā configuration worked locally, and explicitly confirmed real Omni shots. No versioned Classic or 2.x profile inherits that evidence.",
+      "sourceClassification": "catalog-profile",
+      "sources": [],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -3371,10 +4802,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": true,
-      "practicalEvidence": "Operator confirmed the installed rela connection and startup route worked locally. Full clean-install, repeated switching and reboot verification remains pending.",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "shotforge2-square-omni",
@@ -3394,8 +4822,13 @@
       ],
       "softwareTestDate": "2026-11-05",
       "practicallyTested": false,
+      "verified": false,
+      "status": "Not tested",
+      "implementationStatus": "Implemented",
       "practicalEvidence": "",
-      "verified": false
+      "verificationEvidence": "",
+      "sourceClassification": "prepared",
+      "sources": []
     },
     {
       "profileId": "shotforgeClassic-square-omni",
@@ -3415,8 +4848,13 @@
       ],
       "softwareTestDate": "2026-11-05",
       "practicallyTested": false,
+      "verified": false,
+      "status": "Not tested",
+      "implementationStatus": "Implemented",
       "practicalEvidence": "",
-      "verified": false
+      "verificationEvidence": "",
+      "sourceClassification": "prepared",
+      "sources": []
     },
     {
       "profileId": "square-golf-omni",
@@ -3436,8 +4874,13 @@
       ],
       "softwareTestDate": "2026-11-05",
       "practicallyTested": false,
+      "verified": false,
+      "status": "Not tested",
+      "implementationStatus": "Implemented",
       "practicalEvidence": "",
-      "verified": false
+      "verificationEvidence": "",
+      "sourceClassification": "catalog-profile",
+      "sources": []
     },
     {
       "profileId": "infinite-tees-square-omni-rela",
@@ -3447,6 +4890,18 @@
         "rēlā for Infinite Tees"
       ],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Verified",
+      "practicallyTested": true,
+      "verified": true,
+      "practicalEvidence": "2026-10-17: beta.14 assisted Hub workflow tested locally with Square Omni, Infinite Tees Flat Range and a separate rela test installation. Device and simulator both reported Connected and Ready. A real shot appeared correctly in Infinite Tees, confirmed by the operator. Clean-install and reboot were outside this trial. 2026-10-17 beta.15 local startup/switch follow-up: automatic device/simulator connection without Continue, switching to the existing GSPro/ProTee VX route and back passed. No new real-shot test in this follow-up; no GSPro/Square Omni hardware claim.",
+      "verificationEvidence": "The 17 October trial confirmed a real Omni shot in the rēlā route. The beta.15 follow-up verified automatic connection and the switch round trip. The owner reconfirmed physical shot registration.",
+      "sourceClassification": "practically-tested-local",
+      "sources": [
+        "https://docs.rela.golf/rela/user-guide/",
+        "https://docs.rela.golf/rela/faq/",
+        "https://downloads.rela.golf/get/rela/windows-x64/beta"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -3455,9 +4910,7 @@
         "Proposal preview and apply round-trip"
       ],
       "softwareTestDate": "2026-11-05",
-      "practicallyTested": true,
-      "practicalEvidence": "2026-10-17: beta.14 assisted Hub workflow tested locally with Square Omni, Infinite Tees Flat Range and a separate rela test installation. Device and simulator both reported Connected and Ready. A real shot appeared correctly in Infinite Tees, confirmed by the operator. Clean-install/reboot checklist not completed; this is practical testing, not universal certification. 2026-10-17 beta.15 local startup/switch follow-up: automatic device/simulator connection without Continue, switching to the existing GSPro/ProTee VX route and back passed. No new real-shot test in this follow-up; no GSPro/Square Omni hardware claim.",
-      "verified": false
+      "limitation": "The local Infinite Tees trial expired after the recorded tests. Verification describes the previously tested workflow."
     },
     {
       "profileId": "gspro-simadmin-uneekor",
@@ -3468,6 +4921,14 @@
         "Uneekor Third-party Connector"
       ],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "prepared-automatic-hardware-pending",
+      "sources": [],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -3475,10 +4936,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "infinite-tees-simadmin-uneekor",
@@ -3488,6 +4946,14 @@
         "Uneekor standalone connector (SimAdmin; select your installed EXE)"
       ],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "prepared-automatic-hardware-pending",
+      "sources": [],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -3495,10 +4961,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "muni-simadmin-uneekor",
@@ -3508,6 +4971,14 @@
         "Uneekor standalone connector (SimAdmin; select your installed EXE)"
       ],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "prepared-automatic-hardware-pending",
+      "sources": [],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -3515,10 +4986,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "shotforge-uneekor-plugin",
@@ -3530,6 +4998,16 @@
       "plugins": [
         "OtherUneekorPlugin.dll"
       ],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "community",
+      "sources": [
+        "https://gofile.io/d/wHAyzoy3"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -3537,10 +5015,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "shotforge-simadmin-uneekor",
@@ -3550,6 +5025,14 @@
         "Uneekor standalone connector (SimAdmin; select your installed EXE)"
       ],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "prepared-automatic-hardware-pending",
+      "sources": [],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -3557,10 +5040,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "shotforge2-uneekor-plugin",
@@ -3582,8 +5062,15 @@
       ],
       "softwareTestDate": "2026-11-05",
       "practicallyTested": false,
+      "verified": false,
+      "status": "Not tested",
+      "implementationStatus": "Implemented",
       "practicalEvidence": "",
-      "verified": false
+      "verificationEvidence": "",
+      "sourceClassification": "prepared",
+      "sources": [
+        "https://gofile.io/d/wHAyzoy3"
+      ]
     },
     {
       "profileId": "shotforge2-simadmin-uneekor",
@@ -3603,8 +5090,13 @@
       ],
       "softwareTestDate": "2026-11-05",
       "practicallyTested": false,
+      "verified": false,
+      "status": "Not tested",
+      "implementationStatus": "Implemented",
       "practicalEvidence": "",
-      "verified": false
+      "verificationEvidence": "",
+      "sourceClassification": "prepared",
+      "sources": []
     },
     {
       "profileId": "shotforgeClassic-uneekor-plugin",
@@ -3626,8 +5118,15 @@
       ],
       "softwareTestDate": "2026-11-05",
       "practicallyTested": false,
+      "verified": false,
+      "status": "Not tested",
+      "implementationStatus": "Implemented",
       "practicalEvidence": "",
-      "verified": false
+      "verificationEvidence": "",
+      "sourceClassification": "prepared",
+      "sources": [
+        "https://gofile.io/d/wHAyzoy3"
+      ]
     },
     {
       "profileId": "shotforgeClassic-simadmin-uneekor",
@@ -3647,8 +5146,13 @@
       ],
       "softwareTestDate": "2026-11-05",
       "practicallyTested": false,
+      "verified": false,
+      "status": "Not tested",
+      "implementationStatus": "Implemented",
       "practicalEvidence": "",
-      "verified": false
+      "verificationEvidence": "",
+      "sourceClassification": "prepared",
+      "sources": []
     },
     {
       "profileId": "awesomegolf-uneekor-eye-mini",
@@ -3656,6 +5160,18 @@
       "simulator": "Awesome Golf",
       "connectors": [],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "documented-assisted",
+      "sources": [
+        "https://insights.awesome-golf.com/docs/reference/compatibility/launch-monitor/list",
+        "https://insights.awesome-golf.com/docs/guides/connection/uneekor-eye-mini",
+        "https://insights.awesome-golf.com/docs/reference/licenses/with-launch-monitor"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -3663,10 +5179,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "gspro-uneekor-eye-mini",
@@ -3677,6 +5190,17 @@
         "Uneekor Third-party Connector"
       ],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "documented-assisted",
+      "sources": [
+        "https://gsprogolf.com/home/",
+        "https://support.uneekor.com/knowledge/how-do-i-install-and-play-3rd-party-software-on-my-simulator"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -3684,10 +5208,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "gspro-uneekor-eye-mini-lite",
@@ -3698,6 +5219,17 @@
         "Uneekor Third-party Connector"
       ],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "documented-assisted",
+      "sources": [
+        "https://gsprogolf.com/home/",
+        "https://support.uneekor.com/knowledge/how-do-i-install-and-play-3rd-party-software-on-my-simulator"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -3705,10 +5237,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "gspro-uneekor-eye-xo",
@@ -3719,6 +5248,17 @@
         "Uneekor Third-party Connector"
       ],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "documented-assisted",
+      "sources": [
+        "https://gsprogolf.com/home/",
+        "https://support.uneekor.com/knowledge/how-do-i-install-and-play-3rd-party-software-on-my-simulator"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -3726,10 +5266,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "gspro-uneekor-eye-xo2",
@@ -3740,6 +5277,17 @@
         "Uneekor Third-party Connector"
       ],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "documented-assisted",
+      "sources": [
+        "https://gsprogolf.com/home/",
+        "https://support.uneekor.com/knowledge/how-do-i-install-and-play-3rd-party-software-on-my-simulator"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -3747,10 +5295,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "gspro-uneekor-eye-xr",
@@ -3761,6 +5306,17 @@
         "Uneekor Third-party Connector"
       ],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "documented-assisted",
+      "sources": [
+        "https://gsprogolf.com/home/",
+        "https://support.uneekor.com/knowledge/how-do-i-install-and-play-3rd-party-software-on-my-simulator"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -3768,10 +5324,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "gspro-uneekor-qed",
@@ -3782,6 +5335,17 @@
         "Uneekor Third-party Connector"
       ],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "documented-assisted",
+      "sources": [
+        "https://gsprogolf.com/home/",
+        "https://support.uneekor.com/knowledge/how-do-i-install-and-play-3rd-party-software-on-my-simulator"
+      ],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -3789,10 +5353,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "drills-vtrack-native",
@@ -3800,6 +5361,14 @@
       "simulator": "Drills Golf Sim",
       "connectors": [],
       "plugins": [],
+      "implementationStatus": "Implemented",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "discord-confirmed",
+      "sources": [],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -3807,10 +5376,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "muni-vtrack-native",
@@ -3818,6 +5384,14 @@
       "simulator": "Muni Golf Sim",
       "connectors": [],
       "plugins": [],
+      "implementationStatus": "Assisted preparation",
+      "status": "Not tested",
+      "practicallyTested": false,
+      "verified": false,
+      "practicalEvidence": "",
+      "verificationEvidence": "",
+      "sourceClassification": "prepared-assisted",
+      "sources": [],
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -3825,10 +5399,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05",
-      "practicallyTested": false,
-      "practicalEvidence": "",
-      "verified": false
+      "softwareTestDate": "2026-11-05"
     }
   ]
 }

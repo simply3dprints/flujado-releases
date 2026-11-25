@@ -1,5 +1,6 @@
-{
-  "asOf": "2026-11-17",
+﻿{
+  "asOf": "2026-11-24",
+  "hardwareEmulation": false,
   "profiles": [
     {
       "profileId": "gspro-bluetees-rainmaker",
@@ -622,18 +623,20 @@
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
-        "Isolated required plug-in present/absent checks. Field test pending."
+        "Isolated required plug-in present/absent checks. Field test pending.",
+        "Evidence recorded in the November 17 inventory. The source does not give an execution date."
       ],
-      "softwareTestDate": null
+      "softwareTestDate": "2026-11-17"
     },
     {
       "profileId": "pureplay-foresight-gc3-rela",
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
-        "Isolated required plug-in present/absent checks. Field test pending."
+        "Isolated required plug-in present/absent checks. Field test pending.",
+        "Evidence recorded in the November 17 inventory. The source does not give an execution date."
       ],
-      "softwareTestDate": null
+      "softwareTestDate": "2026-11-17"
     },
     {
       "profileId": "awesomegolf-foresight-gc3s",
@@ -1200,8 +1203,8 @@
       "profileId": "golfcore-protee-labs",
       "flowPrepared": true,
       "softwareTested": false,
-      "softwareTestScope": null,
-      "softwareTestDate": null
+      "softwareTestScope": [],
+      "softwareTestDate": ""
     },
     {
       "profileId": "gspro-default",
@@ -1282,6 +1285,17 @@
       "softwareTestDate": "2026-11-05"
     },
     {
+      "profileId": "shotforge2-protee-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "ChatGPT context export and request import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-11-05"
+    },
+    {
       "profileId": "shotforge2-protee-direct",
       "flowPrepared": true,
       "softwareTested": true,
@@ -1292,17 +1306,6 @@
         "Clean beta.18.25 MSI live VX workflow. Classic to 2.x passed after the VX restart, with safe aim input delivered."
       ],
       "softwareTestDate": "2026-11-17"
-    },
-    {
-      "profileId": "shotforge2-protee-rela",
-      "flowPrepared": true,
-      "softwareTested": true,
-      "softwareTestScope": [
-        "Configuration validation",
-        "ChatGPT context export and request import",
-        "Proposal preview and apply round-trip"
-      ],
-      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "shotforge2-default",
@@ -1375,15 +1378,15 @@
       "profileId": "drills-mlm2pro-usb-rela",
       "flowPrepared": true,
       "softwareTested": false,
-      "softwareTestScope": null,
-      "softwareTestDate": null
+      "softwareTestScope": [],
+      "softwareTestDate": ""
     },
     {
       "profileId": "drillsWeb-mlm2pro-usb-rela",
       "flowPrepared": true,
       "softwareTested": false,
-      "softwareTestScope": null,
-      "softwareTestDate": null
+      "softwareTestScope": [],
+      "softwareTestDate": ""
     },
     {
       "profileId": "gspro-rapsodo-mlm2pro",
@@ -1400,22 +1403,22 @@
       "profileId": "infiniteTees-mlm2pro-usb-rela",
       "flowPrepared": true,
       "softwareTested": false,
-      "softwareTestScope": null,
-      "softwareTestDate": null
+      "softwareTestScope": [],
+      "softwareTestDate": ""
     },
     {
       "profileId": "muni-mlm2pro-usb-rela",
       "flowPrepared": true,
       "softwareTested": false,
-      "softwareTestScope": null,
-      "softwareTestDate": null
+      "softwareTestScope": [],
+      "softwareTestDate": ""
     },
     {
       "profileId": "shotforge-mlm2pro-usb-rela",
       "flowPrepared": true,
       "softwareTested": false,
-      "softwareTestScope": null,
-      "softwareTestDate": null
+      "softwareTestScope": [],
+      "softwareTestDate": ""
     },
     {
       "profileId": "shotforge-rapsodo-mlm2pro",
@@ -1432,8 +1435,8 @@
       "profileId": "shotforge2-mlm2pro-usb-rela",
       "flowPrepared": true,
       "softwareTested": false,
-      "softwareTestScope": null,
-      "softwareTestDate": null
+      "softwareTestScope": [],
+      "softwareTestDate": ""
     },
     {
       "profileId": "shotforge2-rapsodo-mlm2pro",
@@ -1450,22 +1453,11 @@
       "profileId": "shotforgeClassic-mlm2pro-usb-rela",
       "flowPrepared": true,
       "softwareTested": false,
-      "softwareTestScope": null,
-      "softwareTestDate": null
+      "softwareTestScope": [],
+      "softwareTestDate": ""
     },
     {
       "profileId": "shotforgeClassic-rapsodo-mlm2pro",
-      "flowPrepared": true,
-      "softwareTested": true,
-      "softwareTestScope": [
-        "Configuration validation",
-        "ChatGPT context export and request import",
-        "Proposal preview and apply round-trip"
-      ],
-      "softwareTestDate": "2026-11-05"
-    },
-    {
-      "profileId": "infinite-tees-mlm2pro-bluetooth",
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -1487,14 +1479,7 @@
       "softwareTestDate": "2026-11-05"
     },
     {
-      "profileId": "awesomegolf-rapsodo-mlm2xpro",
-      "flowPrepared": true,
-      "softwareTested": false,
-      "softwareTestScope": null,
-      "softwareTestDate": null
-    },
-    {
-      "profileId": "infinite-tees-skytrak-rela",
+      "profileId": "infinite-tees-mlm2pro-bluetooth",
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -1503,6 +1488,13 @@
         "Proposal preview and apply round-trip"
       ],
       "softwareTestDate": "2026-11-05"
+    },
+    {
+      "profileId": "awesomegolf-rapsodo-mlm2xpro",
+      "flowPrepared": true,
+      "softwareTested": false,
+      "softwareTestScope": [],
+      "softwareTestDate": ""
     },
     {
       "profileId": "gspro-skytrak-plus",
@@ -1527,7 +1519,7 @@
       "softwareTestDate": "2026-11-05"
     },
     {
-      "profileId": "muni-skytrak-max-rela",
+      "profileId": "gspro-skytrak-max",
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -1538,7 +1530,7 @@
       "softwareTestDate": "2026-11-05"
     },
     {
-      "profileId": "gspro-skytrak-max",
+      "profileId": "muni-skytrak-max-rela",
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -1605,6 +1597,17 @@
     },
     {
       "profileId": "shotforgeClassic-skytrak-og",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "ChatGPT context export and request import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-11-05"
+    },
+    {
+      "profileId": "infinite-tees-skytrak-rela",
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -1839,9 +1842,9 @@
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
-        "Independent starts with the Square Omni route and device selection."
+        "Enabled profile validation with corrected VX Connector close step. Legacy configurations with the old identifier recover in memory. Earlier independent starts, Bluetooth device selection and practical shot evidence remain separate."
       ],
-      "softwareTestDate": null
+      "softwareTestDate": "2026-11-21"
     },
     {
       "profileId": "shotforge-square-omni",
@@ -2096,6 +2099,5 @@
       ],
       "softwareTestDate": "2026-11-05"
     }
-  ],
-  "hardwareEmulation": false
+  ]
 }
