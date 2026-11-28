@@ -10,7 +10,7 @@ An approved MSI for your release, a Complete key and internet access for activat
 
 ### Before you begin
 
-Keep your installer and receipt. If FluJado is already installed, make a backup and use [Updating FluJado](#updating-flujado).
+Keep your installer and receipt. If you are moving from a FluJado beta, finish your simulator session, back up your FluJado settings and close the Hub. Follow the installation steps below with the commercial installer, then check your settings and workflows.
 
 ### Step by step
 
@@ -43,6 +43,6 @@ Email [support@flujado.com](mailto:support@flujado.com) for product help. Includ
 
 ### Version and known limitations
 
-The internal MSI uses Polar Sandbox. Normal customer installation, Windows reputation and production activation still require release acceptance. The public beta download is a separate release.
+This guide applies to FluJado Complete Early Access 0.9.0-beta.18.26.23 (Windows Installer 0.9.2623). Use the MSI and licence instructions provided through your Polar purchase confirmation or customer portal. The public beta download is a separate release.
 
 ---
