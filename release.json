@@ -1,19 +1,19 @@
 {
   "product": "GolfSimHub",
-  "version": "0.9.0-beta.18.26",
+  "version": "0.9.0-beta.18.26.23",
   "installerUrl": "https://raw.githubusercontent.com/simply3dprints/flujado-releases/42795512d73fa490564c23c8c84fbc904550ee2f/downloads/FluJado-MSI-Transition-0.9.0-beta.18.24.exe",
   "sha256": "49c479fe1085f35b86980890e7c47ac29fc848cf7edae7c812b0d292e3e8cc63",
   "signingStatus": "unsigned-beta",
   "installerType": "msi",
   "legacyInstallerPurpose": "one-time-msi-transition",
   "msi": {
-    "installerUrl": "https://raw.githubusercontent.com/simply3dprints/flujado-releases/f8383ee7b7b3cda5c1eaf2a7c5b3320f9dc690d4/downloads/FluJado-Golf-Sim-Hub-0.9.0-beta.18.26.msi",
-    "sha256": "5c63e79f8268df4275a76dfcb2a33d7f35a56115d4b0808c8b17e035fe9bbc37",
-    "productVersion": "0.9.2600"
+    "installerUrl": "https://raw.githubusercontent.com/simply3dprints/flujado-releases/02e1a24ff7386677c55a0d4f9b08b32f6d1d1605/downloads/FluJado-Golf-Sim-Hub-0.9.0-beta.18.26.23.msi",
+    "sha256": "2761983cb7eeacc07efeec6df9a3999eda3df7aa6f27b1a2c21c3118ad2093f1",
+    "productVersion": "0.9.2623"
   },
-  "releaseNotesUrl": "https://raw.githubusercontent.com/simply3dprints/flujado-releases/f8383ee7b7b3cda5c1eaf2a7c5b3320f9dc690d4/docs/beta.18.26/RELEASE-NOTES.txt",
+  "releaseNotesUrl": "https://raw.githubusercontent.com/simply3dprints/flujado-releases/02e1a24ff7386677c55a0d4f9b08b32f6d1d1605/docs/complete-early-access-18.26.23/RELEASE-NOTES.txt",
   "highlights": [
-    "Restores the normal FluJado licence location.",
-    "Includes tablet Remote Controls and simulator switching fixes. Remote is off by default."
+    "FluJado Complete Early Access uses Polar activation for commercial generation 1. Existing Pro Lifetime remains supported.",
+    "Includes 16 Verified compatibility routes and an additional Drills Web ProTee VX readiness check."
   ]
 }
