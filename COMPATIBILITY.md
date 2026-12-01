@@ -1,8 +1,8 @@
 # FluJado compatibility and test status
 
-This catalogue includes compatibility evidence from FluJado candidate 0.9.0-beta.18.26.23. Check your released FluJado version for availability of each route. The commercial candidate remains an internal build.
+The 1 December Infinite Tees retest used the released FluJado 0.9.0-beta.18.26.23 with the current game path configured. Check your released FluJado version for availability of each route.
 
-Updated 2026-11-24. 194 catalogue routes, sorted by launch monitor, simulator and connector.
+Updated 2026-12-01. 194 catalogue routes, sorted by launch monitor, simulator and connector.
 
 **Flow prepared** means the route is configured. **Software tested** means the listed configuration/export/import/preview/apply checks passed for that route; it does not mean the device or complete connector was emulated. **Practically tested** records operation with real hardware. **Verified** requires a complete workflow and real shot registration for the exact route, without material functional problems. One documented physical test suffices. **Community confirmed** requires three independent external confirmations for the same route.
 
@@ -235,8 +235,8 @@ For rows marked Yes, configuration validation and the ChatGPT export/import/prev
 - **shotforge2-protee-direct**: 2026-11-17: Classic to 2.x passed after the VX restart, with safe aim input delivered. The release acceptance run used no shots.
 - **shotforgeClassic-protee-rela**: 2026-11-17: Classic started after switching. This profile has no Play shortcuts. The release acceptance run used no shots.
 - **infinite-tees-protee-rela**: 2026-10-17: beta.14 assisted Hub workflow tested locally with ProTee VX, Infinite Tees Flat Range and a separate rela test installation. Device and simulator both reported Connected and Ready. A real shot appeared correctly in Infinite Tees, confirmed by the operator. Clean-install and reboot were outside this trial. 2026-10-17 beta.15 local startup/switch follow-up: automatic device/simulator connection without Continue, switching to the existing GSPro/ProTee VX route and back passed. No new real-shot test in this follow-up; no GSPro/Square Omni hardware claim.
-  - Verified: The 17 October beta.14 trial confirmed a real VX shot via rēlā and the ProTee VX plug-in. The beta.15 follow-up verified the automatic start/connection and GSPro round trip on that rēlā route. The owner reconfirmed physical shot registration.
-  - The local Infinite Tees trial expired after the recorded tests. Verification describes the previously tested workflow.
+  - Verified: The 17 October beta.14 trial confirmed a real VX shot via rēlā and the ProTee VX plug-in. The beta.15 follow-up verified the automatic start/connection and GSPro round trip on that rēlā route. The owner reconfirmed physical shot registration. On 1 December, FluJado 18.26.23 with the current game path configured started Infinite Tees 2.0.9, build 1055 (launcher 0.1.9) and connected via ProTee Labs 1.12.20.1 and rēlā 0.1.4.2. Infinite Tees registered two real VX shots.
+  - After moving to the final-beta installation, point an existing tile at the newly installed game if it still uses the old download. Flat Range moved from the projector to the primary monitor in one launch.
 - **awesomegolf-default**: Project owner confirms Square Omni / Awesome Golf practical testing. Status retained on 26 October 2026; no additional real-shot, reboot or certification claim is inferred from this update.
   - Verified: 24 November: automatic native Omni selection, fullscreen Optoma practice, Ready to Hit and user-confirmed real shots. PurePlay-to-Awesome Golf switch verified.
 - **drills-square-omni-rela**: 20 October 2026: Drills real shots and return from GSPro confirmed; no GSPro Omni shot claim. 1 November 2026: Web Omni to desktop Omni two shots confirmed with ball and data; this does not add a GSPro Omni shot claim.
@@ -254,7 +254,7 @@ For rows marked Yes, configuration validation and the ChatGPT export/import/prev
 - **shotforge-square-omni**: Operator confirmed the installed rela connection and startup route worked locally. The earlier full clean-install and reboot checklist was outside the recorded test. The owner separately confirmed real shots.
   - Verified: The owner confirmed that the installed ShotForge launcher/game flow and its rēlā configuration worked locally, and explicitly confirmed real Omni shots. No versioned Classic or 2.x profile inherits that evidence.
 - **infinite-tees-square-omni-rela**: 2026-10-17: beta.14 assisted Hub workflow tested locally with Square Omni, Infinite Tees Flat Range and a separate rela test installation. Device and simulator both reported Connected and Ready. A real shot appeared correctly in Infinite Tees, confirmed by the operator. Clean-install and reboot were outside this trial. 2026-10-17 beta.15 local startup/switch follow-up: automatic device/simulator connection without Continue, switching to the existing GSPro/ProTee VX route and back passed. No new real-shot test in this follow-up; no GSPro/Square Omni hardware claim.
-  - Verified: The 17 October trial confirmed a real Omni shot in the rēlā route. The beta.15 follow-up verified automatic connection and the switch round trip. The owner reconfirmed physical shot registration.
-  - The local Infinite Tees trial expired after the recorded tests. Verification describes the previously tested workflow.
+  - Verified: The 17 October trial confirmed a real Omni shot in the rēlā route. The beta.15 follow-up verified automatic connection and the switch round trip. The owner reconfirmed physical shot registration. On 1 December, FluJado 18.26.23 with the current game path configured switched from VX to Square Omni via rēlā 0.1.4.2 in Infinite Tees 2.0.9, build 1055 (launcher 0.1.9). Flat Range was fullscreen on the projector and registered two real Omni shots.
+  - After moving to the final-beta installation, point an existing tile at the newly installed game if it still uses the old download.
 
 Missing combinations remain outside this inventory; vendor support cannot be inferred from absence.

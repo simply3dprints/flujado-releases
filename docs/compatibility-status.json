@@ -1,6 +1,6 @@
 ﻿{
-  "asOf": "2026-11-24",
-  "scope": "Prepared, software tested, practical testing and Verified are separate evidence levels. Software tests do not emulate or certify hardware. This catalogue includes compatibility evidence from FluJado candidate 0.9.0-beta.18.26.23. Check your released FluJado version for availability of each route. The commercial candidate remains an internal build.",
+  "asOf": "2026-12-01",
+  "scope": "Prepared, software tested, practical testing and Verified are separate evidence levels. Software tests do not emulate or certify hardware. The 1 December Infinite Tees retest used the released FluJado 0.9.0-beta.18.26.23 with the current game path configured.",
   "combinations": [
     {
       "profileId": "gspro-bluetees-rainmaker",
@@ -3455,7 +3455,7 @@
       "practicallyTested": true,
       "verified": true,
       "practicalEvidence": "2026-10-17: beta.14 assisted Hub workflow tested locally with ProTee VX, Infinite Tees Flat Range and a separate rela test installation. Device and simulator both reported Connected and Ready. A real shot appeared correctly in Infinite Tees, confirmed by the operator. Clean-install and reboot were outside this trial. 2026-10-17 beta.15 local startup/switch follow-up: automatic device/simulator connection without Continue, switching to the existing GSPro/ProTee VX route and back passed. No new real-shot test in this follow-up; no GSPro/Square Omni hardware claim.",
-      "verificationEvidence": "The 17 October beta.14 trial confirmed a real VX shot via rēlā and the ProTee VX plug-in. The beta.15 follow-up verified the automatic start/connection and GSPro round trip on that rēlā route. The owner reconfirmed physical shot registration.",
+      "verificationEvidence": "The 17 October beta.14 trial confirmed a real VX shot via rēlā and the ProTee VX plug-in. The beta.15 follow-up verified the automatic start/connection and GSPro round trip on that rēlā route. The owner reconfirmed physical shot registration. On 1 December, FluJado 18.26.23 with the current game path configured started Infinite Tees 2.0.9, build 1055 (launcher 0.1.9) and connected via ProTee Labs 1.12.20.1 and rēlā 0.1.4.2. Infinite Tees registered two real VX shots.",
       "sourceClassification": "practically-tested-local",
       "sources": [
         "https://docs.rela.golf/rela/user-guide/",
@@ -3469,7 +3469,7 @@
         "Proposal preview and apply round-trip"
       ],
       "softwareTestDate": "2026-11-05",
-      "limitation": "The local Infinite Tees trial expired after the recorded tests. Verification describes the previously tested workflow."
+      "limitation": "After moving to the final-beta installation, point an existing tile at the newly installed game if it still uses the old download. Flat Range moved from the projector to the primary monitor in one launch."
     },
     {
       "profileId": "awesomegolf-rapsodo-mlm2pro",
@@ -4895,7 +4895,7 @@
       "practicallyTested": true,
       "verified": true,
       "practicalEvidence": "2026-10-17: beta.14 assisted Hub workflow tested locally with Square Omni, Infinite Tees Flat Range and a separate rela test installation. Device and simulator both reported Connected and Ready. A real shot appeared correctly in Infinite Tees, confirmed by the operator. Clean-install and reboot were outside this trial. 2026-10-17 beta.15 local startup/switch follow-up: automatic device/simulator connection without Continue, switching to the existing GSPro/ProTee VX route and back passed. No new real-shot test in this follow-up; no GSPro/Square Omni hardware claim.",
-      "verificationEvidence": "The 17 October trial confirmed a real Omni shot in the rēlā route. The beta.15 follow-up verified automatic connection and the switch round trip. The owner reconfirmed physical shot registration.",
+      "verificationEvidence": "The 17 October trial confirmed a real Omni shot in the rēlā route. The beta.15 follow-up verified automatic connection and the switch round trip. The owner reconfirmed physical shot registration. On 1 December, FluJado 18.26.23 with the current game path configured switched from VX to Square Omni via rēlā 0.1.4.2 in Infinite Tees 2.0.9, build 1055 (launcher 0.1.9). Flat Range was fullscreen on the projector and registered two real Omni shots.",
       "sourceClassification": "practically-tested-local",
       "sources": [
         "https://docs.rela.golf/rela/user-guide/",
@@ -4910,7 +4910,7 @@
         "Proposal preview and apply round-trip"
       ],
       "softwareTestDate": "2026-11-05",
-      "limitation": "The local Infinite Tees trial expired after the recorded tests. Verification describes the previously tested workflow."
+      "limitation": "After moving to the final-beta installation, point an existing tile at the newly installed game if it still uses the old download."
     },
     {
       "profileId": "gspro-simadmin-uneekor",
