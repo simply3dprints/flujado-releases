@@ -2,7 +2,7 @@
 
 ## Get your licence
 
-- **30-Day Free Trial.** Start on the FluJado website, confirm your email and complete the free Polar checkout. No card or subscription is required. The Trial includes all Complete features on one Windows PC and expires 30 days after Polar grants the licence.
+- **30-Day Free Trial.** Choose **Start your 30-day free trial** on the FluJado website. Enter your email address at the free Polar checkout. No card, subscription or renewal is required. The Trial includes all Complete features on one Windows PC and expires 30 days after Polar grants the licence.
 - **FluJado Complete.** Use the existing **Buy FluJado Complete** button. Complete is a one-time purchase with up to three Windows PC activations. Existing lifetime rights continue to apply.
 
 Open the **Polar Customer Portal** from your order confirmation, sign in with the address you used at checkout and copy your personal key from the product’s license benefit. If you have already claimed a Trial, use the same portal to find your existing key.
