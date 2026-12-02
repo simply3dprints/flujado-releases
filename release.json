@@ -1,19 +1,19 @@
 {
   "product": "GolfSimHub",
-  "version": "0.9.0-beta.18.26.23",
+  "version": "0.9.0-beta.18.26.24",
   "installerUrl": "https://raw.githubusercontent.com/simply3dprints/flujado-releases/42795512d73fa490564c23c8c84fbc904550ee2f/downloads/FluJado-MSI-Transition-0.9.0-beta.18.24.exe",
   "sha256": "49c479fe1085f35b86980890e7c47ac29fc848cf7edae7c812b0d292e3e8cc63",
   "signingStatus": "unsigned-beta",
   "installerType": "msi",
   "legacyInstallerPurpose": "one-time-msi-transition",
   "msi": {
-    "installerUrl": "https://raw.githubusercontent.com/simply3dprints/flujado-releases/02e1a24ff7386677c55a0d4f9b08b32f6d1d1605/downloads/FluJado-Golf-Sim-Hub-0.9.0-beta.18.26.23.msi",
-    "sha256": "2761983cb7eeacc07efeec6df9a3999eda3df7aa6f27b1a2c21c3118ad2093f1",
-    "productVersion": "0.9.2623"
+    "installerUrl": "https://raw.githubusercontent.com/simply3dprints/flujado-releases/a8a7d138ce2b4d003e03a891c9005b8370724faf/downloads/FluJado-Golf-Sim-Hub-0.9.0-beta.18.26.24.msi",
+    "sha256": "9DE706CD72A75CC92A67EACBFB52DBE39DCEEA577AB7FC72242CE97F8DB70030",
+    "productVersion": "0.9.2624"
   },
-  "releaseNotesUrl": "https://raw.githubusercontent.com/simply3dprints/flujado-releases/02e1a24ff7386677c55a0d4f9b08b32f6d1d1605/docs/complete-early-access-18.26.23/RELEASE-NOTES.txt",
+  "releaseNotesUrl": "https://raw.githubusercontent.com/simply3dprints/flujado-releases/a8a7d138ce2b4d003e03a891c9005b8370724faf/docs/complete-early-access-18.26.24/RELEASE-NOTES.txt",
   "highlights": [
-    "FluJado Complete Early Access uses Polar activation for commercial generation 1. Existing Pro Lifetime remains supported.",
-    "Includes 16 Verified compatibility routes and an additional Drills Web ProTee VX readiness check."
+    "Adds support for the Polar 30-Day Free Trial with in-place upgrade to FluJado Complete.",
+    "Guided Setup now prefers the current Infinite Tees installation. The existing catalog includes 16 Verified routes."
   ]
 }
