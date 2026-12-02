@@ -1,0 +1,10 @@
+FluJado Complete Early Access — 0.9.0-beta.18.26.24
+Windows x64 · MSI 0.9.2624 · 79,761,408 bytes
+SHA-256: 9DE706CD72A75CC92A67EACBFB52DBE39DCEEA577AB7FC72242CE97F8DB70030
+
+The 30-Day Free Trial includes all FluJado Complete features and one Windows PC activation. Polar provides the trial license through a one-time free checkout. No payment card, subscription or automatic charge is required. A paid Complete key can be activated in the same installation, and your workflows and settings are kept.
+
+Guided Setup now prefers the current Infinite Tees installation, with support for custom and earlier installation paths. The current compatibility catalogue lists 16 Verified routes. Existing Complete and lifetime licence rights continue to apply.
+
+This MSI is unsigned. Simulator and connector software are installed separately.
+Installation and activation: see INSTALLATION-AND-ACTIVATION.md.
