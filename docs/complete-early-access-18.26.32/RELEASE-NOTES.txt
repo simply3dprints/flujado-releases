@@ -1,0 +1,32 @@
+# FluJado 0.9.0-beta.18.26.32
+
+Release date: December 4, 2026.
+
+## What's new at a glance
+
+- Restores automatic update checks for FluJado Complete and the 30-Day Free Trial.
+- Check for updates is available in Your Hub with clear update status messages.
+- If the update check is missing in your existing version, install 18.26.32 once over the existing installation.
+
+### New features
+
+- This maintenance release adds no simulator controls or compatibility routes.
+
+### Improvements
+
+- Check for updates is available in Your Hub and reports whether an update is available, FluJado is up to date, or the check could not complete.
+
+### Bug fixes
+
+- Restored automatic update checks for FluJado Complete and the 30-Day Free Trial.
+- Corrected version comparison for commercial updates.
+
+### Known limitations and one-time installation
+
+- If Check for updates is missing or fails in 18.26.23, .24 or .31, download 18.26.32 from the official FluJado download page and run the Windows installer over your existing installation.
+- Future updates can be checked in Your Hub.
+
+## Download verification
+
+Windows Installer 0.9.2632. 79,777,792 bytes.
+SHA-256: 438DE5DC3750E9033790D4725B0A2A3578BC78EF239C6F7F0431F21BF28BC314

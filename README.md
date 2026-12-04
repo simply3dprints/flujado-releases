@@ -2,11 +2,11 @@
 
 FluJado is a Windows hub for setting up, starting and switching between supported golf simulator workflows. Visit [flujado.com](https://flujado.com/) for product information, pricing and support.
 
-## Current commercial release · 0.9.0-beta.18.26.31
+## Current commercial release · 0.9.0-beta.18.26.32
 
-[Download Windows MSI](downloads/FluJado-Golf-Sim-Hub-0.9.0-beta.18.26.31.msi) · [Installation and activation](docs/complete-early-access-18.26.31/INSTALLATION-AND-ACTIVATION.md) · [Release notes and SHA-256](docs/complete-early-access-18.26.31/RELEASE-NOTES.txt) · [Compatibility and tested flows](COMPATIBILITY.md)
+[Download Windows MSI](downloads/FluJado-Golf-Sim-Hub-0.9.0-beta.18.26.32.msi) · [Installation and activation](docs/complete-early-access-18.26.32/INSTALLATION-AND-ACTIVATION.md) · [Release notes and SHA-256](docs/complete-early-access-18.26.32/RELEASE-NOTES.txt) · [Compatibility and tested flows](COMPATIBILITY.md)
 
-Guided Setup handles missing drives and adds assisted simulator routes. This update also adds a clearer dashboard header, Exit & Shutdown and expanded Remote Controls.
+This maintenance release restores update checks. If your installed version does not offer updates, use the Windows MSI once over your current installation.
 
 ## 30-day Free Trial
 
@@ -14,7 +14,7 @@ Guided Setup handles missing drives and adds assisted simulator routes. This upd
 
 ## Guides and support
 
-[Quick Start, dashboard controls and hotkeys](docs/complete-early-access-18.26.31/QUICK-START.md) · [Remote Controls in English](docs/complete-early-access-18.26.31/Remote-Controls-EN.md) · [Remote Controls in het Nederlands](docs/complete-early-access-18.26.31/Remote-Controls-NL.md)
+[Quick Start, dashboard controls and hotkeys](docs/complete-early-access-18.26.32/QUICK-START.md) · [Remote Controls in English](docs/complete-early-access-18.26.31/Remote-Controls-EN.md) · [Remote Controls in het Nederlands](docs/complete-early-access-18.26.31/Remote-Controls-NL.md)
 
 [Join the FluJado Discord community](https://discord.gg/A2NhXFwVbC) · [Email product support](mailto:support@flujado.com) · [Earlier releases and guides](docs/)
 
