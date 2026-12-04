@@ -1,20 +1,20 @@
 {
   "product": "GolfSimHub",
-  "version": "0.9.0-beta.18.26.31",
+  "version": "0.9.0-beta.18.26.32",
   "installerUrl": "https://raw.githubusercontent.com/simply3dprints/flujado-releases/42795512d73fa490564c23c8c84fbc904550ee2f/downloads/FluJado-MSI-Transition-0.9.0-beta.18.24.exe",
   "sha256": "49c479fe1085f35b86980890e7c47ac29fc848cf7edae7c812b0d292e3e8cc63",
   "signingStatus": "unsigned-beta",
   "installerType": "msi",
   "legacyInstallerPurpose": "one-time-msi-transition",
   "msi": {
-    "installerUrl": "https://raw.githubusercontent.com/simply3dprints/flujado-releases/3f12aa2df605ebe3114d33c03d05cef02d9003ef/downloads/FluJado-Golf-Sim-Hub-0.9.0-beta.18.26.31.msi",
-    "sha256": "EA5993AE7AA41FCF6FCBDC3F2747252C24FCE9374680651A6EA2F9F40802C855",
-    "productVersion": "0.9.2631"
+    "installerUrl": "https://raw.githubusercontent.com/simply3dprints/flujado-releases/18814dc8de77124bf0df20f4acf309f51cc190f1/downloads/FluJado-Golf-Sim-Hub-0.9.0-beta.18.26.32.msi",
+    "sha256": "438DE5DC3750E9033790D4725B0A2A3578BC78EF239C6F7F0431F21BF28BC314",
+    "productVersion": "0.9.2632"
   },
-  "releaseNotesUrl": "https://raw.githubusercontent.com/simply3dprints/flujado-releases/3f12aa2df605ebe3114d33c03d05cef02d9003ef/docs/complete-early-access-18.26.31/RELEASE-NOTES.txt",
+  "releaseNotesUrl": "https://raw.githubusercontent.com/simply3dprints/flujado-releases/18814dc8de77124bf0df20f4acf309f51cc190f1/docs/complete-early-access-18.26.32/RELEASE-NOTES.txt",
   "highlights": [
-    "New dashboard icons and Exit & Shutdown, including Show Windows Desktop.",
-    "Guided Setup handles missing drives and adds 69 prepared flows for MaxBogey Sim, OpenTeeGolf and TGC 2019.",
-    "Faster Remote status updates and more OpenTeeGolf controls. Check the compatibility catalog for tested routes."
+    "Restores automatic update checks for FluJado Complete and the 30-Day Free Trial.",
+    "Check for updates is available in Your Hub with clear update status messages.",
+    "If the update check is missing in your existing version, install 18.26.32 once over the existing installation."
   ]
 }
