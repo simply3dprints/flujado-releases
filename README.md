@@ -2,11 +2,11 @@
 
 FluJado is a Windows hub for setting up, starting and switching between supported golf simulator workflows. Visit [flujado.com](https://flujado.com/) for product information, pricing and support.
 
-## Current commercial release · 0.9.0-beta.18.26.24
+## Current commercial release · 0.9.0-beta.18.26.31
 
-[Download Windows MSI](downloads/FluJado-Golf-Sim-Hub-0.9.0-beta.18.26.24.msi) · [Installation and activation](docs/complete-early-access-18.26.24/INSTALLATION-AND-ACTIVATION.md) · [Release notes and SHA-256](docs/complete-early-access-18.26.24/RELEASE-NOTES.txt) · [Compatibility and tested flows](COMPATIBILITY.md)
+[Download Windows MSI](downloads/FluJado-Golf-Sim-Hub-0.9.0-beta.18.26.31.msi) · [Installation and activation](docs/complete-early-access-18.26.31/INSTALLATION-AND-ACTIVATION.md) · [Release notes and SHA-256](docs/complete-early-access-18.26.31/RELEASE-NOTES.txt) · [Compatibility and tested flows](COMPATIBILITY.md)
 
-Guided Setup now prefers the current Infinite Tees installation and keeps custom and earlier installation paths available.
+Guided Setup handles missing drives and adds assisted simulator routes. This update also adds a clearer dashboard header, Exit & Shutdown and expanded Remote Controls.
 
 ## 30-day Free Trial
 
@@ -14,8 +14,8 @@ Guided Setup now prefers the current Infinite Tees installation and keeps custom
 
 ## Guides and support
 
-[Remote Controls in English](docs/beta.18.25/Remote-Controls-EN.md) · [Remote Controls in het Nederlands](docs/beta.18.25/Remote-Controls-NL.md)
+[Quick Start, dashboard controls and hotkeys](docs/complete-early-access-18.26.31/QUICK-START.md) · [Remote Controls in English](docs/complete-early-access-18.26.31/Remote-Controls-EN.md) · [Remote Controls in het Nederlands](docs/complete-early-access-18.26.31/Remote-Controls-NL.md)
 
 [Join the FluJado Discord community](https://discord.gg/A2NhXFwVbC) · [Email product support](mailto:support@flujado.com) · [Earlier releases and guides](docs/)
 
-![FluJado Remote Controls on a tablet](docs/beta.18.25/images/remote-play.png)
+![Current FluJado dashboard](docs/complete-early-access-18.26.31/images/dashboard.png)

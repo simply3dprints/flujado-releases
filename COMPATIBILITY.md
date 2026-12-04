@@ -1,8 +1,6 @@
 # FluJado compatibility and test status
 
-The 1 December Infinite Tees retest used the released FluJado 0.9.0-beta.18.26.23 with the current game path configured. Check your released FluJado version for availability of each route.
-
-Updated 2026-12-01. 194 catalogue routes, sorted by launch monitor, simulator and connector.
+Updated 2026-12-04. 263 catalogue routes, sorted by launch monitor, simulator and connector.
 
 **Flow prepared** means the route is configured. **Software tested** means the listed configuration/export/import/preview/apply checks passed for that route; it does not mean the device or complete connector was emulated. **Practically tested** records operation with real hardware. **Verified** requires a complete workflow and real shot registration for the exact route, without material functional problems. One documented physical test suffices. **Community confirmed** requires three independent external confirmations for the same route.
 
@@ -13,9 +11,12 @@ A successful connection or software test is not automatically proof of a real sh
 | Blue Tees Rainmaker | GSPro | Native / simulator only | Yes | Yes | No | No | gspro-bluetees-rainmaker |
 | Bushnell Launch Pro | Awesome Golf | Native / simulator only | Yes | Yes | No | No | awesomegolf-bushnell-lp |
 | Bushnell Launch Pro | GSPro | Native / simulator only | Yes | Yes | No | No | gspro-foresight-launch-pro |
+| Bushnell Launch Pro | MaxBogey Sim | External Open Connect connector | Yes | Yes | No | No | maxbogey-launch-pro-open-connect |
 | Bushnell Launch Pro Indoor | Awesome Golf | Native / simulator only | Yes | Yes | No | No | awesomegolf-bushnell-lpi |
 | Bushnell LPi | Drills Golf Sim | rēlā, OtherForesightPlugin.dll | Yes | Yes | No | No | drills-bushnell-lpi-rela |
+| Bushnell LPi | MaxBogey Sim | rēlā → Open Connect | Yes | Yes | No | No | maxbogey-bushnell-lpi-rela |
 | Bushnell LPi | Muni Golf Sim | rēlā, OtherForesightPlugin.dll | Yes | Yes | No | No | muni-bushnell-lpi-rela |
+| Bushnell LPi | OpenTeeGolf | rēlā → Open Connect | Yes | Yes | No | No | opentee-bushnell-lpi-rela |
 | FlightScope Gen2 | Drills Golf Sim | rēlā | Yes | Yes | No | No | drills-flightscope-gen2-rela |
 | FlightScope Gen2 | Muni Golf Sim | rēlā | Yes | Yes | No | No | muni-flightscope-gen2-rela |
 | FlightScope Gen2 | ShotForge | rēlā | Yes | Yes | No | No | shotforge-flightscope-gen2 |
@@ -23,32 +24,47 @@ A successful connection or software test is not automatically proof of a real sh
 | FlightScope Gen2 | ShotForge Classic | ShotForge Classic, rēlā | Yes | Yes | No | No | shotforgeClassic-flightscope-gen2 |
 | FlightScope Mevo Gen2 | Awesome Golf | Native / simulator only | Yes | Yes | No | No | awesomegolf-flightscope-mevo-gen2 |
 | FlightScope Mevo Gen2 | GSPro | Native / simulator only | Yes | Yes | No | No | gspro-flightscope-mevo-gen2 |
+| FlightScope Mevo Gen2 | MaxBogey Sim | External Open Connect connector | Yes | Yes | No | No | maxbogey-mevo-gen2-open-connect |
+| FlightScope Mevo Gen2 | MaxBogey Sim | rēlā → Open Connect | Yes | Yes | No | No | maxbogey-flightscope-gen2-rela |
+| FlightScope Mevo Gen2 | OpenTeeGolf | rēlā → Open Connect | Yes | Yes | No | No | opentee-flightscope-gen2-rela |
 | FlightScope Mevo Range | Awesome Golf | Native / simulator only | Yes | Yes | No | No | awesomegolf-flightscope-mevo-range |
 | FlightScope Mevo+ | Awesome Golf | Native / simulator only | Yes | Yes | No | No | awesomegolf-flightscope-mevo-plus |
 | FlightScope Mevo+ | Drills Golf Sim | rēlā | Yes | Yes | No | No | drills-mevo-plus-rela |
 | FlightScope Mevo+ | GSPro | Native / simulator only | Yes | Yes | No | No | gspro-flightscope-mevo-plus |
+| FlightScope Mevo+ | MaxBogey Sim | External Open Connect connector | Yes | Yes | No | No | maxbogey-mevo-plus-open-connect |
+| FlightScope Mevo+ | MaxBogey Sim | rēlā → Open Connect | Yes | Yes | No | No | maxbogey-mevo-plus-rela |
 | FlightScope Mevo+ | Muni Golf Sim | rēlā | Yes | Yes | No | No | muni-mevo-plus-rela |
+| FlightScope Mevo+ | OpenTeeGolf | Direct Wi-Fi | Yes | Yes | No | No | opentee-mevo-plus-direct |
+| FlightScope Mevo+ | OpenTeeGolf | FlightHook FRP | Yes | Yes | No | No | opentee-mevo-plus-frp |
+| FlightScope Mevo+ | OpenTeeGolf | FS Golf Open Connect | Yes | Yes | No | No | opentee-mevo-plus-fs-golf |
+| FlightScope Mevo+ | OpenTeeGolf | rēlā → Open Connect | Yes | Yes | No | No | opentee-mevo-plus-rela |
 | FlightScope Mevo+ | ShotForge | rēlā | Yes | Yes | No | No | shotforge-flightscope-mevo-plus |
 | FlightScope Mevo+ | ShotForge 2.x | ShotForge 2.x, rēlā | Yes | Yes | No | No | shotforge2-flightscope-mevo-plus |
 | FlightScope Mevo+ | ShotForge Classic | ShotForge Classic, rēlā | Yes | Yes | No | No | shotforgeClassic-flightscope-mevo-plus |
+| FlightScope Mevo+ | TGC 2019 | Official FlightScope TGC Interface | Yes | Yes | No | No | tgc2019-mevo-plus-official |
 | FlightScope Mevo+ / Gen2 — assisted beta | Infinite Tees | rēlā for Infinite Tees | Yes | Yes | No | No | infinite-tees-mevo-rela |
 | FlightScope Range | Awesome Golf | Native / simulator only | Yes | Yes | No | No | awesomegolf-flightscope-range |
 | FlightScope Range Gen2 | Awesome Golf | Native / simulator only | Yes | Yes | No | No | awesomegolf-flightscope-range-gen2 |
 | FlightScope X2 | Awesome Golf | Native / simulator only | Yes | Yes | No | No | awesomegolf-flightscope-x2 |
 | FlightScope X2 | Drills Golf Sim | rēlā | Yes | Yes | No | No | drills-flightscope-x2-rela |
 | FlightScope X2 | GSPro | Native / simulator only | Yes | Yes | No | No | gspro-flightscope-x2 |
+| FlightScope X2 | MaxBogey Sim | rēlā → Open Connect | Yes | Yes | No | No | maxbogey-flightscope-x2-rela |
 | FlightScope X2 | Muni Golf Sim | rēlā | Yes | Yes | No | No | muni-flightscope-x2-rela |
+| FlightScope X2 | OpenTeeGolf | rēlā → Open Connect | Yes | Yes | No | No | opentee-flightscope-x2-rela |
 | FlightScope X2 | ShotForge | rēlā | Yes | Yes | No | No | shotforge-flightscope-x2 |
 | FlightScope X2 | ShotForge 2.x | ShotForge 2.x, rēlā | Yes | Yes | No | No | shotforge2-flightscope-x2 |
 | FlightScope X2 | ShotForge Classic | ShotForge Classic, rēlā | Yes | Yes | No | No | shotforgeClassic-flightscope-x2 |
 | FlightScope X2 Elite | Awesome Golf | Native / simulator only | Yes | Yes | No | No | awesomegolf-flightscope-x2-elite |
 | FlightScope X3 | Awesome Golf | Native / simulator only | Yes | Yes | No | No | awesomegolf-flightscope-x3 |
 | FlightScope X3 | GSPro | Native / simulator only | Yes | Yes | No | No | gspro-flightscope-x3 |
+| FlightScope X3 | TGC 2019 | Official FlightScope TGC Interface | Yes | Yes | No | No | tgc2019-flightscope-x3-official |
 | FlightScope X3C | Awesome Golf | Native / simulator only | Yes | Yes | No | No | awesomegolf-flightscope-x3c |
 | FlightScope Xi | Awesome Golf | Native / simulator only | Yes | Yes | No | No | awesomegolf-flightscope-xi |
 | FlightScope Xi | Drills Golf Sim | rēlā | Yes | Yes | No | No | drills-flightscope-xi-rela |
 | FlightScope Xi | GSPro | Native / simulator only | Yes | Yes | No | No | gspro-flightscope-xi |
+| FlightScope Xi | MaxBogey Sim | rēlā → Open Connect | Yes | Yes | No | No | maxbogey-flightscope-xi-rela |
 | FlightScope Xi | Muni Golf Sim | rēlā | Yes | Yes | No | No | muni-flightscope-xi-rela |
+| FlightScope Xi | OpenTeeGolf | rēlā → Open Connect | Yes | Yes | No | No | opentee-flightscope-xi-rela |
 | FlightScope Xi | ShotForge | rēlā | Yes | Yes | No | No | shotforge-flightscope-xi |
 | FlightScope Xi | ShotForge 2.x | ShotForge 2.x, rēlā | Yes | Yes | No | No | shotforge2-flightscope-xi |
 | FlightScope Xi | ShotForge Classic | ShotForge Classic, rēlā | Yes | Yes | No | No | shotforgeClassic-flightscope-xi |
@@ -59,34 +75,49 @@ A successful connection or software test is not automatically proof of a real sh
 | Foresight Falcon | Awesome Golf | Native / simulator only | Yes | Yes | No | No | awesomegolf-foresight-falcon |
 | Foresight Falcon | GSPro | Native / simulator only | Yes | Yes | No | No | gspro-foresight-falcon |
 | Foresight GC2 | Drills Golf Sim | rēlā | Yes | Yes | No | No | drills-foresight-gc2-rela |
+| Foresight GC2 | MaxBogey Sim | rēlā → Open Connect | Yes | Yes | No | No | maxbogey-foresight-gc2-rela |
 | Foresight GC2 | Muni Golf Sim | rēlā | Yes | Yes | No | No | muni-foresight-gc2-rela |
+| Foresight GC2 | OpenTeeGolf | rēlā → Open Connect | Yes | Yes | No | No | opentee-foresight-gc2-rela |
 | Foresight GC2 | ShotForge | rēlā | Yes | Yes | No | No | shotforge-foresight-gc2 |
 | Foresight GC2 | ShotForge 2.x | ShotForge 2.x, rēlā | Yes | Yes | No | No | shotforge2-foresight-gc2 |
 | Foresight GC2 | ShotForge Classic | ShotForge Classic, rēlā | Yes | Yes | No | No | shotforgeClassic-foresight-gc2 |
 | Foresight GC2 — assisted beta | Infinite Tees | rēlā for Infinite Tees | Yes | Yes | No | No | infinite-tees-foresight-gc2-rela |
 | Foresight GC3 | Awesome Golf | Native / simulator only | Yes | Yes | No | No | awesomegolf-foresight-gc3 |
 | Foresight GC3 | GSPro | Native / simulator only | Yes | Yes | No | No | gspro-foresight-gc3 |
+| Foresight GC3 | MaxBogey Sim | External Open Connect connector | Yes | Yes | No | No | maxbogey-gc3-open-connect |
+| Foresight GC3 | MaxBogey Sim | rēlā + Foresight plug-in → Open Connect, OtherForesightPlugin.dll | Yes | Yes | No | No | maxbogey-foresight-gc3-rela |
 | Foresight GC3 | Muni Golf Sim | rēlā, OtherForesightPlugin.dll | Yes | Yes | No | No | muni-foresight-gc3-rela |
+| Foresight GC3 | OpenTeeGolf | rēlā + Foresight plug-in → Open Connect, OtherForesightPlugin.dll | Yes | Yes | No | No | opentee-foresight-gc3-rela |
 | Foresight GC3 | PurePlay | PurePlay, PurePlay Launcher, rēlā, OtherForesightPlugin.dll | Yes | Yes | No | No | pureplay-foresight-gc3-rela |
 | Foresight GC3S | Awesome Golf | Native / simulator only | Yes | Yes | No | No | awesomegolf-foresight-gc3s |
 | Foresight GCHawk | Awesome Golf | Native / simulator only | Yes | Yes | No | No | awesomegolf-foresight-gchawk |
 | Foresight GCHawk | GSPro | Native / simulator only | Yes | Yes | No | No | gspro-foresight-gchawk |
 | Foresight GCQuad | Awesome Golf | Native / simulator only | Yes | Yes | No | No | awesomegolf-foresight-gcquad |
 | Foresight GCQuad | GSPro | Native / simulator only | Yes | Yes | No | No | gspro-foresight-gcquad |
+| Foresight GCQuad | MaxBogey Sim | External Open Connect connector | Yes | Yes | No | No | maxbogey-gcquad-open-connect |
 | Foresight QuadMAX | Awesome Golf | Native / simulator only | Yes | Yes | No | No | awesomegolf-foresight-quadmax |
 | Foresight QuadMAX | GSPro | Native / simulator only | Yes | Yes | No | No | gspro-foresight-quadmax |
 | Full Swing KIT | Drills Golf Sim | rēlā | Yes | Yes | No | No | drills-full-swing-kit-rela |
 | Full Swing KIT | GSPro | Native / simulator only | Yes | Yes | No | No | gspro-full-swing-kit |
+| Full Swing KIT | MaxBogey Sim | rēlā → Open Connect | Yes | Yes | No | No | maxbogey-full-swing-kit-rela |
 | Full Swing KIT | Muni Golf Sim | rēlā | Yes | Yes | No | No | muni-full-swing-kit-rela |
+| Full Swing KIT | OpenTeeGolf | rēlā → Open Connect | Yes | Yes | No | No | opentee-full-swing-kit-rela |
 | Full Swing KIT | ShotForge | rēlā | Yes | Yes | No | No | shotforge-full-swing-kit |
 | Full Swing KIT | ShotForge 2.x | ShotForge 2.x, rēlā | Yes | Yes | No | No | shotforge2-full-swing-kit |
 | Full Swing KIT | ShotForge Classic | ShotForge Classic, rēlā | Yes | Yes | No | No | shotforgeClassic-full-swing-kit |
 | Full Swing KIT — assisted beta | Infinite Tees | rēlā for Infinite Tees | Yes | Yes | No | No | infinite-tees-full-swing-kit-rela |
 | Garmin Approach R10 | Awesome Golf | Native / simulator only | Yes | Yes | No | No | awesomegolf-garmin-r10 |
 | Garmin Approach R10 | GSPro | Native / simulator only | Yes | Yes | No | No | gspro-garmin-r10 |
+| Garmin Approach R10 | MaxBogey Sim | Direct Bluetooth | Yes | Yes | No | No | maxbogey-r10-direct |
+| Garmin Approach R10 | MaxBogey Sim | Garmin GSPro/Open Connect bridge | Yes | Yes | No | No | maxbogey-r10-open-connect |
+| Garmin Approach R10 | MaxBogey Sim | rēlā → Open Connect | Yes | Yes | No | No | maxbogey-garmin-r10-rela |
+| Garmin Approach R10 | OpenTeeGolf | Bundled Garmin R10 bridge | Yes | Yes | No | No | opentee-r10-direct |
+| Garmin Approach R10 | OpenTeeGolf | rēlā → Open Connect | Yes | Yes | No | No | opentee-garmin-r10-rela |
+| Garmin Approach R10 | TGC 2019 | ProTee SimLink | Yes | Yes | No | No | tgc2019-r10-simlink |
 | Garmin Approach R10 via Assistant | Awesome Golf | Native / simulator only | Yes | Yes | No | No | awesomegolf-garmin-r10-assistant |
 | Garmin Approach R50 | Awesome Golf | Native / simulator only | Yes | Yes | No | No | awesomegolf-garmin-r50 |
 | Garmin Approach R50 | GSPro | Native / simulator only | Yes | Yes | No | No | gspro-garmin-r50 |
+| Garmin Approach R50 | MaxBogey Sim | External Open Connect connector | Yes | Yes | No | No | maxbogey-r50-open-connect |
 | Garmin R10 | Drills Golf Sim | rēlā | Yes | Yes | No | No | drills-garmin-r10-rela |
 | Garmin R10 | Muni Golf Sim | rēlā | Yes | Yes | No | No | muni-garmin-r10-rela |
 | Garmin R10 | ShotForge | rēlā | Yes | Yes | No | No | shotforge-garmin-r10 |
@@ -94,7 +125,9 @@ A successful connection or software test is not automatically proof of a real sh
 | Garmin R10 | ShotForge Classic | ShotForge Classic, rēlā | Yes | Yes | No | No | shotforgeClassic-garmin-r10 |
 | Garmin R10 — assisted beta | Infinite Tees | rēlā for Infinite Tees | Yes | Yes | No | No | infinite-tees-garmin-r10-rela |
 | GolfJoy | Drills Golf Sim | rēlā | Yes | Yes | No | No | drills-golfjoy-rela |
+| GolfJoy | MaxBogey Sim | rēlā → Open Connect | Yes | Yes | No | No | maxbogey-golfjoy-rela |
 | GolfJoy | Muni Golf Sim | rēlā | Yes | Yes | No | No | muni-golfjoy-rela |
+| GolfJoy | OpenTeeGolf | rēlā → Open Connect | Yes | Yes | No | No | opentee-golfjoy-rela |
 | GolfJoy GDS Pro | GSPro | Native / simulator only | Yes | Yes | No | No | gspro-golfjoy-gds-pro |
 | GolfJoy GR2 | GSPro | Native / simulator only | Yes | Yes | No | No | gspro-golfjoy-gr2 |
 | GolfJoy GR3 | GSPro | Native / simulator only | Yes | Yes | No | No | gspro-golfjoy-gr3 |
@@ -114,15 +147,20 @@ A successful connection or software test is not automatically proof of a real sh
 | NVisage N1 | GSPro | NVisage N-Connect | Yes | Yes | No | No | gspro-nvisage-n1 |
 | OpenLaunch NOVA | Drills Golf Sim | rēlā | Yes | Yes | No | No | drills-nova-rela |
 | OpenLaunch NOVA | GSPro | OpenLaunch NOVA Windows app | Yes | Yes | No | No | gspro-openlaunch-nova |
+| OpenLaunch NOVA | MaxBogey Sim | rēlā → Open Connect | Yes | Yes | No | No | maxbogey-nova-rela |
 | OpenLaunch NOVA | Muni Golf Sim | rēlā | Yes | Yes | No | No | muni-nova-rela |
+| OpenLaunch NOVA | OpenTeeGolf | rēlā → Open Connect | Yes | Yes | No | No | opentee-nova-rela |
+| PiTrac | MaxBogey Sim | PiTrac Open Connect | Yes | Yes | No | No | maxbogey-pitrac-open-connect |
 | ProTee VX | Awesome Golf | Native / simulator only | Yes | Yes | Yes | Yes | awesomegolf-protee-labs |
 | ProTee VX | Drills Golf Sim | rēlā, ProTeeVXPlugin.dll | Yes | Yes | Yes | No | drills-protee-rela |
 | ProTee VX | Drills Golf Sim | rēlā, ProTeeVXPlugin.dll | Yes | Yes | Yes | Yes | drills-protee-socket-relay |
 | ProTee VX | Drills Web | Drills Web Bridge, Drills Web browser (separate profile), rēlā, ProTeeVXPlugin.dll | Yes | Yes | Yes | Yes | drills-web-protee-rela |
 | ProTee VX | GolfCore | GolfCore | Yes | Not recorded | No | No | golfcore-protee-labs |
 | ProTee VX | GSPro | Native / simulator only | Yes | Yes | Yes | Yes | gspro-default |
+| ProTee VX | MaxBogey Sim | rēlā + ProTeeVXPlugin Socket Relay → Open Connect, ProTeeVXPlugin.dll | Yes | Yes | Yes | No | maxbogey-protee-vx-rela |
 | ProTee VX | Muni Golf Sim | Native / simulator only | Yes | Yes | No | No | muni-protee-openconnect |
 | ProTee VX | Muni Golf Sim | rēlā, ProTeeVXPlugin.dll | Yes | Yes | Yes | Yes | muni-protee-rela |
+| ProTee VX | OpenTeeGolf | rēlā + ProTeeVXPlugin Socket Relay → Open Connect, ProTeeVXPlugin.dll | Yes | Yes | Yes | No | opentee-protee-vx-rela |
 | ProTee VX | ProTee Labs | Native / simulator only | Yes | Yes | Yes | No | protee-default |
 | ProTee VX | PurePlay | PurePlay, PurePlay Launcher | Yes | Yes | Yes | Yes | pureplay-protee-labs |
 | ProTee VX | ShotForge | rēlā, ProTeeVXPlugin.dll | Yes | Yes | Yes | No | shotforge-protee-rela |
@@ -132,6 +170,7 @@ A successful connection or software test is not automatically proof of a real sh
 | ProTee VX | ShotForge 2.x | VGPConnect, VX Connector, ShotForge 2.x | Yes | Yes | No | No | shotforge2-default |
 | ProTee VX | ShotForge Classic | ShotForge Classic, rēlā, ProTeeVXPlugin.dll | Yes | Yes | Yes | No | shotforgeClassic-protee-rela |
 | ProTee VX | ShotForge Classic | VGPConnect, VX Connector, ShotForge Classic | Yes | Yes | No | No | shotforgeClassic-default |
+| ProTee VX | TGC 2019 | Official ProTee Labs | Yes | Yes | No | No | tgc2019-vx-labs |
 | ProTee VX — assisted beta | Infinite Tees | VX Connector for Infinite Tees | Yes | Yes | No | No | infinite-tees-protee-vx |
 | ProTee VX — automatic beta | Infinite Tees | rēlā for Infinite Tees, ProTeeVXPlugin.dll | Yes | Yes | Yes | Yes | infinite-tees-protee-rela |
 | Rapsodo MLM2PRO | Awesome Golf | Native / simulator only | Yes | Yes | No | No | awesomegolf-rapsodo-mlm2pro |
@@ -139,7 +178,11 @@ A successful connection or software test is not automatically proof of a real sh
 | Rapsodo MLM2PRO | Drills Web | Drills Web Bridge, Drills Web browser (separate profile), rēlā for Rapsodo MLM2PRO (USB), MLM2ProPlugin.dll | Yes | Not recorded | No | No | drillsWeb-mlm2pro-usb-rela |
 | Rapsodo MLM2PRO | GSPro | Native / simulator only | Yes | Yes | No | No | gspro-rapsodo-mlm2pro |
 | Rapsodo MLM2PRO | Infinite Tees | rēlā for Rapsodo MLM2PRO (USB), MLM2ProPlugin.dll | Yes | Not recorded | No | No | infiniteTees-mlm2pro-usb-rela |
+| Rapsodo MLM2PRO | MaxBogey Sim | External Open Connect connector | Yes | Yes | No | No | maxbogey-rapsodo-open-connect |
+| Rapsodo MLM2PRO | MaxBogey Sim | rēlā + MLM2PRO USB plug-in → Open Connect, MLM2ProPlugin.dll | Yes | Yes | No | No | maxbogey-mlm2pro-usb-rela |
 | Rapsodo MLM2PRO | Muni Golf Sim | rēlā for Rapsodo MLM2PRO (USB), MLM2ProPlugin.dll | Yes | Not recorded | No | No | muni-mlm2pro-usb-rela |
+| Rapsodo MLM2PRO | OpenTeeGolf | MLM2PRO Connector | Yes | Yes | No | No | opentee-mlm2pro-community |
+| Rapsodo MLM2PRO | OpenTeeGolf | rēlā + MLM2PRO USB plug-in → Open Connect, MLM2ProPlugin.dll | Yes | Yes | No | No | opentee-mlm2pro-usb-rela |
 | Rapsodo MLM2PRO | ShotForge | rēlā for Rapsodo MLM2PRO (USB), MLM2ProPlugin.dll | Yes | Not recorded | No | No | shotforge-mlm2pro-usb-rela |
 | Rapsodo MLM2PRO | ShotForge | rēlā, MLM2ProPlugin.dll | Yes | Yes | No | No | shotforge-rapsodo-mlm2pro |
 | Rapsodo MLM2PRO | ShotForge 2.x | ShotForge 2.x, rēlā for Rapsodo MLM2PRO (USB), MLM2ProPlugin.dll | Yes | Not recorded | No | No | shotforge2-mlm2pro-usb-rela |
@@ -152,25 +195,39 @@ A successful connection or software test is not automatically proof of a real sh
 | SkyTrak + | GSPro | SkyTrak with OpenSkyPlus2 | Yes | Yes | No | No | gspro-skytrak-plus |
 | SkyTrak Max | Drills Golf Sim | rēlā | Yes | Yes | No | No | drills-skytrak-max-rela |
 | SkyTrak MAX | GSPro | SkyTrak with OpenSkyPlus2 | Yes | Yes | No | No | gspro-skytrak-max |
+| SkyTrak Max | MaxBogey Sim | rēlā → Open Connect | Yes | Yes | No | No | maxbogey-skytrak-max-rela |
 | SkyTrak Max | Muni Golf Sim | rēlā | Yes | Yes | No | No | muni-skytrak-max-rela |
+| SkyTrak Max | OpenTeeGolf | rēlā → Open Connect | Yes | Yes | No | No | opentee-skytrak-max-rela |
 | SkyTrak OG | Drills Golf Sim | rēlā | Yes | Yes | No | No | drills-skytrak-og-rela |
 | SkyTrak OG | GSPro | SkyTrak with OpenSkyPlus2 | Yes | Yes | No | No | gspro-skytrak-og |
+| SkyTrak OG | MaxBogey Sim | External Open Connect connector | Yes | Yes | No | No | maxbogey-skytrak-og-open-connect |
+| SkyTrak OG | MaxBogey Sim | rēlā → Open Connect | Yes | Yes | No | No | maxbogey-skytrak-og-rela |
 | SkyTrak OG | Muni Golf Sim | rēlā | Yes | Yes | No | No | muni-skytrak-og-rela |
+| SkyTrak OG | OpenTeeGolf | rēlā → Open Connect | Yes | Yes | No | No | opentee-skytrak-og-rela |
 | SkyTrak OG | ShotForge | rēlā | Yes | Yes | No | No | shotforge-skytrak-og |
 | SkyTrak OG | ShotForge 2.x | ShotForge 2.x, rēlā | Yes | Yes | No | No | shotforge2-skytrak-og |
 | SkyTrak OG | ShotForge Classic | ShotForge Classic, rēlā | Yes | Yes | No | No | shotforgeClassic-skytrak-og |
+| SkyTrak OG | TGC 2019 | Official SkyTrak TGC Interface | Yes | Yes | No | No | tgc2019-skytrak-og-official |
 | SkyTrak — assisted beta | Infinite Tees | rēlā for Infinite Tees | Yes | Yes | No | No | infinite-tees-skytrak-rela |
 | SkyTrak+ | Drills Golf Sim | rēlā | Yes | Yes | No | No | drills-skytrak-plus-rela |
+| SkyTrak+ | MaxBogey Sim | External Open Connect connector | Yes | Yes | No | No | maxbogey-skytrak-plus-open-connect |
+| SkyTrak+ | MaxBogey Sim | rēlā → Open Connect | Yes | Yes | No | No | maxbogey-skytrak-plus-rela |
 | SkyTrak+ | Muni Golf Sim | rēlā | Yes | Yes | No | No | muni-skytrak-plus-rela |
+| SkyTrak+ | OpenTeeGolf | rēlā → Open Connect | Yes | Yes | No | No | opentee-skytrak-plus-rela |
 | SkyTrak+ | ShotForge | rēlā | Yes | Yes | No | No | shotforge-skytrak-plus |
 | SkyTrak+ | ShotForge 2.x | ShotForge 2.x, rēlā | Yes | Yes | No | No | shotforge2-skytrak-plus |
 | SkyTrak+ | ShotForge Classic | ShotForge Classic, rēlā | Yes | Yes | No | No | shotforgeClassic-skytrak-plus |
+| SkyTrak+ | TGC 2019 | Official SkyTrak+ TGC Interface | Yes | Yes | No | No | tgc2019-skytrak-plus-official |
 | SkyTrak+ — assisted beta | Infinite Tees | rēlā for Infinite Tees | Yes | Yes | No | No | infinite-tees-skytrak-plus-rela |
 | Square HE — assisted beta | Infinite Tees | rēlā for Infinite Tees | Yes | Yes | No | No | infinite-tees-square-he-rela |
 | Square Home Edition | Awesome Golf | Native / simulator only | Yes | Yes | No | No | awesomegolf-square-home |
 | Square Home Edition | Drills Golf Sim | rēlā | Yes | Yes | No | No | drills-square-he-rela |
 | Square Home Edition | GSPro | Native / simulator only | Yes | Yes | No | No | gspro-square-home |
+| Square Home Edition | MaxBogey Sim | Direct Bluetooth | Yes | Yes | No | No | maxbogey-square-home-direct |
+| Square Home Edition | MaxBogey Sim | rēlā → Open Connect | Yes | Yes | No | No | maxbogey-square-he-rela |
 | Square Home Edition | Muni Golf Sim | rēlā | Yes | Yes | No | No | muni-square-he-rela |
+| Square Home Edition | OpenTeeGolf | Bundled Square Golf bridge | Yes | Yes | No | No | opentee-square-home-direct |
+| Square Home Edition | OpenTeeGolf | rēlā → Open Connect | Yes | Yes | No | No | opentee-square-he-rela |
 | Square Home Edition | ShotForge | rēlā | Yes | Yes | No | No | shotforge-square-home |
 | Square Home Edition | ShotForge 2.x | ShotForge 2.x, rēlā | Yes | Yes | No | No | shotforge2-square-home |
 | Square Home Edition | ShotForge Classic | ShotForge Classic, rēlā | Yes | Yes | No | No | shotforgeClassic-square-home |
@@ -178,8 +235,12 @@ A successful connection or software test is not automatically proof of a real sh
 | Square Omni | Drills Golf Sim | rēlā | Yes | Yes | Yes | Yes | drills-square-omni-rela |
 | Square Omni | Drills Web | Drills Web Bridge, Drills Web browser (separate profile), rēlā | Yes | Yes | Yes | Yes | drills-web-square-omni-rela |
 | Square Omni | GSPro | Native / simulator only | Yes | Yes | Yes | Yes | gspro-square-omni |
+| Square Omni | MaxBogey Sim | Direct Bluetooth | Yes | Yes | Yes | No | maxbogey-omni-bluetooth |
+| Square Omni | MaxBogey Sim | rēlā → Open Connect | Yes | Yes | No | No | maxbogey-square-omni-rela |
 | Square Omni | Muni Golf Sim | Muni Launch Monitor Connect | Yes | Yes | No | No | muni-square-omni-native |
 | Square Omni | Muni Golf Sim | rēlā | Yes | Yes | Yes | Yes | muni-square-omni-rela |
+| Square Omni | OpenTeeGolf | Bundled Square Golf bridge | Yes | Yes | Yes | No | opentee-omni-square-bridge |
+| Square Omni | OpenTeeGolf | rēlā → Open Connect | Yes | Yes | No | No | opentee-square-omni-rela |
 | Square Omni | PurePlay | PurePlay Launcher, PurePlay | Yes | Yes | Yes | Yes | pureplay-square-omni-native |
 | Square Omni | ShotForge | rēlā | Yes | Yes | Yes | Yes | shotforge-square-omni |
 | Square Omni | ShotForge 2.x | ShotForge 2.x, rēlā | Yes | Yes | No | No | shotforge2-square-omni |
@@ -197,11 +258,17 @@ A successful connection or software test is not automatically proof of a real sh
 | Uneekor | ShotForge Classic | ShotForge Classic, Uneekor standalone connector (SimAdmin; select your installed EXE) | Yes | Yes | No | No | shotforgeClassic-simadmin-uneekor |
 | Uneekor EYE MINI | Awesome Golf | Native / simulator only | Yes | Yes | No | No | awesomegolf-uneekor-eye-mini |
 | Uneekor EYE MINI | GSPro | Uneekor Launcher, Uneekor Third-party Connector | Yes | Yes | No | No | gspro-uneekor-eye-mini |
+| Uneekor EYE MINI | MaxBogey Sim | Uneekor View / Launcher → Open Connect | Yes | Yes | No | No | maxbogey-uneekor-eye-mini-open-connect |
 | Uneekor EYE MINI LITE | GSPro | Uneekor Launcher, Uneekor Third-party Connector | Yes | Yes | No | No | gspro-uneekor-eye-mini-lite |
 | Uneekor EYE XO | GSPro | Uneekor Launcher, Uneekor Third-party Connector | Yes | Yes | No | No | gspro-uneekor-eye-xo |
+| Uneekor EYE XO | MaxBogey Sim | Uneekor View / Launcher → Open Connect | Yes | Yes | No | No | maxbogey-uneekor-eye-xo-open-connect |
+| Uneekor EYE XO | TGC 2019 | Official Uneekor Launcher | Yes | Yes | No | No | tgc2019-eye-xo-uneekor-launcher |
 | Uneekor EYE XO2 | GSPro | Uneekor Launcher, Uneekor Third-party Connector | Yes | Yes | No | No | gspro-uneekor-eye-xo2 |
 | Uneekor EYE XR | GSPro | Uneekor Launcher, Uneekor Third-party Connector | Yes | Yes | No | No | gspro-uneekor-eye-xr |
 | Uneekor QED | GSPro | Uneekor Launcher, Uneekor Third-party Connector | Yes | Yes | No | No | gspro-uneekor-qed |
+| Uneekor QED | MaxBogey Sim | Uneekor View / Launcher → Open Connect | Yes | Yes | No | No | maxbogey-uneekor-qed-open-connect |
+| Uneekor QED | TGC 2019 | Official Uneekor Launcher | Yes | Yes | No | No | tgc2019-qed-uneekor-launcher |
+| Voice Caddie SC4 | MaxBogey Sim | Voice Caddie Open Connect connector | Yes | Yes | No | No | maxbogey-voice-caddie-sc4-open-connect |
 | VTrack | Drills Golf Sim | Native / simulator only | Yes | Yes | No | No | drills-vtrack-native |
 | VTrack | Muni Golf Sim | Native / simulator only | Yes | Yes | No | No | muni-vtrack-native |
 
@@ -223,8 +290,12 @@ For rows marked Yes, configuration validation and the ChatGPT export/import/prev
   - The Hub can report a startup timeout even when Drills Web is playable. This behavior is separate from verified shot delivery.
 - **gspro-default**: Operator confirmed ProTee VX to GSPro startup and software switching worked. Local development setup; closed-beta clean installation and reboot checklist pending. 2026-11-17: Started and returned to GSPro with the VX. Safe aim input was delivered. The release acceptance run used no shots.
   - Verified: 17 and 24 November: native VX route started, detected the ball and switched back successfully. On 24 November the operator confirmed real shots on this installed and tested route.
+- **maxbogey-protee-vx-rela**: 2026-12-04 on internal 18.26.29: MaxBogey Sim 1.0.5 accepted the local rēlā 0.1.4.2 Open Connect connection. ProTee Labs 1.12.21.0 was connected to the rēlā ProTee plugin in Socket Relay mode and rēlā showed Ready. The operator confirmed a real shot from the VX hitting area on the MaxBogey driving range while GSPro and GSPconnect were closed.
+  - Assisted route. Use Connect > Other monitor in MaxBogey. Labs opened GSPro during the initial test startup on a PC with GSPro installed. A clean start on a PC without GSPro remains to be checked.
 - **muni-protee-rela**: 20 October 2026: two VX shots in Muni and Muni > GSPro > Muni switching with real shots confirmed. Automatic startup passed after one initial Labs startup miss. 2026-11-17: The simulator launched on the projector and the safe aim input was delivered. The release acceptance run used no shots.
   - Verified: 20 October: two real VX shots and GSPro round trip. On 24 November the same rēlā Open Connect 9210 route became ready on Optoma and switched back to GSPro.
+- **opentee-protee-vx-rela**: 2026-12-04 on internal 18.26.29: ProTee Labs 1.12.21.0 sent VX data to the rēlā 0.1.4.2 ProTee plugin in Socket Relay mode. OpenTeeGolf Unreal 0.38.0 received a user-confirmed real shot on its FS Golf (OpenConnect) receiver. On the return switch, its dedicated rēlā option showed GOLF_SIM ready and the operator confirmed a visible ball flight in Driving Range. GSPro and GSPconnect were closed during these shots.
+  - Assisted route. Use ProTee Labs and the rēlā ProTee VX plugin; rēlā's GSPro/Open Connect output is directed to OpenTeeGolf on this PC. Labs opened GSPro during startup on a PC with GSPro installed. A clean start on a PC without GSPro remains to be checked. On the Optoma, 1920 × 1080 Windowed is a workaround for clipped controls.
 - **protee-default**: Operator confirmed the standalone ProTee tile and switching worked on the local simulator PC. 2026-11-17: PurePlay to ProTee Labs passed. The video-forward command was delivered. The release acceptance run used no shots.
 - **pureplay-protee-labs**: 2026-11-17: The automatic VX flow and switch from PurePlay to ProTee Labs passed. Safe aim input was delivered. The release acceptance run used no shots.
   - Verified: 17 and 24 November: actual game and automatic Labs connection, GSPro round trip and game/launcher close. Operator confirms real VX shots. Manual window selection may occasionally be needed.
@@ -246,8 +317,12 @@ For rows marked Yes, configuration validation and the ChatGPT export/import/prev
   - Connection status is separate from physical ball-presence detection. Automatic recovery from a connection loss during play was outside this verification.
 - **gspro-square-omni**: Operator explicitly confirmed a real Square Omni shot arrived in GSPro through the direct native route.
   - Verified: The owner explicitly confirmed real Omni shots in GSPro on the direct native route. The documented direct start and shot evidence apply to this profile only.
+- **maxbogey-omni-bluetooth**: 2026-12-04 on MaxBogey Sim 1.0.5: direct Bluetooth connection to Square Omni, Hitting area Ready and a user-confirmed real shot on the range (41.1 m carry). The hardware test used MaxBogey's own UI.
+  - Assisted profile in development. Complete Hub switching and Close All acceptance pending.
 - **muni-square-omni-rela**: 20 October 2026: four Omni shots in Muni with data and no interruption confirmed; automatic startup and ball detection passed. GSPro switching excluded by user.
   - Verified: 20 October: automatic startup and ball detection followed by four real shots without interruption. The tested route uses rēlā and Muni Open Connect on TCP 9210. The owner reconfirmed real shots. A separate GSPro cross-switch was outside that test.
+- **opentee-omni-square-bridge**: 2026-12-04 on OpenTeeGolf Unreal 0.38.0: the simulator's bundled Square Golf bridge connected to the Omni, reported ready and recorded the user-confirmed shot (52 yd carry) on the driving range.
+  - Assisted profile in development. On the 2880 × 1980 Optoma, use 1920 × 1080 Windowed if the controls on the right are cut off.
 - **pureplay-square-omni-native**: Operator confirmed a real Omni shot on the PurePlay range after restarting with Omni already on.
   - Verified: 24 November: native Bluetooth, Optoma Floating Island, right-handed BallDetected to NotReady to BallDetected and user-confirmed shots, followed by confirmed game/launcher close when switching to Awesome Golf. Manual window selection may occasionally be needed.
   - PurePlay may occasionally lose focus after startup. Use Back to PurePlay in FluJado Remote or select the PurePlay window.

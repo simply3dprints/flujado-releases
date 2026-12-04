@@ -1,5 +1,5 @@
 ﻿{
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-04",
   "hardwareEmulation": false,
   "profiles": [
     {
@@ -36,6 +36,18 @@
       "softwareTestDate": "2026-11-05"
     },
     {
+      "profileId": "maxbogey-launch-pro-open-connect",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-04"
+    },
+    {
       "profileId": "awesomegolf-bushnell-lpi",
       "flowPrepared": true,
       "softwareTested": true,
@@ -58,6 +70,18 @@
       "softwareTestDate": "2026-11-05"
     },
     {
+      "profileId": "maxbogey-bushnell-lpi-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-04"
+    },
+    {
       "profileId": "muni-bushnell-lpi-rela",
       "flowPrepared": true,
       "softwareTested": true,
@@ -67,6 +91,18 @@
         "Proposal preview and apply round-trip"
       ],
       "softwareTestDate": "2026-11-05"
+    },
+    {
+      "profileId": "opentee-bushnell-lpi-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-04"
     },
     {
       "profileId": "drills-flightscope-gen2-rela",
@@ -146,6 +182,42 @@
       "softwareTestDate": "2026-11-05"
     },
     {
+      "profileId": "maxbogey-mevo-gen2-open-connect",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-04"
+    },
+    {
+      "profileId": "maxbogey-flightscope-gen2-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-04"
+    },
+    {
+      "profileId": "opentee-flightscope-gen2-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-04"
+    },
+    {
       "profileId": "awesomegolf-flightscope-mevo-range",
       "flowPrepared": true,
       "softwareTested": true,
@@ -190,6 +262,30 @@
       "softwareTestDate": "2026-11-05"
     },
     {
+      "profileId": "maxbogey-mevo-plus-open-connect",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-04"
+    },
+    {
+      "profileId": "maxbogey-mevo-plus-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-04"
+    },
+    {
       "profileId": "muni-mevo-plus-rela",
       "flowPrepared": true,
       "softwareTested": true,
@@ -199,6 +295,54 @@
         "Proposal preview and apply round-trip"
       ],
       "softwareTestDate": "2026-11-05"
+    },
+    {
+      "profileId": "opentee-mevo-plus-direct",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-04"
+    },
+    {
+      "profileId": "opentee-mevo-plus-frp",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-04"
+    },
+    {
+      "profileId": "opentee-mevo-plus-fs-golf",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-04"
+    },
+    {
+      "profileId": "opentee-mevo-plus-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-04"
     },
     {
       "profileId": "shotforge-flightscope-mevo-plus",
@@ -232,6 +376,18 @@
         "Proposal preview and apply round-trip"
       ],
       "softwareTestDate": "2026-11-05"
+    },
+    {
+      "profileId": "tgc2019-mevo-plus-official",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-04"
     },
     {
       "profileId": "infinite-tees-mevo-rela",
@@ -300,6 +456,18 @@
       "softwareTestDate": "2026-11-05"
     },
     {
+      "profileId": "maxbogey-flightscope-x2-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-04"
+    },
+    {
       "profileId": "muni-flightscope-x2-rela",
       "flowPrepared": true,
       "softwareTested": true,
@@ -309,6 +477,18 @@
         "Proposal preview and apply round-trip"
       ],
       "softwareTestDate": "2026-11-05"
+    },
+    {
+      "profileId": "opentee-flightscope-x2-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-04"
     },
     {
       "profileId": "shotforge-flightscope-x2",
@@ -377,6 +557,18 @@
       "softwareTestDate": "2026-11-05"
     },
     {
+      "profileId": "tgc2019-flightscope-x3-official",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-04"
+    },
+    {
       "profileId": "awesomegolf-flightscope-x3c",
       "flowPrepared": true,
       "softwareTested": true,
@@ -421,6 +613,18 @@
       "softwareTestDate": "2026-11-05"
     },
     {
+      "profileId": "maxbogey-flightscope-xi-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-04"
+    },
+    {
       "profileId": "muni-flightscope-xi-rela",
       "flowPrepared": true,
       "softwareTested": true,
@@ -430,6 +634,18 @@
         "Proposal preview and apply round-trip"
       ],
       "softwareTestDate": "2026-11-05"
+    },
+    {
+      "profileId": "opentee-flightscope-xi-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-04"
     },
     {
       "profileId": "shotforge-flightscope-xi",
@@ -542,6 +758,18 @@
       "softwareTestDate": "2026-11-05"
     },
     {
+      "profileId": "maxbogey-foresight-gc2-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-04"
+    },
+    {
       "profileId": "muni-foresight-gc2-rela",
       "flowPrepared": true,
       "softwareTested": true,
@@ -551,6 +779,18 @@
         "Proposal preview and apply round-trip"
       ],
       "softwareTestDate": "2026-11-05"
+    },
+    {
+      "profileId": "opentee-foresight-gc2-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-04"
     },
     {
       "profileId": "shotforge-foresight-gc2",
@@ -619,6 +859,30 @@
       "softwareTestDate": "2026-11-05"
     },
     {
+      "profileId": "maxbogey-gc3-open-connect",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-04"
+    },
+    {
+      "profileId": "maxbogey-foresight-gc3-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-04"
+    },
+    {
       "profileId": "muni-foresight-gc3-rela",
       "flowPrepared": true,
       "softwareTested": true,
@@ -627,6 +891,18 @@
         "Evidence recorded in the November 17 inventory. The source does not give an execution date."
       ],
       "softwareTestDate": "2026-11-17"
+    },
+    {
+      "profileId": "opentee-foresight-gc3-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-04"
     },
     {
       "profileId": "pureplay-foresight-gc3-rela",
@@ -694,6 +970,18 @@
       "softwareTestDate": "2026-11-05"
     },
     {
+      "profileId": "maxbogey-gcquad-open-connect",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-04"
+    },
+    {
       "profileId": "awesomegolf-foresight-quadmax",
       "flowPrepared": true,
       "softwareTested": true,
@@ -738,6 +1026,18 @@
       "softwareTestDate": "2026-11-05"
     },
     {
+      "profileId": "maxbogey-full-swing-kit-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-04"
+    },
+    {
       "profileId": "muni-full-swing-kit-rela",
       "flowPrepared": true,
       "softwareTested": true,
@@ -747,6 +1047,18 @@
         "Proposal preview and apply round-trip"
       ],
       "softwareTestDate": "2026-11-05"
+    },
+    {
+      "profileId": "opentee-full-swing-kit-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-04"
     },
     {
       "profileId": "shotforge-full-swing-kit",
@@ -815,6 +1127,78 @@
       "softwareTestDate": "2026-11-05"
     },
     {
+      "profileId": "maxbogey-r10-direct",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-04"
+    },
+    {
+      "profileId": "maxbogey-r10-open-connect",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-04"
+    },
+    {
+      "profileId": "maxbogey-garmin-r10-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-04"
+    },
+    {
+      "profileId": "opentee-r10-direct",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-04"
+    },
+    {
+      "profileId": "opentee-garmin-r10-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-04"
+    },
+    {
+      "profileId": "tgc2019-r10-simlink",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-04"
+    },
+    {
       "profileId": "awesomegolf-garmin-r10-assistant",
       "flowPrepared": true,
       "softwareTested": true,
@@ -846,6 +1230,18 @@
         "Proposal preview and apply round-trip"
       ],
       "softwareTestDate": "2026-11-05"
+    },
+    {
+      "profileId": "maxbogey-r50-open-connect",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-04"
     },
     {
       "profileId": "drills-garmin-r10-rela",
@@ -925,6 +1321,18 @@
       "softwareTestDate": "2026-11-05"
     },
     {
+      "profileId": "maxbogey-golfjoy-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-04"
+    },
+    {
       "profileId": "muni-golfjoy-rela",
       "flowPrepared": true,
       "softwareTested": true,
@@ -934,6 +1342,18 @@
         "Proposal preview and apply round-trip"
       ],
       "softwareTestDate": "2026-11-05"
+    },
+    {
+      "profileId": "opentee-golfjoy-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-04"
     },
     {
       "profileId": "gspro-golfjoy-gds-pro",
@@ -1145,6 +1565,18 @@
       "softwareTestDate": "2026-11-05"
     },
     {
+      "profileId": "maxbogey-nova-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-04"
+    },
+    {
       "profileId": "muni-nova-rela",
       "flowPrepared": true,
       "softwareTested": true,
@@ -1154,6 +1586,30 @@
         "Proposal preview and apply round-trip"
       ],
       "softwareTestDate": "2026-11-05"
+    },
+    {
+      "profileId": "opentee-nova-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-04"
+    },
+    {
+      "profileId": "maxbogey-pitrac-open-connect",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-04"
     },
     {
       "profileId": "awesomegolf-protee-labs",
@@ -1219,6 +1675,18 @@
       "softwareTestDate": "2026-11-17"
     },
     {
+      "profileId": "maxbogey-protee-vx-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-04"
+    },
+    {
       "profileId": "muni-protee-openconnect",
       "flowPrepared": true,
       "softwareTested": true,
@@ -1240,6 +1708,18 @@
         "Clean beta.18.25 MSI live VX workflow. The simulator launched on the projector and the safe aim input was delivered."
       ],
       "softwareTestDate": "2026-11-17"
+    },
+    {
+      "profileId": "opentee-protee-vx-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-04"
     },
     {
       "profileId": "protee-default",
@@ -1342,6 +1822,18 @@
       "softwareTestDate": "2026-11-05"
     },
     {
+      "profileId": "tgc2019-vx-labs",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-04"
+    },
+    {
       "profileId": "infinite-tees-protee-vx",
       "flowPrepared": true,
       "softwareTested": true,
@@ -1407,11 +1899,59 @@
       "softwareTestDate": ""
     },
     {
+      "profileId": "maxbogey-rapsodo-open-connect",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-04"
+    },
+    {
+      "profileId": "maxbogey-mlm2pro-usb-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-04"
+    },
+    {
       "profileId": "muni-mlm2pro-usb-rela",
       "flowPrepared": true,
       "softwareTested": false,
       "softwareTestScope": [],
       "softwareTestDate": ""
+    },
+    {
+      "profileId": "opentee-mlm2pro-community",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-04"
+    },
+    {
+      "profileId": "opentee-mlm2pro-usb-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-04"
     },
     {
       "profileId": "shotforge-mlm2pro-usb-rela",
@@ -1530,6 +2070,18 @@
       "softwareTestDate": "2026-11-05"
     },
     {
+      "profileId": "maxbogey-skytrak-max-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-04"
+    },
+    {
       "profileId": "muni-skytrak-max-rela",
       "flowPrepared": true,
       "softwareTested": true,
@@ -1539,6 +2091,18 @@
         "Proposal preview and apply round-trip"
       ],
       "softwareTestDate": "2026-11-05"
+    },
+    {
+      "profileId": "opentee-skytrak-max-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-04"
     },
     {
       "profileId": "drills-skytrak-og-rela",
@@ -1563,6 +2127,30 @@
       "softwareTestDate": "2026-11-05"
     },
     {
+      "profileId": "maxbogey-skytrak-og-open-connect",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-04"
+    },
+    {
+      "profileId": "maxbogey-skytrak-og-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-04"
+    },
+    {
       "profileId": "muni-skytrak-og-rela",
       "flowPrepared": true,
       "softwareTested": true,
@@ -1572,6 +2160,18 @@
         "Proposal preview and apply round-trip"
       ],
       "softwareTestDate": "2026-11-05"
+    },
+    {
+      "profileId": "opentee-skytrak-og-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-04"
     },
     {
       "profileId": "shotforge-skytrak-og",
@@ -1607,6 +2207,18 @@
       "softwareTestDate": "2026-11-05"
     },
     {
+      "profileId": "tgc2019-skytrak-og-official",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-04"
+    },
+    {
       "profileId": "infinite-tees-skytrak-rela",
       "flowPrepared": true,
       "softwareTested": true,
@@ -1629,6 +2241,30 @@
       "softwareTestDate": "2026-11-05"
     },
     {
+      "profileId": "maxbogey-skytrak-plus-open-connect",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-04"
+    },
+    {
+      "profileId": "maxbogey-skytrak-plus-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-04"
+    },
+    {
       "profileId": "muni-skytrak-plus-rela",
       "flowPrepared": true,
       "softwareTested": true,
@@ -1638,6 +2274,18 @@
         "Proposal preview and apply round-trip"
       ],
       "softwareTestDate": "2026-11-05"
+    },
+    {
+      "profileId": "opentee-skytrak-plus-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-04"
     },
     {
       "profileId": "shotforge-skytrak-plus",
@@ -1671,6 +2319,18 @@
         "Proposal preview and apply round-trip"
       ],
       "softwareTestDate": "2026-11-05"
+    },
+    {
+      "profileId": "tgc2019-skytrak-plus-official",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-04"
     },
     {
       "profileId": "infinite-tees-skytrak-plus-rela",
@@ -1728,6 +2388,30 @@
       "softwareTestDate": "2026-11-05"
     },
     {
+      "profileId": "maxbogey-square-home-direct",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-04"
+    },
+    {
+      "profileId": "maxbogey-square-he-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-04"
+    },
+    {
       "profileId": "muni-square-he-rela",
       "flowPrepared": true,
       "softwareTested": true,
@@ -1737,6 +2421,30 @@
         "Proposal preview and apply round-trip"
       ],
       "softwareTestDate": "2026-11-05"
+    },
+    {
+      "profileId": "opentee-square-home-direct",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-04"
+    },
+    {
+      "profileId": "opentee-square-he-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-04"
     },
     {
       "profileId": "shotforge-square-home",
@@ -1816,6 +2524,30 @@
       "softwareTestDate": "2026-11-05"
     },
     {
+      "profileId": "maxbogey-omni-bluetooth",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-04"
+    },
+    {
+      "profileId": "maxbogey-square-omni-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-04"
+    },
+    {
       "profileId": "muni-square-omni-native",
       "flowPrepared": true,
       "softwareTested": true,
@@ -1836,6 +2568,30 @@
         "Proposal preview and apply round-trip"
       ],
       "softwareTestDate": "2026-11-05"
+    },
+    {
+      "profileId": "opentee-omni-square-bridge",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-04"
+    },
+    {
+      "profileId": "opentee-square-omni-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-04"
     },
     {
       "profileId": "pureplay-square-omni-native",
@@ -2023,6 +2779,18 @@
       "softwareTestDate": "2026-11-05"
     },
     {
+      "profileId": "maxbogey-uneekor-eye-mini-open-connect",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-04"
+    },
+    {
       "profileId": "gspro-uneekor-eye-mini-lite",
       "flowPrepared": true,
       "softwareTested": true,
@@ -2043,6 +2811,30 @@
         "Proposal preview and apply round-trip"
       ],
       "softwareTestDate": "2026-11-05"
+    },
+    {
+      "profileId": "maxbogey-uneekor-eye-xo-open-connect",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-04"
+    },
+    {
+      "profileId": "tgc2019-eye-xo-uneekor-launcher",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-04"
     },
     {
       "profileId": "gspro-uneekor-eye-xo2",
@@ -2076,6 +2868,42 @@
         "Proposal preview and apply round-trip"
       ],
       "softwareTestDate": "2026-11-05"
+    },
+    {
+      "profileId": "maxbogey-uneekor-qed-open-connect",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-04"
+    },
+    {
+      "profileId": "tgc2019-qed-uneekor-launcher",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-04"
+    },
+    {
+      "profileId": "maxbogey-voice-caddie-sc4-open-connect",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-04"
     },
     {
       "profileId": "drills-vtrack-native",

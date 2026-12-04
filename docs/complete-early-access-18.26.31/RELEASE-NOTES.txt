@@ -1,0 +1,40 @@
+# FluJado 0.9.0-beta.18.26.31
+
+Released 4 December 2026.
+
+## What’s new at a glance
+
+- New dashboard icons and Exit & Shutdown, including Show Windows Desktop.
+- Guided Setup handles missing drives and adds 69 prepared flows for MaxBogey Sim, OpenTeeGolf and TGC 2019.
+- Faster Remote status updates and more OpenTeeGolf controls. Check the compatibility catalog for tested routes.
+
+## New features
+
+- The dashboard header brings together the Remote switch, fullscreen, Settings and Exit & Shutdown. The controls are also visible in Presentation Mode.
+- The power menu can show the Windows desktop, exit FluJado, close managed simulators and FluJado, or ask Windows to shut down after a separate confirmation.
+- Assisted routes cover MaxBogey Sim, OpenTeeGolf and TGC 2019. The catalog adds 69 prepared flows and records practical testing for new Square Omni and ProTee VX combinations.
+
+## Improvements
+
+- Remote refreshes the active simulator more quickly by reducing repeated Windows process checks. OpenTeeGolf adds Shot data, Weather and time of day, Frame rate and the documented Free view shortcut.
+- OpenTeeGolf and MaxBogey workflow switches were tested from an iPhone. On the MaxBogey Driving Range, Show / hide panels works on iPhone. Use Trackpad to click a target and Back to MaxBogey Sim if Trackpad is paused.
+
+## Bug fixes
+
+- Guided Setup continues finding installed software when an old path points to an unavailable drive or contains quotation marks.
+
+## Known limitations
+
+- The catalog includes 263 Prepared, 254 Software tested, 25 Practically tested and 16 Verified routes. These levels overlap. Prepared routes may need manual setup or additional testing.
+- TGC 2019 routes are assisted. Licensed play and the Square Omni/rēlā route still need practical validation.
+- The MaxBogey Driving Range uses clicked targets. The arrow buttons do not select them. OpenTeeGolf Free view is documented and camera movement still needs practical validation.
+
+## Update and trial
+
+Install over your existing version to retain workflows, settings and licence. The 30-day Free Trial remains available on [flujado.com](https://flujado.com/) without a payment card or subscription.
+
+- Windows Installer version 0.9.2631
+- 79,777,792 bytes
+- SHA-256 `EA5993AE7AA41FCF6FCBDC3F2747252C24FCE9374680651A6EA2F9F40802C855`
+
+[Installation and activation](INSTALLATION-AND-ACTIVATION.md) · [Quick Start and controls](QUICK-START.md) · [Compatibility catalog](../../COMPATIBILITY.md)
