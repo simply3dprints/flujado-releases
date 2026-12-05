@@ -1,20 +1,18 @@
 {
   "product": "GolfSimHub",
-  "version": "0.9.0-beta.18.26.32",
+  "version": "0.9.0-beta.18.26.33",
   "installerUrl": "https://raw.githubusercontent.com/simply3dprints/flujado-releases/42795512d73fa490564c23c8c84fbc904550ee2f/downloads/FluJado-MSI-Transition-0.9.0-beta.18.24.exe",
   "sha256": "49c479fe1085f35b86980890e7c47ac29fc848cf7edae7c812b0d292e3e8cc63",
   "signingStatus": "unsigned-beta",
   "installerType": "msi",
   "legacyInstallerPurpose": "one-time-msi-transition",
   "msi": {
-    "installerUrl": "https://raw.githubusercontent.com/simply3dprints/flujado-releases/18814dc8de77124bf0df20f4acf309f51cc190f1/downloads/FluJado-Golf-Sim-Hub-0.9.0-beta.18.26.32.msi",
-    "sha256": "438DE5DC3750E9033790D4725B0A2A3578BC78EF239C6F7F0431F21BF28BC314",
-    "productVersion": "0.9.2632"
+    "installerUrl": "https://raw.githubusercontent.com/simply3dprints/flujado-releases/767f4d817628cb84341d7372e0bc6a2c62dcb035/downloads/FluJado-Golf-Sim-Hub-0.9.0-beta.18.26.33.msi",
+    "sha256": "B8A2844DA863654D6088EB4A7DD7B27CD302E684129940844529126A69585529",
+    "productVersion": "0.9.2633"
   },
-  "releaseNotesUrl": "https://raw.githubusercontent.com/simply3dprints/flujado-releases/18814dc8de77124bf0df20f4acf309f51cc190f1/docs/complete-early-access-18.26.32/RELEASE-NOTES.txt",
+  "releaseNotesUrl": "https://raw.githubusercontent.com/simply3dprints/flujado-releases/767f4d817628cb84341d7372e0bc6a2c62dcb035/docs/complete-early-access-18.26.33/RELEASE-NOTES.txt",
   "highlights": [
-    "Restores automatic update checks for FluJado Complete and the 30-Day Free Trial.",
-    "Check for updates is available in Your Hub with clear update status messages.",
-    "If the update check is missing in your existing version, install 18.26.32 once over the existing installation."
+    "Improved license activation error handling and clearer activation messages, including expired licenses."
   ]
 }
