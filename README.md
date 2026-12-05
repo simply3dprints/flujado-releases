@@ -2,11 +2,11 @@
 
 FluJado is a Windows hub for setting up, starting and switching between supported golf simulator workflows. Visit [flujado.com](https://flujado.com/) for product information, pricing and support.
 
-## Current commercial release · 0.9.0-beta.18.26.32
+## Current commercial release · 0.9.0-beta.18.26.33
 
-[Download Windows MSI](downloads/FluJado-Golf-Sim-Hub-0.9.0-beta.18.26.32.msi) · [Installation and activation](docs/complete-early-access-18.26.32/INSTALLATION-AND-ACTIVATION.md) · [Release notes and SHA-256](docs/complete-early-access-18.26.32/RELEASE-NOTES.txt) · [Compatibility and tested flows](COMPATIBILITY.md)
+[Download Windows MSI](downloads/FluJado-Golf-Sim-Hub-0.9.0-beta.18.26.33.msi) · [Installation and activation](docs/complete-early-access-18.26.33/INSTALLATION-AND-ACTIVATION.md) · [Release notes and SHA-256](docs/complete-early-access-18.26.33/RELEASE-NOTES.txt) · [Compatibility and tested flows](COMPATIBILITY.md)
 
-This maintenance release restores update checks. If your installed version does not offer updates, use the Windows MSI once over your current installation.
+Improved license activation error handling and clearer activation messages, including expired licenses. If your installed version does not offer updates, use the Windows MSI once over your current installation.
 
 ## 30-day Free Trial
 

@@ -1,0 +1,12 @@
+# FluJado 0.9.0-beta.18.26.33
+
+Release date: 2026-12-06.
+
+## What's new
+
+Improved license activation error handling and clearer activation messages, including expired licenses.
+
+If your installed Hub does not offer updates, run the current Windows MSI over your existing installation. You can keep your workflows, settings and licence.
+
+Windows Installer 0.9.2633 · 79781888 bytes
+SHA-256: B8A2844DA863654D6088EB4A7DD7B27CD302E684129940844529126A69585529
