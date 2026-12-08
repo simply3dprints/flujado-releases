@@ -2,11 +2,11 @@
 
 FluJado is a Windows hub for setting up, starting and switching between supported golf simulator workflows. Visit [flujado.com](https://flujado.com/) for product information, pricing and support.
 
-## Current commercial release · 0.9.0-beta.18.26.33
+## Current commercial release · 0.9.0-beta.18.26.34
 
-[Download Windows MSI](downloads/FluJado-Golf-Sim-Hub-0.9.0-beta.18.26.33.msi) · [Installation and activation](docs/complete-early-access-18.26.33/INSTALLATION-AND-ACTIVATION.md) · [Release notes and SHA-256](docs/complete-early-access-18.26.33/RELEASE-NOTES.txt) · [Compatibility and tested flows](COMPATIBILITY.md)
+[Download Windows MSI](downloads/FluJado-Golf-Sim-Hub-0.9.0-beta.18.26.34.msi) · [Installation and activation](docs/complete-early-access-18.26.34/INSTALLATION-AND-ACTIVATION.md) · [Release notes and SHA-256](docs/complete-early-access-18.26.34/RELEASE-NOTES.txt) · [Compatibility and tested flows](COMPATIBILITY.md)
 
-Improved license activation error handling and clearer activation messages, including expired licenses. If your installed version does not offer updates, use the Windows MSI once over your current installation.
+Set default screens and keep per-workflow or per-app overrides, start FluJado in fullscreen or Presentation Mode, and restart or shut down from the Power menu. If your installed version does not offer updates, use the Windows MSI once over your current installation.
 
 ## 30-day Free Trial
 
@@ -14,7 +14,7 @@ Improved license activation error handling and clearer activation messages, incl
 
 ## Guides and support
 
-[Quick Start, dashboard controls and hotkeys](docs/complete-early-access-18.26.32/QUICK-START.md) · [Remote Controls in English](docs/complete-early-access-18.26.31/Remote-Controls-EN.md) · [Remote Controls in het Nederlands](docs/complete-early-access-18.26.31/Remote-Controls-NL.md)
+[Quick Start, dashboard controls and hotkeys](docs/complete-early-access-18.26.34/QUICK-START.md) · [Remote Controls in English](docs/complete-early-access-18.26.31/Remote-Controls-EN.md) · [Remote Controls in het Nederlands](docs/complete-early-access-18.26.31/Remote-Controls-NL.md)
 
 [Join the FluJado Discord community](https://discord.gg/A2NhXFwVbC) · [Email product support](mailto:support@flujado.com) · [Earlier releases and guides](docs/)
 

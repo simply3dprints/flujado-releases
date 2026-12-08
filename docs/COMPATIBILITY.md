@@ -1,6 +1,6 @@
 # FluJado compatibility and test status
 
-Updated 2026-12-04. 263 catalogue routes, sorted by launch monitor, simulator and connector.
+Updated 2026-12-08. 263 catalogue routes, sorted by launch monitor, simulator and connector.
 
 **Flow prepared** means the route is configured. **Software tested** means the listed configuration/export/import/preview/apply checks passed for that route; it does not mean the device or complete connector was emulated. **Practically tested** records operation with real hardware. **Verified** requires a complete workflow and real shot registration for the exact route, without material functional problems. One documented physical test suffices. **Community confirmed** requires three independent external confirmations for the same route.
 
