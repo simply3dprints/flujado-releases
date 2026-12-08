@@ -1,18 +1,21 @@
 {
   "product": "GolfSimHub",
-  "version": "0.9.0-beta.18.26.33",
+  "version": "0.9.0-beta.18.26.34",
   "installerUrl": "https://raw.githubusercontent.com/simply3dprints/flujado-releases/42795512d73fa490564c23c8c84fbc904550ee2f/downloads/FluJado-MSI-Transition-0.9.0-beta.18.24.exe",
   "sha256": "49c479fe1085f35b86980890e7c47ac29fc848cf7edae7c812b0d292e3e8cc63",
   "signingStatus": "unsigned-beta",
   "installerType": "msi",
   "legacyInstallerPurpose": "one-time-msi-transition",
   "msi": {
-    "installerUrl": "https://raw.githubusercontent.com/simply3dprints/flujado-releases/767f4d817628cb84341d7372e0bc6a2c62dcb035/downloads/FluJado-Golf-Sim-Hub-0.9.0-beta.18.26.33.msi",
-    "sha256": "B8A2844DA863654D6088EB4A7DD7B27CD302E684129940844529126A69585529",
-    "productVersion": "0.9.2633"
+    "installerUrl": "https://raw.githubusercontent.com/simply3dprints/flujado-releases/v0.9.0-beta.18.26.34/downloads/FluJado-Golf-Sim-Hub-0.9.0-beta.18.26.34.msi",
+    "sha256": "83C6FE0C8A7D8A05291CB51694F9CE2A5CF3D550EED0B58B683D822DB50DD7D9",
+    "productVersion": "0.9.2634"
   },
-  "releaseNotesUrl": "https://raw.githubusercontent.com/simply3dprints/flujado-releases/767f4d817628cb84341d7372e0bc6a2c62dcb035/docs/complete-early-access-18.26.33/RELEASE-NOTES.txt",
+  "releaseNotesUrl": "https://raw.githubusercontent.com/simply3dprints/flujado-releases/v0.9.0-beta.18.26.34/docs/complete-early-access-18.26.34/RELEASE-NOTES.txt",
   "highlights": [
-    "Improved license activation error handling and clearer activation messages, including expired licenses."
-  ]
+    "Use Display Setup to choose default screens for the dashboard, simulator, connector and other apps. Keep a specific screen for an individual workflow or app.",
+    "Restart your PC from the Power menu. Restart and shutdown ask you to confirm and give managed simulator apps time to close safely.",
+    "If Windows Installer is busy, the updater waits briefly and retries. If it stays busy, FluJado keeps the existing version and tells you what to do next."
+  ],
+  "releasedAt": "2026-12-08"
 }
