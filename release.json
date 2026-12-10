@@ -1,22 +1,21 @@
 {
   "product": "GolfSimHub",
-  "version": "0.9.0-beta.18.26.35",
+  "version": "0.9.0-beta.18.26.37",
   "installerUrl": "https://raw.githubusercontent.com/simply3dprints/flujado-releases/42795512d73fa490564c23c8c84fbc904550ee2f/downloads/FluJado-MSI-Transition-0.9.0-beta.18.24.exe",
   "sha256": "49c479fe1085f35b86980890e7c47ac29fc848cf7edae7c812b0d292e3e8cc63",
   "signingStatus": "unsigned-beta",
   "installerType": "msi",
   "legacyInstallerPurpose": "one-time-msi-transition",
   "msi": {
-    "installerUrl": "https://raw.githubusercontent.com/simply3dprints/flujado-releases/v0.9.0-beta.18.26.35/downloads/FluJado-Golf-Sim-Hub-0.9.0-beta.18.26.35.msi",
-    "sha256": "5B89ED07942AB64E4DA4A379BB8F9D40A93D41F3591E9D1474F2D57DDA300C21",
-    "productVersion": "0.9.2635"
+    "installerUrl": "https://raw.githubusercontent.com/simply3dprints/flujado-releases/v0.9.0-beta.18.26.37/downloads/FluJado-Golf-Sim-Hub-0.9.0-beta.18.26.37.msi",
+    "sha256": "A06B777608E62E342A8BB98D6348CA989FFC1B4D66C2ADF747E0454C14FBE6F9",
+    "productVersion": "0.9.2637"
   },
-  "releaseNotesUrl": "https://raw.githubusercontent.com/simply3dprints/flujado-releases/v0.9.0-beta.18.26.35/docs/complete-early-access-18.26.35/RELEASE-NOTES.txt",
+  "releaseNotesUrl": "https://raw.githubusercontent.com/simply3dprints/flujado-releases/v0.9.0-beta.18.26.37/docs/complete-early-access-18.26.37/RELEASE-NOTES.txt",
   "highlights": [
-    "Administrators can allow guests to shut down the PC from the local Power menu in Presentation Mode. This setting is off by default. Shutdown still asks for confirmation, and Restart PC remains protected.",
-    "Open FluJado from the Windows notification area. Enable Minimize to system tray in Settings if you prefer to keep the taskbar clear.",
-    "The update window now uses the FluJado name and icon while the update runs in the background.",
-    "The updater checks for another FluJado window from the same installation before starting, so an open window does not interrupt the update."
+    "Remote Control Setup guides you through choosing your private local network and pairing a phone.",
+    "Remote Connection Check shows the Windows Firewall rules relevant to Remote, explains when automatic repair is unavailable and lets you copy a redacted diagnostic report to share privately.",
+    "Fix Firewall Access can add or restore FluJado's narrowly scoped Private LAN rule with Windows administrator approval when Windows policy permits it."
   ],
-  "releasedAt": "2026-12-09"
+  "releasedAt": "2026-12-10"
 }
