@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FluJado Remote Control Setup Guide</title>
+<style>
+  :root { color-scheme: dark; }
+  body { margin: 0 auto; max-width: 46rem; padding: 2rem 1rem; color: #eef7f3; background: #0b1a20; font: 1rem/1.6 "Segoe UI", sans-serif; }
+  h1, h2 { line-height: 1.2; } a { color: #78e8bc; } li + li { margin-top: .5rem; }
+  img { display: block; width: 100%; max-width: 38rem; border: 1px solid #42615f; border-radius: .6rem; }
+  dt { font-weight: 600; margin-top: 1rem; } dd { margin-left: 0; }
+</style>
+</head>
+<body>
+<main>
+<h1>Remote Control Setup Guide</h1>
+<p>Control FluJado from a phone or tablet on the same trusted local network as your simulator PC. Remote uses an unencrypted local connection.</p>
+<h2>Connect for the first time</h2>
+<ol>
+  <li>Connect your PC and phone to the same trusted network. Ethernet is recommended for the PC. Your phone can use Wi-Fi on that network. In Windows, go to <b>Settings → Network &amp; internet → Ethernet</b> or <b>Wi-Fi</b> and verify that the trusted network profile is <b>Private</b>.</li>
+  <li>Turn on <b>Remote Control</b> in FluJado. Read the local connection notice. Choose <b>Auto</b> when offered or select the Private network your phone uses. The name and IPv4 address identify the adapter. VPN and virtual adapters can look like additional choices.</li>
+  <li>Choose <b>Enable and show QR code</b>. In <b>Remote Pairing</b>, select <b>Create pairing code</b> and scan it on your phone. Allow local network access in the browser if asked.</li>
+  <li>Approve the request on the simulator PC after checking that it matches your device. Return to the phone to finish. Use the dashboard QR button to open pairing again.</li>
+  <li>Optionally add the paired page to your home screen. In Safari use <b>Share → Add to Home Screen</b>. In Chrome on Android use the menu and choose <b>Add to home screen</b> or <b>Create shortcut</b>, depending on your version.</li>
+</ol>
+<img src="assets/remote-guide/remote-setup.png" alt="FluJado Remote Control Setup with a selectable Private network and the connection notice">
+<h2>Keep a stable address</h2>
+<p>Remote works with a dynamic address. A DHCP reservation is recommended so the router keeps assigning the PC the same address. Router menus vary. Look for DHCP Reservation or Address Reservation, or ask the network administrator. FluJado leaves Windows and router network settings in your control.</p>
+<h2>Check and repair the connection</h2>
+<p>Open <b>Connection Check</b> from <b>Remote Pairing</b> or under <b>Settings → More tools &amp; support</b>. A successful Local HTTP result confirms that the page opens on the PC. Look for an observed device or a successful pairing for separate evidence.</p>
+<p>If <b>Fix Firewall Access</b> is available, review its scope, consent in FluJado and approve the Windows administrator prompt. It allows only the packaged Remote process on TCP 8765, on Private networks and from the local subnet. FluJado checks effective access afterwards. Keep Windows Firewall enabled.</p>
+<p>An explicit Windows block takes precedence over a matching allow rule. If Connection Check reports <b>Blocked</b>, ask the Windows administrator to review the specific rule and its program path, protocol and profile. Once that conflict is resolved, run <b>Check again</b> and use <b>Fix Firewall Access</b> if offered. Leave unrelated rules in place, including rules for other installations of Node.js. The button can also be unavailable when access is already allowed or Windows policy prevents FluJado from confirming a safe change.</p>
+<p>Open <b>Firewall rule details</b> to see the relevant rules Windows reports. Check the rule name, ID, executable, direction, protocol, ports, network profile, policy source and why it applies. A rule with unverified filters is shown as a possible cause. If FluJado cannot safely change the rule, the dialog explains why. Use <b>Open Windows Firewall</b> to review the reported rules or ask your administrator to do so.</p>
+<p>Use <b>Copy connection diagnostics</b> to copy the connection summary and rule details. FluJado removes personal executable paths and does not include credentials, pairing codes or tokens. Review the report before sharing it privately with support.</p>
+<img src="assets/remote-guide/remote-check.png" alt="Remote Connection Check with separate Windows Firewall, HTTP, device and pairing results. Example from a controlled test.">
+<h2>Troubleshooting</h2>
+<dl>
+  <dt>“Site can’t be reached”</dt><dd>Check that Remote is on, then run Connection Check. Confirm the phone is on the same trusted local network. If the page opens on the PC only, check firewall access, VPN routing and guest Wi-Fi isolation.</dd>
+  <dt>Fix Firewall Access is unavailable</dt><dd>Read the status in Connection Check. For a reported block, ask the Windows administrator to review the rule that applies to FluJado. After any authorised change, check again and test the page on your phone. A successful local HTTP test only covers this PC.</dd>
+  <dt>Wrong or changed IP address</dt><dd>Open <b>Remote Control Setup</b>, select the current Private adapter and enable Remote. Scan a new QR code and update any saved shortcut that still points to the old address.</dd>
+  <dt>Several adapters or a VPN</dt><dd>Select the adapter that connects to the phone’s local network. If your organisation manages the VPN, ask whether it allows local device access.</dd>
+  <dt>Guest network</dt><dd>Use a trusted network that allows devices to reach one another. Guest Wi-Fi often isolates devices.</dd>
+  <dt>Browser access or pairing failed</dt><dd>Check local network permission in the phone or browser settings. Open Remote Pairing on the PC, create a fresh code and approve the request before it expires. If the phone is using a shortcut to an older address, open the fresh link first.</dd>
+</dl>
+<h2>Open Setup again</h2>
+<p>Use <b>Remote Control Setup</b> under <b>Settings → More tools &amp; support</b> or from <b>Remote Pairing</b>. If Remote is running, choose <b>Save for next use</b> to save an address choice while keeping current connections. Switching Remote off disconnects devices and cancels outstanding codes. While the Hub is still open, re-enabling Remote on the same address lets an approved browser reconnect until its session expires. After restarting the Hub or changing its address, pair again if the browser asks.</p>
+<p><a href="https://support.microsoft.com/en-us/windows/experience/connectivity-networking/essential-network-settings-and-tasks-in-windows">Windows network settings</a> · <a href="https://support.apple.com/en-gb/guide/iphone/iph42ab2f3a7/ios">Safari home screen help</a> · <a href="https://support.google.com/chrome/answer/15085120">Chrome shortcut help</a></p>
+</main>
+</body>
+</html>

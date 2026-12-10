@@ -1,0 +1,21 @@
+FluJado 0.9.0-beta.18.26.37
+
+### New features
+
+- Remote Control Setup guides you through choosing your private local network and pairing a phone. Open it again from Remote Pairing or More tools & support.
+- Remote Connection Check shows the Windows Firewall rules relevant to Remote, explains when automatic repair is unavailable and lets you copy a redacted diagnostic report to share privately.
+- Fix Firewall Access uses Windows administrator approval to add or restore FluJado's narrowly scoped Private LAN rule when Windows policy permits it.
+
+### Improvements
+
+- Remote Pairing uses a clearer layout. An approved browser can reconnect after turning Remote off and back on at the same address during the same Hub session.
+- Remote Control Setup, Remote Connection Check, and Backup & Restore now use the same readable theme as the other support tiles. The Windows notification-area menu uses FluJado colours.
+
+### Known limitations
+
+- Local HTTP proves reachability from the simulator PC only. Managed or conditional firewall rules may require a Windows administrator to review them.
+- A new Hub session, changed network address, or expired browser session can require a new pairing code.
+
+Windows Installer 0.9.2637
+MSI size 79904768 bytes
+SHA-256 A06B777608E62E342A8BB98D6348CA989FFC1B4D66C2ADF747E0454C14FBE6F9

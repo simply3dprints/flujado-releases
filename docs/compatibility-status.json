@@ -1,5 +1,5 @@
-{
-  "asOf": "2026-12-08",
+﻿{
+  "asOf": "2026-12-10",
   "scope": "Prepared, software tested, practical testing and Verified are separate evidence levels. Software tests do not emulate or certify hardware.",
   "combinations": [
     {
@@ -5839,8 +5839,8 @@
   "product": {
     "schemaVersion": 1,
     "availability": "released",
-    "version": "0.9.0-beta.18.26.35",
-    "publicationDate": "2026-12-08",
+    "version": "0.9.0-beta.18.26.37",
+    "publicationDate": "2026-12-10",
     "counts": {
       "flows": 263,
       "simulators": 16,
