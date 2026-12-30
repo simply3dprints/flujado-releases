@@ -1,21 +1,21 @@
 {
   "product": "GolfSimHub",
-  "version": "0.9.0-beta.18.26.37",
+  "version": "0.9.0-beta.18.26.40",
   "installerUrl": "https://raw.githubusercontent.com/simply3dprints/flujado-releases/42795512d73fa490564c23c8c84fbc904550ee2f/downloads/FluJado-MSI-Transition-0.9.0-beta.18.24.exe",
   "sha256": "49c479fe1085f35b86980890e7c47ac29fc848cf7edae7c812b0d292e3e8cc63",
   "signingStatus": "unsigned-beta",
   "installerType": "msi",
   "legacyInstallerPurpose": "one-time-msi-transition",
   "msi": {
-    "installerUrl": "https://raw.githubusercontent.com/simply3dprints/flujado-releases/v0.9.0-beta.18.26.37/downloads/FluJado-Golf-Sim-Hub-0.9.0-beta.18.26.37.msi",
-    "sha256": "A06B777608E62E342A8BB98D6348CA989FFC1B4D66C2ADF747E0454C14FBE6F9",
-    "productVersion": "0.9.2637"
+    "installerUrl": "https://raw.githubusercontent.com/simply3dprints/flujado-releases/v0.9.0-beta.18.26.40/downloads/FluJado-Golf-Sim-Hub-0.9.0-beta.18.26.40.msi",
+    "sha256": "2D9133636AA31D1F99ACD88D709704FC0C0F202C49589B0D6A15AEB7607CD81C",
+    "productVersion": "0.9.2640"
   },
-  "releaseNotesUrl": "https://raw.githubusercontent.com/simply3dprints/flujado-releases/v0.9.0-beta.18.26.37/docs/complete-early-access-18.26.37/RELEASE-NOTES.txt",
+  "releaseNotesUrl": "https://raw.githubusercontent.com/simply3dprints/flujado-releases/v0.9.0-beta.18.26.40/docs/complete-early-access-18.26.40/RELEASE-NOTES.txt",
   "highlights": [
-    "Remote Control Setup guides you through choosing your private local network and pairing a phone.",
-    "Remote Connection Check shows the Windows Firewall rules relevant to Remote, explains when automatic repair is unavailable and lets you copy a redacted diagnostic report to share privately.",
-    "Fix Firewall Access can add or restore FluJado's narrowly scoped Private LAN rule with Windows administrator approval when Windows policy permits it."
+    "Smart Controls on your phone: see your simulator live, tap and type in it. Choose clubs and aim on the hole map in several sims.",
+    "New tiles for manydivots, GSV Island and Par By Design, real pictures on every sim tile, tile folders, your own tiles and ShotForge 2.2 shortcuts.",
+    "Typing is tested in four simulators and shortcuts only partly. Tell us what you find. Marty Voice is in development."
   ],
-  "releasedAt": "2026-12-10"
+  "releasedAt": "2026-12-30"
 }
