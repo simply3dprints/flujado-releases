@@ -1,5 +1,5 @@
 ﻿{
-  "asOf": "2026-12-10",
+  "asOf": "2026-12-30",
   "hardwareEmulation": false,
   "profiles": [
     {
@@ -59,6 +59,18 @@
       "softwareTestDate": "2026-11-05"
     },
     {
+      "profileId": "opentee-bushnell-lpi-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-25"
+    },
+    {
       "profileId": "drills-bushnell-lpi-rela",
       "flowPrepared": true,
       "softwareTested": true,
@@ -68,6 +80,28 @@
         "Proposal preview and apply round-trip"
       ],
       "softwareTestDate": "2026-11-05"
+    },
+    {
+      "profileId": "gsvisland-bushnell-lpi-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "ChatGPT context export and request import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-29"
+    },
+    {
+      "profileId": "manydivots-bushnell-lpi-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "ChatGPT context export and request import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-29"
     },
     {
       "profileId": "maxbogey-bushnell-lpi-rela",
@@ -91,18 +125,6 @@
         "Proposal preview and apply round-trip"
       ],
       "softwareTestDate": "2026-11-05"
-    },
-    {
-      "profileId": "opentee-bushnell-lpi-rela",
-      "flowPrepared": true,
-      "softwareTested": true,
-      "softwareTestScope": [
-        "Configuration validation",
-        "Guided Setup and Flow Builder connector selection",
-        "AssistantContext request export and import",
-        "Proposal preview and apply round-trip"
-      ],
-      "softwareTestDate": "2026-12-04"
     },
     {
       "profileId": "drills-flightscope-gen2-rela",
@@ -171,6 +193,18 @@
       "softwareTestDate": "2026-11-05"
     },
     {
+      "profileId": "opentee-flightscope-gen2-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-25"
+    },
+    {
       "profileId": "gspro-flightscope-mevo-gen2",
       "flowPrepared": true,
       "softwareTested": true,
@@ -180,6 +214,39 @@
         "Proposal preview and apply round-trip"
       ],
       "softwareTestDate": "2026-11-05"
+    },
+    {
+      "profileId": "gsvisland-flightscope-gen2-direct",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "ChatGPT context export and request import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-29"
+    },
+    {
+      "profileId": "gsvisland-flightscope-gen2-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "ChatGPT context export and request import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-29"
+    },
+    {
+      "profileId": "manydivots-flightscope-gen2-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "ChatGPT context export and request import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-29"
     },
     {
       "profileId": "maxbogey-mevo-gen2-open-connect",
@@ -206,18 +273,6 @@
       "softwareTestDate": "2026-12-04"
     },
     {
-      "profileId": "opentee-flightscope-gen2-rela",
-      "flowPrepared": true,
-      "softwareTested": true,
-      "softwareTestScope": [
-        "Configuration validation",
-        "Guided Setup and Flow Builder connector selection",
-        "AssistantContext request export and import",
-        "Proposal preview and apply round-trip"
-      ],
-      "softwareTestDate": "2026-12-04"
-    },
-    {
       "profileId": "awesomegolf-flightscope-mevo-range",
       "flowPrepared": true,
       "softwareTested": true,
@@ -230,63 +285,6 @@
     },
     {
       "profileId": "awesomegolf-flightscope-mevo-plus",
-      "flowPrepared": true,
-      "softwareTested": true,
-      "softwareTestScope": [
-        "Configuration validation",
-        "ChatGPT context export and request import",
-        "Proposal preview and apply round-trip"
-      ],
-      "softwareTestDate": "2026-11-05"
-    },
-    {
-      "profileId": "drills-mevo-plus-rela",
-      "flowPrepared": true,
-      "softwareTested": true,
-      "softwareTestScope": [
-        "Configuration validation",
-        "ChatGPT context export and request import",
-        "Proposal preview and apply round-trip"
-      ],
-      "softwareTestDate": "2026-11-05"
-    },
-    {
-      "profileId": "gspro-flightscope-mevo-plus",
-      "flowPrepared": true,
-      "softwareTested": true,
-      "softwareTestScope": [
-        "Configuration validation",
-        "ChatGPT context export and request import",
-        "Proposal preview and apply round-trip"
-      ],
-      "softwareTestDate": "2026-11-05"
-    },
-    {
-      "profileId": "maxbogey-mevo-plus-open-connect",
-      "flowPrepared": true,
-      "softwareTested": true,
-      "softwareTestScope": [
-        "Configuration validation",
-        "Guided Setup and Flow Builder connector selection",
-        "AssistantContext request export and import",
-        "Proposal preview and apply round-trip"
-      ],
-      "softwareTestDate": "2026-12-04"
-    },
-    {
-      "profileId": "maxbogey-mevo-plus-rela",
-      "flowPrepared": true,
-      "softwareTested": true,
-      "softwareTestScope": [
-        "Configuration validation",
-        "Guided Setup and Flow Builder connector selection",
-        "AssistantContext request export and import",
-        "Proposal preview and apply round-trip"
-      ],
-      "softwareTestDate": "2026-12-04"
-    },
-    {
-      "profileId": "muni-mevo-plus-rela",
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -342,7 +340,97 @@
         "AssistantContext request export and import",
         "Proposal preview and apply round-trip"
       ],
+      "softwareTestDate": "2026-12-25"
+    },
+    {
+      "profileId": "drills-mevo-plus-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "ChatGPT context export and request import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-11-05"
+    },
+    {
+      "profileId": "gspro-flightscope-mevo-plus",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "ChatGPT context export and request import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-11-05"
+    },
+    {
+      "profileId": "gsvisland-mevo-plus-direct",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "ChatGPT context export and request import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-29"
+    },
+    {
+      "profileId": "gsvisland-mevo-plus-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "ChatGPT context export and request import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-29"
+    },
+    {
+      "profileId": "manydivots-mevo-plus-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "ChatGPT context export and request import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-29"
+    },
+    {
+      "profileId": "maxbogey-mevo-plus-open-connect",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
       "softwareTestDate": "2026-12-04"
+    },
+    {
+      "profileId": "maxbogey-mevo-plus-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-04"
+    },
+    {
+      "profileId": "muni-mevo-plus-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "ChatGPT context export and request import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-11-05"
     },
     {
       "profileId": "shotforge-flightscope-mevo-plus",
@@ -434,6 +522,18 @@
       "softwareTestDate": "2026-11-05"
     },
     {
+      "profileId": "opentee-flightscope-x2-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-25"
+    },
+    {
       "profileId": "drills-flightscope-x2-rela",
       "flowPrepared": true,
       "softwareTested": true,
@@ -454,6 +554,28 @@
         "Proposal preview and apply round-trip"
       ],
       "softwareTestDate": "2026-11-05"
+    },
+    {
+      "profileId": "gsvisland-flightscope-x2-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "ChatGPT context export and request import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-29"
+    },
+    {
+      "profileId": "manydivots-flightscope-x2-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "ChatGPT context export and request import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-29"
     },
     {
       "profileId": "maxbogey-flightscope-x2-rela",
@@ -477,18 +599,6 @@
         "Proposal preview and apply round-trip"
       ],
       "softwareTestDate": "2026-11-05"
-    },
-    {
-      "profileId": "opentee-flightscope-x2-rela",
-      "flowPrepared": true,
-      "softwareTested": true,
-      "softwareTestScope": [
-        "Configuration validation",
-        "Guided Setup and Flow Builder connector selection",
-        "AssistantContext request export and import",
-        "Proposal preview and apply round-trip"
-      ],
-      "softwareTestDate": "2026-12-04"
     },
     {
       "profileId": "shotforge-flightscope-x2",
@@ -591,6 +701,18 @@
       "softwareTestDate": "2026-11-05"
     },
     {
+      "profileId": "opentee-flightscope-xi-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-25"
+    },
+    {
       "profileId": "drills-flightscope-xi-rela",
       "flowPrepared": true,
       "softwareTested": true,
@@ -611,6 +733,28 @@
         "Proposal preview and apply round-trip"
       ],
       "softwareTestDate": "2026-11-05"
+    },
+    {
+      "profileId": "gsvisland-flightscope-xi-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "ChatGPT context export and request import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-29"
+    },
+    {
+      "profileId": "manydivots-flightscope-xi-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "ChatGPT context export and request import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-29"
     },
     {
       "profileId": "maxbogey-flightscope-xi-rela",
@@ -634,18 +778,6 @@
         "Proposal preview and apply round-trip"
       ],
       "softwareTestDate": "2026-11-05"
-    },
-    {
-      "profileId": "opentee-flightscope-xi-rela",
-      "flowPrepared": true,
-      "softwareTested": true,
-      "softwareTestScope": [
-        "Configuration validation",
-        "Guided Setup and Flow Builder connector selection",
-        "AssistantContext request export and import",
-        "Proposal preview and apply round-trip"
-      ],
-      "softwareTestDate": "2026-12-04"
     },
     {
       "profileId": "shotforge-flightscope-xi",
@@ -747,6 +879,18 @@
       "softwareTestDate": "2026-11-05"
     },
     {
+      "profileId": "opentee-foresight-gc2-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-25"
+    },
+    {
       "profileId": "drills-foresight-gc2-rela",
       "flowPrepared": true,
       "softwareTested": true,
@@ -756,6 +900,39 @@
         "Proposal preview and apply round-trip"
       ],
       "softwareTestDate": "2026-11-05"
+    },
+    {
+      "profileId": "gsvisland-foresight-gc2-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "ChatGPT context export and request import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-29"
+    },
+    {
+      "profileId": "manydivots-foresight-gc2-direct",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "ChatGPT context export and request import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-29"
+    },
+    {
+      "profileId": "manydivots-foresight-gc2-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "ChatGPT context export and request import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-29"
     },
     {
       "profileId": "maxbogey-foresight-gc2-rela",
@@ -779,18 +956,6 @@
         "Proposal preview and apply round-trip"
       ],
       "softwareTestDate": "2026-11-05"
-    },
-    {
-      "profileId": "opentee-foresight-gc2-rela",
-      "flowPrepared": true,
-      "softwareTested": true,
-      "softwareTestScope": [
-        "Configuration validation",
-        "Guided Setup and Flow Builder connector selection",
-        "AssistantContext request export and import",
-        "Proposal preview and apply round-trip"
-      ],
-      "softwareTestDate": "2026-12-04"
     },
     {
       "profileId": "shotforge-foresight-gc2",
@@ -848,6 +1013,18 @@
       "softwareTestDate": "2026-11-05"
     },
     {
+      "profileId": "opentee-foresight-gc3-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-25"
+    },
+    {
       "profileId": "gspro-foresight-gc3",
       "flowPrepared": true,
       "softwareTested": true,
@@ -857,6 +1034,28 @@
         "Proposal preview and apply round-trip"
       ],
       "softwareTestDate": "2026-11-05"
+    },
+    {
+      "profileId": "gsvisland-foresight-gc3-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "ChatGPT context export and request import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-29"
+    },
+    {
+      "profileId": "manydivots-foresight-gc3-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "ChatGPT context export and request import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-29"
     },
     {
       "profileId": "maxbogey-gc3-open-connect",
@@ -887,22 +1086,11 @@
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
-        "Isolated required plug-in present/absent checks. Field test pending.",
-        "Evidence recorded in the November 17 inventory. The source does not give an execution date."
-      ],
-      "softwareTestDate": "2026-11-17"
-    },
-    {
-      "profileId": "opentee-foresight-gc3-rela",
-      "flowPrepared": true,
-      "softwareTested": true,
-      "softwareTestScope": [
         "Configuration validation",
-        "Guided Setup and Flow Builder connector selection",
-        "AssistantContext request export and import",
+        "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-12-04"
+      "softwareTestDate": "2026-12-29"
     },
     {
       "profileId": "pureplay-foresight-gc3-rela",
@@ -1004,6 +1192,18 @@
       "softwareTestDate": "2026-11-05"
     },
     {
+      "profileId": "opentee-full-swing-kit-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-25"
+    },
+    {
       "profileId": "drills-full-swing-kit-rela",
       "flowPrepared": true,
       "softwareTested": true,
@@ -1024,6 +1224,28 @@
         "Proposal preview and apply round-trip"
       ],
       "softwareTestDate": "2026-11-05"
+    },
+    {
+      "profileId": "gsvisland-full-swing-kit-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "ChatGPT context export and request import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-29"
+    },
+    {
+      "profileId": "manydivots-full-swing-kit-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "ChatGPT context export and request import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-29"
     },
     {
       "profileId": "maxbogey-full-swing-kit-rela",
@@ -1047,18 +1269,6 @@
         "Proposal preview and apply round-trip"
       ],
       "softwareTestDate": "2026-11-05"
-    },
-    {
-      "profileId": "opentee-full-swing-kit-rela",
-      "flowPrepared": true,
-      "softwareTested": true,
-      "softwareTestScope": [
-        "Configuration validation",
-        "Guided Setup and Flow Builder connector selection",
-        "AssistantContext request export and import",
-        "Proposal preview and apply round-trip"
-      ],
-      "softwareTestDate": "2026-12-04"
     },
     {
       "profileId": "shotforge-full-swing-kit",
@@ -1116,6 +1326,30 @@
       "softwareTestDate": "2026-11-05"
     },
     {
+      "profileId": "opentee-r10-direct",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-04"
+    },
+    {
+      "profileId": "opentee-garmin-r10-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-25"
+    },
+    {
       "profileId": "gspro-garmin-r10",
       "flowPrepared": true,
       "softwareTested": true,
@@ -1125,6 +1359,50 @@
         "Proposal preview and apply round-trip"
       ],
       "softwareTestDate": "2026-11-05"
+    },
+    {
+      "profileId": "gsvisland-garmin-r10-direct",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "ChatGPT context export and request import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-29"
+    },
+    {
+      "profileId": "gsvisland-garmin-r10-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "ChatGPT context export and request import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-29"
+    },
+    {
+      "profileId": "manydivots-garmin-r10-direct",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "ChatGPT context export and request import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-29"
+    },
+    {
+      "profileId": "manydivots-garmin-r10-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "ChatGPT context export and request import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-29"
     },
     {
       "profileId": "maxbogey-r10-direct",
@@ -1152,30 +1430,6 @@
     },
     {
       "profileId": "maxbogey-garmin-r10-rela",
-      "flowPrepared": true,
-      "softwareTested": true,
-      "softwareTestScope": [
-        "Configuration validation",
-        "Guided Setup and Flow Builder connector selection",
-        "AssistantContext request export and import",
-        "Proposal preview and apply round-trip"
-      ],
-      "softwareTestDate": "2026-12-04"
-    },
-    {
-      "profileId": "opentee-r10-direct",
-      "flowPrepared": true,
-      "softwareTested": true,
-      "softwareTestScope": [
-        "Configuration validation",
-        "Guided Setup and Flow Builder connector selection",
-        "AssistantContext request export and import",
-        "Proposal preview and apply round-trip"
-      ],
-      "softwareTestDate": "2026-12-04"
-    },
-    {
-      "profileId": "opentee-garmin-r10-rela",
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -1310,6 +1564,18 @@
       "softwareTestDate": "2026-11-05"
     },
     {
+      "profileId": "opentee-golfjoy-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-25"
+    },
+    {
       "profileId": "drills-golfjoy-rela",
       "flowPrepared": true,
       "softwareTested": true,
@@ -1319,6 +1585,28 @@
         "Proposal preview and apply round-trip"
       ],
       "softwareTestDate": "2026-11-05"
+    },
+    {
+      "profileId": "gsvisland-golfjoy-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "ChatGPT context export and request import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-29"
+    },
+    {
+      "profileId": "manydivots-golfjoy-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "ChatGPT context export and request import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-29"
     },
     {
       "profileId": "maxbogey-golfjoy-rela",
@@ -1342,18 +1630,6 @@
         "Proposal preview and apply round-trip"
       ],
       "softwareTestDate": "2026-11-05"
-    },
-    {
-      "profileId": "opentee-golfjoy-rela",
-      "flowPrepared": true,
-      "softwareTested": true,
-      "softwareTestScope": [
-        "Configuration validation",
-        "Guided Setup and Flow Builder connector selection",
-        "AssistantContext request export and import",
-        "Proposal preview and apply round-trip"
-      ],
-      "softwareTestDate": "2026-12-04"
     },
     {
       "profileId": "gspro-golfjoy-gds-pro",
@@ -1409,6 +1685,28 @@
         "Proposal preview and apply round-trip"
       ],
       "softwareTestDate": "2026-11-05"
+    },
+    {
+      "profileId": "gsvisland-golfjoy-spica3-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "ChatGPT context export and request import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-29"
+    },
+    {
+      "profileId": "manydivots-golfjoy-spica3-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "ChatGPT context export and request import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-29"
     },
     {
       "profileId": "shotforge-golfjoy-spica3",
@@ -1543,6 +1841,18 @@
       "softwareTestDate": "2026-11-05"
     },
     {
+      "profileId": "opentee-nova-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-25"
+    },
+    {
       "profileId": "drills-nova-rela",
       "flowPrepared": true,
       "softwareTested": true,
@@ -1563,6 +1873,50 @@
         "Proposal preview and apply round-trip"
       ],
       "softwareTestDate": "2026-11-05"
+    },
+    {
+      "profileId": "gsvisland-nova-direct",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "ChatGPT context export and request import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-29"
+    },
+    {
+      "profileId": "gsvisland-nova-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "ChatGPT context export and request import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-29"
+    },
+    {
+      "profileId": "manydivots-nova-direct",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "ChatGPT context export and request import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-29"
+    },
+    {
+      "profileId": "manydivots-nova-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "ChatGPT context export and request import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-29"
     },
     {
       "profileId": "maxbogey-nova-rela",
@@ -1588,18 +1942,6 @@
       "softwareTestDate": "2026-11-05"
     },
     {
-      "profileId": "opentee-nova-rela",
-      "flowPrepared": true,
-      "softwareTested": true,
-      "softwareTestScope": [
-        "Configuration validation",
-        "Guided Setup and Flow Builder connector selection",
-        "AssistantContext request export and import",
-        "Proposal preview and apply round-trip"
-      ],
-      "softwareTestDate": "2026-12-04"
-    },
-    {
       "profileId": "maxbogey-pitrac-open-connect",
       "flowPrepared": true,
       "softwareTested": true,
@@ -1619,6 +1961,18 @@
         "Clean beta.18.25 MSI live VX workflow. Startup and the return to GSPro passed after the VX restart. The Remote direction retry delivered one tap."
       ],
       "softwareTestDate": "2026-11-17"
+    },
+    {
+      "profileId": "opentee-protee-vx-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-25"
     },
     {
       "profileId": "drills-protee-rela",
@@ -1658,9 +2012,13 @@
     {
       "profileId": "golfcore-protee-labs",
       "flowPrepared": true,
-      "softwareTested": false,
-      "softwareTestScope": [],
-      "softwareTestDate": ""
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "ChatGPT context export and request import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-29"
     },
     {
       "profileId": "gspro-default",
@@ -1675,6 +2033,39 @@
       "softwareTestDate": "2026-11-17"
     },
     {
+      "profileId": "gsvisland-protee-vx-link",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "ChatGPT context export and request import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-29"
+    },
+    {
+      "profileId": "gsvisland-protee-vx-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "ChatGPT context export and request import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-29"
+    },
+    {
+      "profileId": "manydivots-protee-vx-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "ChatGPT context export and request import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-29"
+    },
+    {
       "profileId": "maxbogey-protee-vx-rela",
       "flowPrepared": true,
       "softwareTested": true,
@@ -1684,7 +2075,7 @@
         "AssistantContext request export and import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-12-04"
+      "softwareTestDate": "2026-12-25"
     },
     {
       "profileId": "muni-protee-openconnect",
@@ -1710,16 +2101,15 @@
       "softwareTestDate": "2026-11-17"
     },
     {
-      "profileId": "opentee-protee-vx-rela",
+      "profileId": "parbydesign-protee-vx-rela",
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
         "Configuration validation",
-        "Guided Setup and Flow Builder connector selection",
-        "AssistantContext request export and import",
+        "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-12-04"
+      "softwareTestDate": "2026-12-29"
     },
     {
       "profileId": "protee-default",
@@ -1867,18 +2257,50 @@
       "softwareTestDate": "2026-11-05"
     },
     {
+      "profileId": "opentee-mlm2pro-community",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-04"
+    },
+    {
+      "profileId": "opentee-mlm2pro-usb-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-25"
+    },
+    {
       "profileId": "drills-mlm2pro-usb-rela",
       "flowPrepared": true,
-      "softwareTested": false,
-      "softwareTestScope": [],
-      "softwareTestDate": ""
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "ChatGPT context export and request import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-29"
     },
     {
       "profileId": "drillsWeb-mlm2pro-usb-rela",
       "flowPrepared": true,
-      "softwareTested": false,
-      "softwareTestScope": [],
-      "softwareTestDate": ""
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "ChatGPT context export and request import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-29"
     },
     {
       "profileId": "gspro-rapsodo-mlm2pro",
@@ -1892,11 +2314,37 @@
       "softwareTestDate": "2026-11-05"
     },
     {
+      "profileId": "gsvisland-mlm2pro-usb-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "ChatGPT context export and request import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-29"
+    },
+    {
       "profileId": "infiniteTees-mlm2pro-usb-rela",
       "flowPrepared": true,
-      "softwareTested": false,
-      "softwareTestScope": [],
-      "softwareTestDate": ""
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "ChatGPT context export and request import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-29"
+    },
+    {
+      "profileId": "manydivots-mlm2pro-usb-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "ChatGPT context export and request import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-29"
     },
     {
       "profileId": "maxbogey-rapsodo-open-connect",
@@ -1925,40 +2373,24 @@
     {
       "profileId": "muni-mlm2pro-usb-rela",
       "flowPrepared": true,
-      "softwareTested": false,
-      "softwareTestScope": [],
-      "softwareTestDate": ""
-    },
-    {
-      "profileId": "opentee-mlm2pro-community",
-      "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
         "Configuration validation",
-        "Guided Setup and Flow Builder connector selection",
-        "AssistantContext request export and import",
+        "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-12-04"
-    },
-    {
-      "profileId": "opentee-mlm2pro-usb-rela",
-      "flowPrepared": true,
-      "softwareTested": true,
-      "softwareTestScope": [
-        "Configuration validation",
-        "Guided Setup and Flow Builder connector selection",
-        "AssistantContext request export and import",
-        "Proposal preview and apply round-trip"
-      ],
-      "softwareTestDate": "2026-12-04"
+      "softwareTestDate": "2026-12-29"
     },
     {
       "profileId": "shotforge-mlm2pro-usb-rela",
       "flowPrepared": true,
-      "softwareTested": false,
-      "softwareTestScope": [],
-      "softwareTestDate": ""
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "ChatGPT context export and request import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-29"
     },
     {
       "profileId": "shotforge-rapsodo-mlm2pro",
@@ -1974,9 +2406,13 @@
     {
       "profileId": "shotforge2-mlm2pro-usb-rela",
       "flowPrepared": true,
-      "softwareTested": false,
-      "softwareTestScope": [],
-      "softwareTestDate": ""
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "ChatGPT context export and request import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-29"
     },
     {
       "profileId": "shotforge2-rapsodo-mlm2pro",
@@ -1992,9 +2428,13 @@
     {
       "profileId": "shotforgeClassic-mlm2pro-usb-rela",
       "flowPrepared": true,
-      "softwareTested": false,
-      "softwareTestScope": [],
-      "softwareTestDate": ""
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "ChatGPT context export and request import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-29"
     },
     {
       "profileId": "shotforgeClassic-rapsodo-mlm2pro",
@@ -2032,9 +2472,13 @@
     {
       "profileId": "awesomegolf-rapsodo-mlm2xpro",
       "flowPrepared": true,
-      "softwareTested": false,
-      "softwareTestScope": [],
-      "softwareTestDate": ""
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "ChatGPT context export and request import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-29"
     },
     {
       "profileId": "gspro-skytrak-plus",
@@ -2046,6 +2490,18 @@
         "Proposal preview and apply round-trip"
       ],
       "softwareTestDate": "2026-11-05"
+    },
+    {
+      "profileId": "opentee-skytrak-max-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-25"
     },
     {
       "profileId": "drills-skytrak-max-rela",
@@ -2068,6 +2524,28 @@
         "Proposal preview and apply round-trip"
       ],
       "softwareTestDate": "2026-11-05"
+    },
+    {
+      "profileId": "gsvisland-skytrak-max-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "ChatGPT context export and request import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-29"
+    },
+    {
+      "profileId": "manydivots-skytrak-max-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "ChatGPT context export and request import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-29"
     },
     {
       "profileId": "maxbogey-skytrak-max-rela",
@@ -2093,7 +2571,7 @@
       "softwareTestDate": "2026-11-05"
     },
     {
-      "profileId": "opentee-skytrak-max-rela",
+      "profileId": "opentee-skytrak-og-rela",
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
@@ -2102,7 +2580,7 @@
         "AssistantContext request export and import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-12-04"
+      "softwareTestDate": "2026-12-25"
     },
     {
       "profileId": "drills-skytrak-og-rela",
@@ -2125,6 +2603,28 @@
         "Proposal preview and apply round-trip"
       ],
       "softwareTestDate": "2026-11-05"
+    },
+    {
+      "profileId": "gsvisland-skytrak-og-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "ChatGPT context export and request import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-29"
+    },
+    {
+      "profileId": "manydivots-skytrak-og-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "ChatGPT context export and request import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-29"
     },
     {
       "profileId": "maxbogey-skytrak-og-open-connect",
@@ -2160,18 +2660,6 @@
         "Proposal preview and apply round-trip"
       ],
       "softwareTestDate": "2026-11-05"
-    },
-    {
-      "profileId": "opentee-skytrak-og-rela",
-      "flowPrepared": true,
-      "softwareTested": true,
-      "softwareTestScope": [
-        "Configuration validation",
-        "Guided Setup and Flow Builder connector selection",
-        "AssistantContext request export and import",
-        "Proposal preview and apply round-trip"
-      ],
-      "softwareTestDate": "2026-12-04"
     },
     {
       "profileId": "shotforge-skytrak-og",
@@ -2230,6 +2718,18 @@
       "softwareTestDate": "2026-11-05"
     },
     {
+      "profileId": "opentee-skytrak-plus-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-25"
+    },
+    {
       "profileId": "drills-skytrak-plus-rela",
       "flowPrepared": true,
       "softwareTested": true,
@@ -2239,6 +2739,28 @@
         "Proposal preview and apply round-trip"
       ],
       "softwareTestDate": "2026-11-05"
+    },
+    {
+      "profileId": "gsvisland-skytrak-plus-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "ChatGPT context export and request import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-29"
+    },
+    {
+      "profileId": "manydivots-skytrak-plus-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "ChatGPT context export and request import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-29"
     },
     {
       "profileId": "maxbogey-skytrak-plus-open-connect",
@@ -2274,18 +2796,6 @@
         "Proposal preview and apply round-trip"
       ],
       "softwareTestDate": "2026-11-05"
-    },
-    {
-      "profileId": "opentee-skytrak-plus-rela",
-      "flowPrepared": true,
-      "softwareTested": true,
-      "softwareTestScope": [
-        "Configuration validation",
-        "Guided Setup and Flow Builder connector selection",
-        "AssistantContext request export and import",
-        "Proposal preview and apply round-trip"
-      ],
-      "softwareTestDate": "2026-12-04"
     },
     {
       "profileId": "shotforge-skytrak-plus",
@@ -2366,6 +2876,30 @@
       "softwareTestDate": "2026-11-05"
     },
     {
+      "profileId": "opentee-square-home-direct",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-04"
+    },
+    {
+      "profileId": "opentee-square-he-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-25"
+    },
+    {
       "profileId": "drills-square-he-rela",
       "flowPrepared": true,
       "softwareTested": true,
@@ -2386,6 +2920,50 @@
         "Proposal preview and apply round-trip"
       ],
       "softwareTestDate": "2026-11-05"
+    },
+    {
+      "profileId": "gsvisland-square-home-direct",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "ChatGPT context export and request import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-29"
+    },
+    {
+      "profileId": "gsvisland-square-he-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "ChatGPT context export and request import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-29"
+    },
+    {
+      "profileId": "manydivots-square-home-direct",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "ChatGPT context export and request import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-29"
+    },
+    {
+      "profileId": "manydivots-square-he-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "ChatGPT context export and request import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-29"
     },
     {
       "profileId": "maxbogey-square-home-direct",
@@ -2421,30 +2999,6 @@
         "Proposal preview and apply round-trip"
       ],
       "softwareTestDate": "2026-11-05"
-    },
-    {
-      "profileId": "opentee-square-home-direct",
-      "flowPrepared": true,
-      "softwareTested": true,
-      "softwareTestScope": [
-        "Configuration validation",
-        "Guided Setup and Flow Builder connector selection",
-        "AssistantContext request export and import",
-        "Proposal preview and apply round-trip"
-      ],
-      "softwareTestDate": "2026-12-04"
-    },
-    {
-      "profileId": "opentee-square-he-rela",
-      "flowPrepared": true,
-      "softwareTested": true,
-      "softwareTestScope": [
-        "Configuration validation",
-        "Guided Setup and Flow Builder connector selection",
-        "AssistantContext request export and import",
-        "Proposal preview and apply round-trip"
-      ],
-      "softwareTestDate": "2026-12-04"
     },
     {
       "profileId": "shotforge-square-home",
@@ -2491,6 +3045,30 @@
       "softwareTestDate": "2026-11-05"
     },
     {
+      "profileId": "opentee-omni-square-bridge",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-25"
+    },
+    {
+      "profileId": "opentee-square-omni-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "Guided Setup and Flow Builder connector selection",
+        "AssistantContext request export and import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-25"
+    },
+    {
       "profileId": "drills-square-omni-rela",
       "flowPrepared": true,
       "softwareTested": true,
@@ -2524,6 +3102,50 @@
       "softwareTestDate": "2026-11-05"
     },
     {
+      "profileId": "gsvisland-square-omni-direct",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "ChatGPT context export and request import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-29"
+    },
+    {
+      "profileId": "gsvisland-square-omni-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "ChatGPT context export and request import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-29"
+    },
+    {
+      "profileId": "manydivots-square-omni-direct",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "ChatGPT context export and request import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-29"
+    },
+    {
+      "profileId": "manydivots-square-omni-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "ChatGPT context export and request import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-29"
+    },
+    {
       "profileId": "maxbogey-omni-bluetooth",
       "flowPrepared": true,
       "softwareTested": true,
@@ -2545,7 +3167,7 @@
         "AssistantContext request export and import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-12-04"
+      "softwareTestDate": "2026-12-25"
     },
     {
       "profileId": "muni-square-omni-native",
@@ -2568,30 +3190,6 @@
         "Proposal preview and apply round-trip"
       ],
       "softwareTestDate": "2026-11-05"
-    },
-    {
-      "profileId": "opentee-omni-square-bridge",
-      "flowPrepared": true,
-      "softwareTested": true,
-      "softwareTestScope": [
-        "Configuration validation",
-        "Guided Setup and Flow Builder connector selection",
-        "AssistantContext request export and import",
-        "Proposal preview and apply round-trip"
-      ],
-      "softwareTestDate": "2026-12-04"
-    },
-    {
-      "profileId": "opentee-square-omni-rela",
-      "flowPrepared": true,
-      "softwareTested": true,
-      "softwareTestScope": [
-        "Configuration validation",
-        "Guided Setup and Flow Builder connector selection",
-        "AssistantContext request export and import",
-        "Proposal preview and apply round-trip"
-      ],
-      "softwareTestDate": "2026-12-04"
     },
     {
       "profileId": "pureplay-square-omni-native",
@@ -2669,6 +3267,28 @@
       "softwareTestDate": "2026-11-05"
     },
     {
+      "profileId": "gsvisland-uneekor-plugin-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "ChatGPT context export and request import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-29"
+    },
+    {
+      "profileId": "gsvisland-uneekor-view",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "ChatGPT context export and request import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-29"
+    },
+    {
       "profileId": "infinite-tees-simadmin-uneekor",
       "flowPrepared": true,
       "softwareTested": true,
@@ -2680,6 +3300,17 @@
       "softwareTestDate": "2026-11-05"
     },
     {
+      "profileId": "manydivots-uneekor-plugin-rela",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "ChatGPT context export and request import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-29"
+    },
+    {
       "profileId": "muni-simadmin-uneekor",
       "flowPrepared": true,
       "softwareTested": true,
@@ -2689,6 +3320,17 @@
         "Proposal preview and apply round-trip"
       ],
       "softwareTestDate": "2026-11-05"
+    },
+    {
+      "profileId": "pureplay-uneekor-native",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "ChatGPT context export and request import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-29"
     },
     {
       "profileId": "shotforge-uneekor-plugin",
