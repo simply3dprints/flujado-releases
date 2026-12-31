@@ -1,6 +1,6 @@
 # FluJado compatibility and test status
 
-Updated 2026-12-30. 318 catalogue routes, sorted by launch monitor, simulator and connector.
+Updated 2026-12-31. 319 catalogue routes, sorted by launch monitor, simulator and connector.
 
 **Flow prepared** means the route is configured. **Software tested** means the listed configuration/export/import/preview/apply checks passed for that route; it does not mean the device or complete connector was emulated. **Practically tested** records operation with real hardware. **Verified** requires a complete workflow and real shot registration for the exact route, without material functional problems. One documented physical test suffices. **Community confirmed** requires three independent external confirmations for the same route.
 
@@ -104,8 +104,8 @@ A successful connection or software test is not automatically proof of a real sh
 | Foresight GC3 | manydivots | rēlā + Foresight plug-in → Open Connect, OtherForesightPlugin.dll | Yes | Yes | No | No | manydivots-foresight-gc3-rela |
 | Foresight GC3 | MaxBogey Sim | External Open Connect connector | Yes | Yes | No | No | maxbogey-gc3-open-connect |
 | Foresight GC3 | MaxBogey Sim | rēlā + Foresight plug-in → Open Connect, OtherForesightPlugin.dll | Yes | Yes | No | No | maxbogey-foresight-gc3-rela |
-| Foresight GC3 | Muni Golf Sim | rēlā, OtherForesightPlugin.dll | Yes | Yes | No | No | muni-foresight-gc3-rela |
-| Foresight GC3 | PurePlay | PurePlay, PurePlay Launcher, rēlā, OtherForesightPlugin.dll | Yes | Yes | No | No | pureplay-foresight-gc3-rela |
+| Foresight GC3 | Muni Golf Sim | rēlā, OtherForesightPlugin.dll | Yes | Yes | Yes | No | muni-foresight-gc3-rela |
+| Foresight GC3 | PurePlay | PurePlay, PurePlay Launcher, rēlā, OtherForesightPlugin.dll | Yes | Yes | Yes | No | pureplay-foresight-gc3-rela |
 | Foresight GC3S | Awesome Golf | Native / simulator only | Yes | Yes | No | No | awesomegolf-foresight-gc3s |
 | Foresight GCHawk | Awesome Golf | Native / simulator only | Yes | Yes | No | No | awesomegolf-foresight-gchawk |
 | Foresight GCHawk | GSPro | Native / simulator only | Yes | Yes | No | No | gspro-foresight-gchawk |
@@ -303,6 +303,7 @@ A successful connection or software test is not automatically proof of a real sh
 | Uneekor | GSV Island | Uneekor VIEW (subscription) | Yes | Yes | No | No | gsvisland-uneekor-view |
 | Uneekor | Infinite Tees | Uneekor standalone connector (SimAdmin; select your installed EXE) | Yes | Yes | No | No | infinite-tees-simadmin-uneekor |
 | Uneekor | manydivots | rēlā + Uneekor community plug-in → Open Connect, OtherUneekorPlugin.dll | Yes | Yes | No | No | manydivots-uneekor-plugin-rela |
+| Uneekor | Muni Golf Sim | Uneekor Launcher, Uneekor Third-party Connector | Yes | Yes | No | No | muni-uneekor-launcher |
 | Uneekor | Muni Golf Sim | Uneekor standalone connector (SimAdmin; select your installed EXE) | Yes | Yes | No | No | muni-simadmin-uneekor |
 | Uneekor | PurePlay | PurePlay Launcher, PurePlay | Yes | Yes | No | No | pureplay-uneekor-native |
 | Uneekor | ShotForge | rēlā, OtherUneekorPlugin.dll | Yes | Yes | No | No | shotforge-uneekor-plugin |
@@ -325,7 +326,7 @@ A successful connection or software test is not automatically proof of a real sh
 | Uneekor QED | TGC 2019 | Official Uneekor Launcher | Yes | Yes | No | No | tgc2019-qed-uneekor-launcher |
 | Voice Caddie SC4 | MaxBogey Sim | Voice Caddie Open Connect connector | Yes | Yes | No | No | maxbogey-voice-caddie-sc4-open-connect |
 | VTrack | Drills Golf Sim | Native / simulator only | Yes | Yes | No | No | drills-vtrack-native |
-| VTrack | Muni Golf Sim | Native / simulator only | Yes | Yes | No | No | muni-vtrack-native |
+| VTrack | Muni Golf Sim | Native / simulator only | Yes | Yes | Yes | No | muni-vtrack-native |
 
 ## Software test coverage
 
@@ -335,6 +336,9 @@ For rows marked Yes, configuration validation and the ChatGPT export/import/prev
 
 ## Practical evidence
 
+- **muni-foresight-gc3-rela**: Tested by a customer: Foresight GC3 over USB in Muni, with impact replay.
+- **pureplay-foresight-gc3-rela**: Tested by a customer: ball flight in PurePlay with a Foresight GC3 through rela 0.1.2.
+  - The Split Packets setting affected the club data in PurePlay.
 - **awesomegolf-protee-labs**: 12 November: connection, ball detection, one user-confirmed shot and tile close passed. 16 November: the Hub automatically connected Awesome Golf via ProTee Labs and completed GSPro to Awesome Golf to GSPro without shots. Both simulators closed on switching and GSPro detected the ball after returning. 2026-11-17: Startup and the return to GSPro passed after the VX restart. The Remote direction retry delivered one tap. The release acceptance run used no shots.
   - Verified: 12 and 16 November: user-confirmed real VX shot, automatic Labs connection, ball detection, tile close and GSPro round trip.
 - **opentee-protee-vx-rela**: 2026-12-04 on internal 18.26.29: ProTee Labs 1.12.21.0 sent VX data to the rēlā 0.1.4.2 ProTee plugin in Socket Relay mode. OpenTeeGolf Unreal 0.38.0 received a user-confirmed real shot on its FS Golf (OpenConnect) receiver. On the return switch, its dedicated rēlā option showed GOLF_SIM ready and the operator confirmed a visible ball flight in Driving Range. GSPro and GSPconnect were closed during these shots.
@@ -386,5 +390,7 @@ For rows marked Yes, configuration validation and the ChatGPT export/import/prev
 - **infinite-tees-square-omni-rela**: 2026-10-17: beta.14 assisted Hub workflow tested locally with Square Omni, Infinite Tees Flat Range and a separate rela test installation. Device and simulator both reported Connected and Ready. A real shot appeared correctly in Infinite Tees, confirmed by the operator. Clean-install and reboot were outside this trial. 2026-10-17 beta.15 local startup/switch follow-up: automatic device/simulator connection without Continue, switching to the existing GSPro/ProTee VX route and back passed. No new real-shot test in this follow-up; no GSPro/Square Omni hardware claim.
   - Verified: The 17 October trial confirmed a real Omni shot in the rēlā route. The beta.15 follow-up verified automatic connection and the switch round trip. The owner reconfirmed physical shot registration. On 1 December, FluJado 18.26.23 with the current game path configured switched from VX to Square Omni via rēlā 0.1.4.2 in Infinite Tees 2.0.9, build 1055 (launcher 0.1.9). Flat Range was fullscreen on the projector and registered two real Omni shots.
   - After moving to the final-beta installation, point an existing tile at the newly installed game if it still uses the old download.
+- **muni-vtrack-native**: Tested by a customer: nine holes played in Muni with a VTrack.
+  - Some users reported missed shots with this combination.
 
 Missing combinations remain outside this inventory; vendor support cannot be inferred from absence.

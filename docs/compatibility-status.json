@@ -1,5 +1,5 @@
 ﻿{
-  "asOf": "2026-12-30",
+  "asOf": "2026-12-31",
   "scope": "Prepared, software tested, practical testing and Verified are separate evidence levels. Software tests do not emulate or certify hardware.",
   "combinations": [
     {
@@ -2118,8 +2118,8 @@
         "OtherForesightPlugin.dll"
       ],
       "implementationStatus": "Implemented",
-      "status": "Not tested",
-      "practicallyTested": false,
+      "status": "Tested",
+      "practicallyTested": true,
       "verified": false,
       "sourceClassification": "catalog-profile",
       "flowPrepared": true,
@@ -2129,7 +2129,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-12-29"
+      "softwareTestDate": "2026-12-30"
     },
     {
       "profileId": "pureplay-foresight-gc3-rela",
@@ -2144,8 +2144,8 @@
         "OtherForesightPlugin.dll"
       ],
       "implementationStatus": "Implemented",
-      "status": "Not tested",
-      "practicallyTested": false,
+      "status": "Tested",
+      "practicallyTested": true,
       "verified": false,
       "sourceClassification": "catalog-profile",
       "flowPrepared": true,
@@ -2154,7 +2154,8 @@
         "Isolated required plug-in present/absent checks. Field test pending.",
         "Evidence recorded in the November 17 inventory. The source does not give an execution date."
       ],
-      "softwareTestDate": "2026-11-17"
+      "softwareTestDate": "2026-11-17",
+      "limitation": "The Split Packets setting affected the club data in PurePlay."
     },
     {
       "profileId": "awesomegolf-foresight-gc3s",
@@ -6579,6 +6580,29 @@
       "sourceClassification": "prepared-assisted"
     },
     {
+      "profileId": "muni-uneekor-launcher",
+      "launchMonitor": "Uneekor",
+      "simulator": "Muni Golf Sim",
+      "connectors": [
+        "Uneekor Launcher",
+        "Uneekor Third-party Connector"
+      ],
+      "plugins": [],
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "ChatGPT context export and request import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-30",
+      "practicallyTested": false,
+      "verified": false,
+      "status": "Not tested",
+      "implementationStatus": "Assisted preparation",
+      "sourceClassification": "prepared-assisted"
+    },
+    {
       "profileId": "muni-simadmin-uneekor",
       "launchMonitor": "Uneekor",
       "simulator": "Muni Golf Sim",
@@ -7088,8 +7112,8 @@
       "connectors": [],
       "plugins": [],
       "implementationStatus": "Assisted preparation",
-      "status": "Not tested",
-      "practicallyTested": false,
+      "status": "Tested",
+      "practicallyTested": true,
       "verified": false,
       "sourceClassification": "prepared-assisted",
       "flowPrepared": true,
@@ -7099,16 +7123,17 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05"
+      "softwareTestDate": "2026-12-30",
+      "limitation": "Some users reported missed shots with this combination."
     }
   ],
   "product": {
     "schemaVersion": 1,
     "availability": "released",
-    "version": "0.9.0-beta.18.26.40",
-    "publicationDate": "2026-12-30",
+    "version": "0.9.0-beta.18.26.41",
+    "publicationDate": "2026-12-31",
     "counts": {
-      "flows": 318,
+      "flows": 319,
       "simulators": 19,
       "launchMonitorEntries": 55,
       "connectorEntries": 41,
@@ -7116,9 +7141,9 @@
       "connectorProducts": 31,
       "remoteActions": 268,
       "voiceActions": 0,
-      "prepared": 318,
-      "softwareTested": 318,
-      "practicallyTested": 25,
+      "prepared": 319,
+      "softwareTested": 319,
+      "practicallyTested": 28,
       "verified": 16
     },
     "simulators": [
@@ -7825,8 +7850,8 @@
             "availability": "released",
             "requiresConfirmation": false,
             "supportsHold": false,
-            "testStatus": "local-remote-tested",
-            "hotkey": "D",
+            "testStatus": "documented",
+            "hotkey": "I",
             "context": "Driving range"
           },
           {
@@ -8230,8 +8255,8 @@
         ],
         "remoteActions": [
           {
-            "id": "reset-putt-aim",
-            "name": "Reset putt aim",
+            "id": "reset-aim",
+            "name": "Reset aim",
             "group": "Aim",
             "availability": "released",
             "requiresConfirmation": false,
@@ -8627,6 +8652,7 @@
           "muni-square-he-rela",
           "muni-square-omni-native",
           "muni-square-omni-rela",
+          "muni-uneekor-launcher",
           "muni-simadmin-uneekor",
           "muni-vtrack-native"
         ],
@@ -10734,6 +10760,7 @@
           "gsvisland-uneekor-view",
           "infinite-tees-simadmin-uneekor",
           "manydivots-uneekor-plugin-rela",
+          "muni-uneekor-launcher",
           "muni-simadmin-uneekor",
           "pureplay-uneekor-native",
           "shotforge-uneekor-plugin",
@@ -11356,6 +11383,7 @@
         "kind": "connector",
         "flowIds": [
           "gspro-simadmin-uneekor",
+          "muni-uneekor-launcher",
           "gspro-uneekor-eye-mini",
           "gspro-uneekor-eye-mini-lite",
           "gspro-uneekor-eye-xo",
@@ -11377,6 +11405,7 @@
         "name": "Uneekor Launcher",
         "kind": "connector",
         "flowIds": [
+          "muni-uneekor-launcher",
           "gspro-uneekor-eye-mini",
           "gspro-uneekor-eye-mini-lite",
           "gspro-uneekor-eye-xo",
@@ -13437,7 +13466,7 @@
         "availability": "released",
         "flowPrepared": true,
         "softwareTested": true,
-        "practicallyTested": false,
+        "practicallyTested": true,
         "verified": false
       },
       {
@@ -13466,8 +13495,9 @@
         "availability": "released",
         "flowPrepared": true,
         "softwareTested": true,
-        "practicallyTested": false,
-        "verified": false
+        "practicallyTested": true,
+        "verified": false,
+        "limitation": "The Split Packets setting affected the club data in PurePlay."
       },
       {
         "id": "awesomegolf-foresight-gc3s",
@@ -17815,6 +17845,31 @@
         "verified": false
       },
       {
+        "id": "muni-uneekor-launcher",
+        "simulatorId": "muni",
+        "launchMonitorId": "uneekor",
+        "connectorIds": [
+          "uneekor-launcher",
+          "uneekor-third-party-connector"
+        ],
+        "default": false,
+        "connectionLabels": [
+          "Uneekor Launcher",
+          "Uneekor Third-party Connector"
+        ],
+        "pluginNames": [],
+        "requiredSoftware": [
+          "Muni Golf",
+          "Uneekor Launcher",
+          "Uneekor Third-party Connector"
+        ],
+        "availability": "released",
+        "flowPrepared": true,
+        "softwareTested": true,
+        "practicallyTested": false,
+        "verified": false
+      },
+      {
         "id": "muni-simadmin-uneekor",
         "simulatorId": "muni",
         "launchMonitorId": "uneekor",
@@ -18337,8 +18392,9 @@
         "availability": "released",
         "flowPrepared": true,
         "softwareTested": true,
-        "practicallyTested": false,
-        "verified": false
+        "practicallyTested": true,
+        "verified": false,
+        "limitation": "Some users reported missed shots with this combination."
       }
     ],
     "dashboardActions": [

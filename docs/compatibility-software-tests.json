@@ -1,5 +1,5 @@
 ﻿{
-  "asOf": "2026-12-30",
+  "asOf": "2026-12-31",
   "hardwareEmulation": false,
   "profiles": [
     {
@@ -1090,7 +1090,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-12-29"
+      "softwareTestDate": "2026-12-30"
     },
     {
       "profileId": "pureplay-foresight-gc3-rela",
@@ -3311,6 +3311,17 @@
       "softwareTestDate": "2026-12-29"
     },
     {
+      "profileId": "muni-uneekor-launcher",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "ChatGPT context export and request import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2026-12-30"
+    },
+    {
       "profileId": "muni-simadmin-uneekor",
       "flowPrepared": true,
       "softwareTested": true,
@@ -3567,7 +3578,7 @@
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip"
       ],
-      "softwareTestDate": "2026-11-05"
+      "softwareTestDate": "2026-12-30"
     }
   ]
 }

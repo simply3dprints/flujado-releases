@@ -1,0 +1,84 @@
+FluJado 0.9.0-beta.18.26.41
+Release date: 2026-12-31
+
+This update builds on 18.26.40. We tried the items under New features, Improvements and Bug fixes ourselves on our test PC, without hitting balls, unless a line says otherwise. We tested the phone screen with a simulated phone and tablet, not with this version on a real tablet.
+
+### New features
+
+- A menu on every dashboard tile. Right-click a tile, or press and hold it on a touch screen, to edit, move, hide or remove it. Remove asks for confirmation first. We tried press and hold with simulated touch.
+
+### Improvements
+
+- Uneekor: Guided Setup now offers the older separate connector next to the newer route, so you can choose. Choose the older route only if you already have that connector.
+- Muni through Uneekor Launcher is available in Guided Setup. We have not tested it.
+- Three combinations are now listed as tested, thanks to customers who played with them: Muni with a VTrack, and Muni and PurePlay with a Foresight GC3 through rela. Some users reported missed shots with the VTrack in Muni.
+
+### Bug fixes
+
+- In manydivots, Reset aim on the hole map now returns the aim to the flag. We tried the simulator's reset key in manydivots, but not yet the button on a real phone.
+- Reset aim no longer appears on the hole map in simulators that have no key for it, such as Big Splash Golf and MaxBogey.
+- Your phone no longer briefly shows "Shortcut blocked" while you hold an aim button and the aim is moving. We checked this with automated tests, not yet on a real phone.
+- With both the older Shot Forge tile and the ShotForge 2.x tile on your dashboard, one open ShotForge no longer counts as two simulators. Your phone then showed "More than one simulator is open" and no controls. We started ShotForge from both tiles, and the picture and controls came back.
+- Big Splash Golf 0.47 can use a new folder and a new program name. FluJado now recognizes both the old and the new ones, also if you choose "Big Splash Golf.exe" yourself or use an unpacked zip. Before, the start could then keep waiting for the game.
+- In Big Splash Golf, the Shot data button on your phone now sends the I key. Before it sent D, which aims to the right. We have not tried the new key on a phone yet.
+- ProTee VX connects more reliably. FluJado now starts the GSPro connector and waits until it is ready before ProTee Labs looks for it. Before, ProTee Labs could reject the connector and stay disconnected. In our last test, all seven starts connected at once with a ProTee VX: MaxBogey, ShotForge 2, Big Splash Golf, Drills Web and Muni through rela. We did not hit balls.
+- If a start fails or you press Cancel, Close now also closes rela and ProTee Labs if FluJado opened them for that start. Apps that you had open yourself stay open. We checked this with automated tests.
+- In MaxBogey 2.2.7, Club on your phone now also works on the range. We have not tried it on a real phone yet.
+- When you close a simulator with your phone, FluJado now closes ProTee Labs before rela. Before, ProTee Labs could crash and FluJado said "Could not finish closing this flow". Closing and switching simulators on the PC with a connected ProTee VX went well in our last test. We have not tried it from a phone with a ProTee VX yet.
+- If FluJado started ProTee Labs for a simulator and has to close it with that simulator, it no longer opens it again. If you had ProTee Labs open yourself, closing the simulator on the PC still opens it again. We have not tried this with a ProTee VX yet.
+- In GSV Island, your phone no longer reads the 6 iron as an 8 iron. In our last test, all nine clubs we chose were right.
+- Awesome Golf and Pureplay with ProTee VX now wait when ProTee Labs asks about an update, instead of stopping. Choose Update or Cancel on the PC. We tried this in both simulators: FluJado waited more than a minute and continued after Cancel. We have not tried it with a connected ProTee VX.
+- Remote Control Setup and Connection Check now explain the Windows question about "Node.js JavaScript Runtime", and what to do if Windows blocks Remote. We have not tried these steps on a clean PC.
+- In Presentation Mode, Show Windows Desktop and leaving full screen now ask for the administrator code first. Before, guests could reach the Windows desktop without it. This is on by default after the update. To turn it off, open Settings > Presentation > Guest access.
+- Show Windows Desktop now also minimizes FluJado itself when it is in full screen. Before, FluJado stayed in front, so on a PC with one screen nothing seemed to happen.
+- FluJado no longer briefly says that it is closing another simulator that was not open.
+- An old tip no longer stays below "Settings saved".
+
+### Prepared, not yet tested by us
+
+Please try these and tell us what you find.
+
+- Smoother trackpad on your phone while FluJado is busy. We measured this with a simulated phone, not with a real one.
+- The Uneekor routes, both the older and the newer ones, and Muni through Uneekor Launcher.
+- Typing in the other simulators, and tapping and typing in programs you added as your own tile.
+- Simulator shortcuts from your phone. We tried some of them in most simulators, not all. In Pureplay we tried all eight.
+- ProTee VX in GSV Island through ProTee Link, with ProTee Labs 1.11.24, 1.12.24 or newer. This does not need GSPro or rela. Not yet tested with real shots.
+- All other launch monitor routes for manydivots, GSV Island and Big Splash Golf. FluJado shows the status of each route.
+- Mulligan in every simulator. It needs a real shot, so we could not check it yet.
+- Map zoom, shot replay, green heat map, green grid and camera to ball in ShotForge 2.2.
+- Live image on a slow connection. Designed to switch to a smaller image when your PC or Wi-Fi is slow, and to try the sharp image again later.
+- Par By Design in Smart Controls. FluJado selects the game window, but we have not seen it on a phone or tablet yet.
+- Choosing Update instead of Cancel when ProTee Labs asks about an update.
+- Real shots with a ProTee VX in MaxBogey, ShotForge 2, Big Splash Golf, Drills Web and Muni through rela. We only tested the connection.
+- Muni directly with a ProTee VX, with the new start order.
+- Remote Buttons: add, hide, edit and reorder the buttons on your phone.
+
+### In development
+
+- Marty Voice. It is not part of this version.
+
+### Known limitations
+
+- While Remote is on, FluJado keeps using part of your processor, even without a connected phone. On our test PC that was about half of one processor core or more. Turn Remote off when you do not use it.
+- Club choice and Hole map are not available in every simulator. Some simulators show a standard bag because FluJado cannot read your own bag there.
+- Club choice and Hole map expect the simulator's standard screen layout.
+- In ShotForge 2, choosing a club on your phone did not work on the range in our last test. On a course it worked.
+- Par By Design has no ready-made shortcut buttons, club choice or Hole map on your phone. In that game, ProTee VX needs rela. Launch monitors other than ProTee VX do not have a ready-made route yet.
+- For other games, and when ProTee Link is not available, ProTee VX can go through rela. With ProTee Labs 1.12.24 or 1.12.25 that needs GSPro installed on the PC. FluJado starts the GSPro connector so that ProTee Labs opens its connection. Leave the connector open. We have not tested this route without GSPro.
+- Right after pairing, your phone can show "Controls paused" for a few seconds. It continues by itself.
+- If ProTee Labs asks whether you want to update, a FluJado workflow waits for your answer. Your phone may only show that it is waiting. Look on the PC, bring ProTee Labs to the front and choose Update or Cancel.
+- The ProTee Labs 1.12.25 beta sometimes does not accept the GSPro connector. The new start order should prevent this. If it still happens on a rela route, FluJado restarts ProTee Labs once and then tells you. On the direct routes of ShotForge 2 and Muni there is no automatic restart. If it fails, start the tile again.
+- If your ProTee VX does not connect, ProTee Labs can show the window "Connection troubleshooting" over its buttons. Awesome Golf then stays on "Connecting", and Pureplay stops with a message that does not mention the ProTee VX. Check that the ProTee VX is on and connected, close that window and start the tile again.
+- In manydivots, aiming to the right works, but your phone may not confirm it.
+- In manydivots, FluJado sometimes cannot read the current club against a bright background, for example after you aim to the side. Your phone then says so and the club stays the same. Press Club up or Club down and try again.
+- Big Splash Golf and MaxBogey have no Reset aim on the hole map. Tap the map again to aim somewhere else.
+- FluJado does not include the standalone Uneekor connector. It may no longer be available to new users.
+- Your phone needs to pair again after FluJado or Remote restarts.
+- Backup & Restore does not include your own Remote Buttons yet. A normal FluJado update keeps them.
+- An update download that takes longer than two minutes stops. On a slow connection, download the installer from the release page and run it over your existing installation.
+- If you uninstall FluJado and also delete all local data, the recovery copy of the last update can stay in %LOCALAPPDATA%, in a folder that starts with GolfSimHub-msi-recovery. You can delete that folder yourself after uninstalling.
+- Guided Setup places new tiles at the front of your dashboard. You can move them from the tile menu.
+
+Windows Installer 0.9.2641
+MSI size 67,567,616 bytes
+SHA-256 78ef7ed979323f7bcead414052fbbb227a2dc99e06460bfe6f643c33f6a6891b
