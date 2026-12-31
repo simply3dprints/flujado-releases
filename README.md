@@ -16,8 +16,8 @@ If your installed version does not offer updates, run the official Windows MSI o
 
 ## Guides and support
 
-[Quick Start, dashboard controls and hotkeys](docs/complete-early-access-18.26.41/QUICK-START.md) · [Smart Controls on phone and tablet](docs/complete-early-access-18.26.41/SMART-CONTROLS.md) · [Remote Control Setup Guide](docs/complete-early-access-18.26.41/REMOTE-CONTROL-SETUP.html) · [Remote Controls in English](docs/complete-early-access-18.26.41/Remote-Controls-EN.md) · [Remote Controls in het Nederlands](docs/complete-early-access-18.26.31/Remote-Controls-NL.md)
+[Quick Start, dashboard controls and hotkeys](docs/complete-early-access-18.26.41/QUICK-START.md) · [Smart Controls on phone and tablet](docs/complete-early-access-18.26.41/SMART-CONTROLS.md) · [Remote Control Setup Guide](docs/complete-early-access-18.26.41/REMOTE-CONTROL-SETUP.html) · [Remote Controls in English](docs/complete-early-access-18.26.41/Remote-Controls-EN.md) · [Remote Controls in het Nederlands](docs/complete-early-access-18.26.41/Remote-Controls-NL.md)
 
 [Join the FluJado Discord community](https://discord.gg/A2NhXFwVbC) · [Email product support](mailto:support@flujado.com) · [Earlier releases and guides](docs/)
 
-![Current FluJado dashboard](docs/complete-early-access-18.26.31/images/dashboard.png)
+![Current FluJado dashboard](docs/complete-early-access-18.26.41/images/dashboard.png)

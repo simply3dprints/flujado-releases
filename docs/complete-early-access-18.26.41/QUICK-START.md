@@ -60,13 +60,13 @@ Use **Copy connection diagnostics** to copy a report without pairing codes, toke
 
 Open **Settings → Display Setup**. Choose screens by number for the FluJado dashboard, golf simulator, launch monitor or connector, and other apps. **Identify displays** shows the same numbers on the connected screens. The overview updates as you make changes, and **Save changes** applies them for the next launch. Multiple roles can share one screen.
 
-In **Tiles & screens**, use **Workflow display override** to select a screen for a specific tile. In **Apps & connectors**, use **App display override** for a particular program. **Use default display** returns to the appropriate role. A disconnected screen preference stays saved. FluJado can open the dashboard on the Windows primary screen until the preferred screen returns.
+In **Tiles & screens**, use **Open this tile on** to select a screen for a specific tile. In **Apps & connectors**, use **Open this app on** for a particular program. **Use default display** returns to the appropriate role. A disconnected screen preference stays saved. FluJado can open the dashboard on the Windows primary screen until the preferred screen returns.
 
-![Display Setup overview](https://raw.githubusercontent.com/simply3dprints/flujado-releases/main/docs/complete-early-access-18.26.34/screenshots/display-setup-18.26.34.png)
+![Display Setup overview](images/display-setup.png)
 
 ## Start in fullscreen or Presentation Mode
 
-In **Settings → Startup & shutdown**, choose **Start FluJado in fullscreen**, **Start FluJado in Presentation Mode**, or both. Save your changes. To launch FluJado at Windows sign-in, use the separate **Apply Windows startup setting** control.
+In **Settings → Startup & shutdown**, choose **Start FluJado in fullscreen**, **Start FluJado in Presentation Mode**, or both. Save your changes. To open FluJado when you sign in to Windows, choose **Start FluJado with Windows**. Your choices apply after you save. Starting in Presentation Mode needs an administrator code first.
 
 ## Presentation Mode
 
@@ -76,9 +76,9 @@ To let guests use the Windows desktop without the code, leave Presentation Mode,
 
 For shared setups, use **Settings → Presentation → Manage administrator code** while you still know the current code. Save the single-use recovery code privately. If you forget the administrator code, choose **Use a recovery code** in the administrator dialog, set a new PIN, and store the replacement recovery code.
 
-![Presentation Mode](https://raw.githubusercontent.com/simply3dprints/flujado-releases/main/docs/complete-early-access-18.26.31/images/presentation.png)
+![Presentation Mode](images/presentation.png)
 
-[Fullscreen view](https://raw.githubusercontent.com/simply3dprints/flujado-releases/main/docs/complete-early-access-18.26.31/images/fullscreen.png)
+[Fullscreen view](images/fullscreen.png)
 
 ## Exit & Shutdown
 
@@ -99,13 +99,13 @@ If a simulator needs to save or prompts you to exit, finish there and retry. Pre
 
 An administrator can leave Presentation Mode and open **Settings → Presentation → Guest access → Allow guests to shut down PC**. Enter the administrator code to apply the change. The setting is off by default. When enabled, guests can choose **Power → Shut down PC** and confirm without entering the code. Save or finish your round first. Restart PC, Settings and other protected actions still require the administrator code.
 
-![Guest access](https://raw.githubusercontent.com/simply3dprints/flujado-releases/main/docs/complete-early-access-18.26.35/screenshots/guest-shutdown-18.26.35.png)
+![Guest access](images/guest-access.png)
 
 ## Windows notification area and software updates
 
 Double-click the FluJado notification-area icon to bring the Hub forward. Right-click it for **Show FluJado**, Remote Control, **Check for updates**, **Settings** and **Exit FluJado**. Use **Settings → Startup & shutdown → Minimize to system tray** to hide the taskbar button when minimizing. The option starts off.
 
-![Minimize to system tray](https://raw.githubusercontent.com/simply3dprints/flujado-releases/main/docs/complete-early-access-18.26.35/screenshots/minimize-to-tray-18.26.35.png)
+![Minimize to system tray](images/startup-shutdown.png)
 
 Open **Help & support → Check for updates** from the gear menu or choose **Check for updates** in the notification-area menu. Review What's New before installing. The FluJado Update window shows progress while the worker runs in the background. If a window from the same FluJado installation is still open, close it before retrying. If the update control is unavailable, follow the [manual MSI steps](INSTALLATION-AND-ACTIVATION.md#one-time-update-for-existing-installations).
 
