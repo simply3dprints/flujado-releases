@@ -1,5 +1,5 @@
 ﻿{
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "scope": "Prepared, software tested, practical testing and Verified are separate evidence levels. Software tests do not emulate or certify hardware.",
   "combinations": [
     {
@@ -931,7 +931,7 @@
     },
     {
       "profileId": "infinite-tees-mevo-rela",
-      "launchMonitor": "FlightScope Mevo+ / Gen2 — assisted beta",
+      "launchMonitor": "FlightScope Mevo+ / Gen2 — assisted",
       "simulator": "Infinite Tees",
       "connectors": [
         "rēlā for Infinite Tees"
@@ -1580,7 +1580,7 @@
     },
     {
       "profileId": "infinite-tees-flightscope-xi-x2-rela",
-      "launchMonitor": "FlightScope Xi / X2 — assisted beta",
+      "launchMonitor": "FlightScope Xi / X2 — assisted",
       "simulator": "Infinite Tees",
       "connectors": [
         "rēlā for Infinite Tees"
@@ -1926,7 +1926,7 @@
     },
     {
       "profileId": "infinite-tees-foresight-gc2-rela",
-      "launchMonitor": "Foresight GC2 — assisted beta",
+      "launchMonitor": "Foresight GC2 — assisted",
       "simulator": "Infinite Tees",
       "connectors": [
         "rēlā for Infinite Tees"
@@ -2544,7 +2544,7 @@
     },
     {
       "profileId": "infinite-tees-full-swing-kit-rela",
-      "launchMonitor": "Full Swing KIT — assisted beta",
+      "launchMonitor": "Full Swing KIT — assisted",
       "simulator": "Infinite Tees",
       "connectors": [
         "rēlā for Infinite Tees"
@@ -3027,7 +3027,7 @@
     },
     {
       "profileId": "infinite-tees-garmin-r10-rela",
-      "launchMonitor": "Garmin R10 — assisted beta",
+      "launchMonitor": "Garmin R10 — assisted",
       "simulator": "Infinite Tees",
       "connectors": [
         "rēlā for Infinite Tees"
@@ -3552,7 +3552,7 @@
     },
     {
       "profileId": "infinite-tees-nova-rela",
-      "launchMonitor": "Nova by Open Launch — assisted beta",
+      "launchMonitor": "Nova by Open Launch — assisted",
       "simulator": "Infinite Tees",
       "connectors": [
         "rēlā for Infinite Tees"
@@ -3831,7 +3831,7 @@
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
-        "Clean beta.18.25 MSI live VX workflow. Startup and the return to GSPro passed after the VX restart. The Remote direction retry delivered one tap."
+        "Clean 18.25 MSI live VX workflow. Startup and the return to GSPro passed after the VX restart. The Remote direction retry delivered one tap."
       ],
       "softwareTestDate": "2026-11-17"
     },
@@ -3882,7 +3882,7 @@
         "Configuration validation",
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip",
-        "Clean beta.18.25 MSI live VX workflow. Open Range loaded and the safe aim input was delivered."
+        "Clean 18.25 MSI live VX workflow. Open Range loaded and the safe aim input was delivered."
       ],
       "softwareTestDate": "2026-11-17"
     },
@@ -3932,7 +3932,7 @@
         "Configuration validation",
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip",
-        "Clean beta.18.25 MSI live VX workflow. The live startup and safe aim input passed. The operator separately reported a real shot in the web range."
+        "Clean 18.25 MSI live VX workflow. The live startup and safe aim input passed. The operator separately reported a real shot in the web range."
       ],
       "implementationStatus": "Implemented",
       "sourceClassification": "catalog-profile",
@@ -3977,7 +3977,7 @@
         "Configuration validation",
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip",
-        "Clean beta.18.25 MSI live VX workflow. Started and returned to GSPro with the VX. Safe aim input was delivered."
+        "Clean 18.25 MSI live VX workflow. Started and returned to GSPro with the VX. Safe aim input was delivered."
       ],
       "softwareTestDate": "2026-11-17"
     },
@@ -4021,6 +4021,28 @@
         "Proposal preview and apply round-trip"
       ],
       "softwareTestDate": "2026-12-29",
+      "practicallyTested": false,
+      "verified": false,
+      "status": "Not tested",
+      "implementationStatus": "Assisted preparation",
+      "sourceClassification": "prepared-assisted"
+    },
+    {
+      "profileId": "manydivots-protee-vx-link",
+      "launchMonitor": "ProTee VX",
+      "simulator": "manydivots",
+      "connectors": [
+        "ProTee Link first, otherwise rēlā"
+      ],
+      "plugins": [],
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "ChatGPT context export and request import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2027-01-01",
       "practicallyTested": false,
       "verified": false,
       "status": "Not tested",
@@ -4118,7 +4140,7 @@
         "Configuration validation",
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip",
-        "Clean beta.18.25 MSI live VX workflow. The simulator launched on the projector and the safe aim input was delivered."
+        "Clean 18.25 MSI live VX workflow. The simulator launched on the projector and the safe aim input was delivered."
       ],
       "softwareTestDate": "2026-11-17"
     },
@@ -4163,7 +4185,7 @@
         "Configuration validation",
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip",
-        "Clean beta.18.25 MSI live VX workflow. PurePlay to ProTee Labs passed. The video-forward command was delivered."
+        "Clean 18.25 MSI live VX workflow. PurePlay to ProTee Labs passed. The video-forward command was delivered."
       ],
       "softwareTestDate": "2026-11-17"
     },
@@ -4184,7 +4206,7 @@
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
-        "Clean beta.18.25 MSI live VX workflow. The automatic VX flow and switch from PurePlay to ProTee Labs passed. Safe aim input was delivered."
+        "Clean 18.25 MSI live VX workflow. The automatic VX flow and switch from PurePlay to ProTee Labs passed. Safe aim input was delivered."
       ],
       "softwareTestDate": "2026-11-17",
       "limitation": "PurePlay may occasionally lose focus after startup. Use Back to PurePlay in FluJado Remote or select the PurePlay window."
@@ -4276,7 +4298,7 @@
         "Configuration validation",
         "Isolated settings preparation / restoration and conflicts",
         "Exact ShotForge backend receiver and paired Labs TCP ownership",
-        "Clean beta.18.25 MSI live VX workflow. Classic to 2.x passed after the VX restart, with safe aim input delivered."
+        "Clean 18.25 MSI live VX workflow. Classic to 2.x passed after the VX restart, with safe aim input delivered."
       ],
       "softwareTestDate": "2026-11-17",
       "practicallyTested": true,
@@ -4326,7 +4348,7 @@
         "Configuration validation",
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip",
-        "Clean beta.18.25 MSI live VX workflow. Classic started after switching. This profile has no Play shortcuts."
+        "Clean 18.25 MSI live VX workflow. Classic started after switching. This profile has no Play shortcuts."
       ],
       "softwareTestDate": "2026-11-17",
       "practicallyTested": true,
@@ -4384,7 +4406,7 @@
     },
     {
       "profileId": "infinite-tees-protee-vx",
-      "launchMonitor": "ProTee VX — assisted beta",
+      "launchMonitor": "ProTee VX — assisted",
       "simulator": "Infinite Tees",
       "connectors": [
         "VX Connector for Infinite Tees"
@@ -4406,7 +4428,7 @@
     },
     {
       "profileId": "infinite-tees-protee-rela",
-      "launchMonitor": "ProTee VX — automatic beta",
+      "launchMonitor": "ProTee VX — automatic",
       "simulator": "Infinite Tees",
       "connectors": [
         "rēlā for Infinite Tees"
@@ -4427,7 +4449,7 @@
         "Proposal preview and apply round-trip"
       ],
       "softwareTestDate": "2026-11-05",
-      "limitation": "After moving to the final-beta installation, point an existing tile at the newly installed game if it still uses the old download. Flat Range moved from the projector to the primary monitor in one launch."
+      "limitation": "After installing the current Infinite Tees version, point an existing tile at the newly installed game if it still uses the old download. Flat Range moved from the projector to the primary monitor in one launch."
     },
     {
       "profileId": "awesomegolf-rapsodo-mlm2pro",
@@ -4881,7 +4903,7 @@
     },
     {
       "profileId": "infinite-tees-mlm2pro-bluetooth",
-      "launchMonitor": "Rapsodo MLM2PRO — assisted beta",
+      "launchMonitor": "Rapsodo MLM2PRO — assisted",
       "simulator": "Infinite Tees",
       "connectors": [
         "MLM2PRO Bluetooth connector for Infinite Tees"
@@ -5371,7 +5393,7 @@
     },
     {
       "profileId": "infinite-tees-skytrak-rela",
-      "launchMonitor": "SkyTrak — assisted beta",
+      "launchMonitor": "SkyTrak — assisted",
       "simulator": "Infinite Tees",
       "connectors": [
         "rēlā for Infinite Tees"
@@ -5641,7 +5663,7 @@
     },
     {
       "profileId": "infinite-tees-skytrak-plus-rela",
-      "launchMonitor": "SkyTrak+ — assisted beta",
+      "launchMonitor": "SkyTrak+ — assisted",
       "simulator": "Infinite Tees",
       "connectors": [
         "rēlā for Infinite Tees"
@@ -5663,7 +5685,7 @@
     },
     {
       "profileId": "infinite-tees-square-he-rela",
-      "launchMonitor": "Square HE — assisted beta",
+      "launchMonitor": "Square HE — assisted",
       "simulator": "Infinite Tees",
       "connectors": [
         "rēlā for Infinite Tees"
@@ -6443,7 +6465,7 @@
     },
     {
       "profileId": "infinite-tees-square-omni-rela",
-      "launchMonitor": "Square Omni — automatic beta",
+      "launchMonitor": "Square Omni — automatic",
       "simulator": "Infinite Tees",
       "connectors": [
         "rēlā for Infinite Tees"
@@ -6462,7 +6484,7 @@
         "Proposal preview and apply round-trip"
       ],
       "softwareTestDate": "2026-11-05",
-      "limitation": "After moving to the final-beta installation, point an existing tile at the newly installed game if it still uses the old download."
+      "limitation": "After installing the current Infinite Tees version, point an existing tile at the newly installed game if it still uses the old download."
     },
     {
       "profileId": "gspro-simadmin-uneekor",
@@ -7130,19 +7152,19 @@
   "product": {
     "schemaVersion": 1,
     "availability": "released",
-    "version": "0.9.0-beta.18.26.41",
-    "publicationDate": "2026-12-31",
+    "version": "18.26.42",
+    "publicationDate": "2027-01-01",
     "counts": {
-      "flows": 319,
+      "flows": 320,
       "simulators": 19,
       "launchMonitorEntries": 55,
       "connectorEntries": 41,
       "launchMonitorModels": 50,
       "connectorProducts": 31,
-      "remoteActions": 268,
+      "remoteActions": 280,
       "voiceActions": 0,
-      "prepared": 319,
-      "softwareTested": 319,
+      "prepared": 320,
+      "softwareTested": 320,
       "practicallyTested": 28,
       "verified": 16
     },
@@ -7844,6 +7866,77 @@
             "hotkey": "Escape"
           },
           {
+            "id": "move-ball-on-tee",
+            "name": "Move ball on tee",
+            "group": "On the course",
+            "availability": "released",
+            "requiresConfirmation": false,
+            "supportsHold": false,
+            "testStatus": "documented",
+            "context": "Before the tee shot. Until you press it again, the aim and club buttons and a tap on the course move the ball."
+          },
+          {
+            "id": "see-through-trees",
+            "name": "See through trees",
+            "group": "On the course",
+            "availability": "released",
+            "requiresConfirmation": false,
+            "supportsHold": false,
+            "testStatus": "documented",
+            "context": "Until the shot. The ball still hits the trees."
+          },
+          {
+            "id": "heat-map",
+            "name": "Slope colors",
+            "group": "On the course",
+            "availability": "released",
+            "requiresConfirmation": false,
+            "supportsHold": false,
+            "testStatus": "documented",
+            "hotkey": "G"
+          },
+          {
+            "id": "flyover",
+            "name": "Hole flyover",
+            "group": "On the course",
+            "availability": "released",
+            "requiresConfirmation": false,
+            "supportsHold": false,
+            "testStatus": "documented",
+            "hotkey": "O"
+          },
+          {
+            "id": "camera-settings",
+            "name": "Camera settings",
+            "group": "On the course",
+            "availability": "released",
+            "requiresConfirmation": false,
+            "supportsHold": false,
+            "testStatus": "documented",
+            "hotkey": "M"
+          },
+          {
+            "id": "replay",
+            "name": "Replay last shot",
+            "group": "On the course",
+            "availability": "released",
+            "requiresConfirmation": false,
+            "supportsHold": false,
+            "testStatus": "documented",
+            "hotkey": "V"
+          },
+          {
+            "id": "take-drop",
+            "name": "Take a drop (+1 stroke)",
+            "group": "On the course",
+            "availability": "released",
+            "requiresConfirmation": true,
+            "supportsHold": false,
+            "testStatus": "documented",
+            "hotkey": "U",
+            "context": "On the course"
+          },
+          {
             "id": "shot-data",
             "name": "Shot data",
             "group": "Range view",
@@ -8242,6 +8335,7 @@
           "manydivots-golfjoy-spica3-rela",
           "manydivots-nova-direct",
           "manydivots-nova-rela",
+          "manydivots-protee-vx-link",
           "manydivots-protee-vx-rela",
           "manydivots-mlm2pro-usb-rela",
           "manydivots-skytrak-max-rela",
@@ -8992,6 +9086,15 @@
             "testStatus": "not-recorded"
           },
           {
+            "id": "aim-point",
+            "name": "Aim point distance",
+            "group": "Aim",
+            "availability": "released",
+            "requiresConfirmation": false,
+            "supportsHold": false,
+            "testStatus": "documented"
+          },
+          {
             "id": "club-up",
             "name": "Club up",
             "group": "Clubs",
@@ -9074,6 +9177,26 @@
             "testStatus": "documented"
           },
           {
+            "id": "practice-previous-hole",
+            "name": "Previous practice hole",
+            "group": "Practice hole",
+            "availability": "released",
+            "requiresConfirmation": false,
+            "supportsHold": false,
+            "testStatus": "documented",
+            "context": "Practice"
+          },
+          {
+            "id": "practice-next-hole",
+            "name": "Next practice hole",
+            "group": "Practice hole",
+            "availability": "released",
+            "requiresConfirmation": false,
+            "supportsHold": false,
+            "testStatus": "documented",
+            "context": "Practice"
+          },
+          {
             "id": "map-zoom-in",
             "name": "Zoom map in",
             "group": "Map",
@@ -9137,6 +9260,15 @@
             "testStatus": "not-recorded"
           },
           {
+            "id": "shot-camera",
+            "name": "Shot camera",
+            "group": "Display",
+            "availability": "released",
+            "requiresConfirmation": false,
+            "supportsHold": false,
+            "testStatus": "documented"
+          },
+          {
             "id": "debug-camera",
             "name": "Toggle debug camera",
             "group": "Debug camera",
@@ -9184,6 +9316,15 @@
           {
             "id": "debug-freeze",
             "name": "Freeze rendering",
+            "group": "Debug camera",
+            "availability": "released",
+            "requiresConfirmation": false,
+            "supportsHold": false,
+            "testStatus": "not-recorded"
+          },
+          {
+            "id": "free-camera",
+            "name": "Free camera",
             "group": "Debug camera",
             "availability": "released",
             "requiresConfirmation": false,
@@ -10592,6 +10733,7 @@
           "gspro-default",
           "gsvisland-protee-vx-link",
           "gsvisland-protee-vx-rela",
+          "manydivots-protee-vx-link",
           "manydivots-protee-vx-rela",
           "maxbogey-protee-vx-rela",
           "muni-protee-openconnect",
@@ -11263,7 +11405,8 @@
         "name": "ProTee Link first, otherwise rēlā",
         "kind": "connector",
         "flowIds": [
-          "gsvisland-protee-vx-link"
+          "gsvisland-protee-vx-link",
+          "manydivots-protee-vx-link"
         ]
       },
       {
@@ -15308,6 +15451,28 @@
         "verified": false
       },
       {
+        "id": "manydivots-protee-vx-link",
+        "simulatorId": "manyDivots",
+        "launchMonitorId": "protee-vx",
+        "connectorIds": [
+          "protee-link-first-otherwise-rela"
+        ],
+        "default": false,
+        "connectionLabels": [
+          "ProTee Link first, otherwise rēlā"
+        ],
+        "pluginNames": [],
+        "requiredSoftware": [
+          "manydivots",
+          "ProTee Labs"
+        ],
+        "availability": "released",
+        "flowPrepared": true,
+        "softwareTested": true,
+        "practicallyTested": false,
+        "verified": false
+      },
+      {
         "id": "manydivots-protee-vx-rela",
         "simulatorId": "manyDivots",
         "launchMonitorId": "protee-vx",
@@ -15727,7 +15892,7 @@
         "softwareTested": true,
         "practicallyTested": true,
         "verified": true,
-        "limitation": "After moving to the final-beta installation, point an existing tile at the newly installed game if it still uses the old download. Flat Range moved from the projector to the primary monitor in one launch."
+        "limitation": "After installing the current Infinite Tees version, point an existing tile at the newly installed game if it still uses the old download. Flat Range moved from the projector to the primary monitor in one launch."
       },
       {
         "id": "awesomegolf-rapsodo-mlm2pro",
@@ -17726,7 +17891,7 @@
         "softwareTested": true,
         "practicallyTested": true,
         "verified": true,
-        "limitation": "After moving to the final-beta installation, point an existing tile at the newly installed game if it still uses the old download."
+        "limitation": "After installing the current Infinite Tees version, point an existing tile at the newly installed game if it still uses the old download."
       },
       {
         "id": "gspro-simadmin-uneekor",

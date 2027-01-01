@@ -1,6 +1,6 @@
 # FluJado compatibility and test status
 
-Updated 2026-12-31. 319 catalogue routes, sorted by launch monitor, simulator and connector.
+Updated 2027-01-01. 320 catalogue routes, sorted by launch monitor, simulator and connector.
 
 **Flow prepared** means the route is configured. **Software tested** means the listed configuration/export/import/preview/apply checks passed for that route; it does not mean the device or complete connector was emulated. **Practically tested** records operation with real hardware. **Verified** requires a complete workflow and real shot registration for the exact route, without material functional problems. One documented physical test suffices. **Community confirmed** requires three independent external confirmations for the same route.
 
@@ -50,7 +50,7 @@ A successful connection or software test is not automatically proof of a real sh
 | FlightScope Mevo+ | ShotForge 2.x | ShotForge 2.x, rēlā | Yes | Yes | No | No | shotforge2-flightscope-mevo-plus |
 | FlightScope Mevo+ | ShotForge Classic | ShotForge Classic, rēlā | Yes | Yes | No | No | shotforgeClassic-flightscope-mevo-plus |
 | FlightScope Mevo+ | TGC 2019 | Official FlightScope TGC Interface | Yes | Yes | No | No | tgc2019-mevo-plus-official |
-| FlightScope Mevo+ / Gen2 — assisted beta | Infinite Tees | rēlā for Infinite Tees | Yes | Yes | No | No | infinite-tees-mevo-rela |
+| FlightScope Mevo+ / Gen2 — assisted | Infinite Tees | rēlā for Infinite Tees | Yes | Yes | No | No | infinite-tees-mevo-rela |
 | FlightScope Range | Awesome Golf | Native / simulator only | Yes | Yes | No | No | awesomegolf-flightscope-range |
 | FlightScope Range Gen2 | Awesome Golf | Native / simulator only | Yes | Yes | No | No | awesomegolf-flightscope-range-gen2 |
 | FlightScope X2 | Awesome Golf | Native / simulator only | Yes | Yes | No | No | awesomegolf-flightscope-x2 |
@@ -80,7 +80,7 @@ A successful connection or software test is not automatically proof of a real sh
 | FlightScope Xi | ShotForge | rēlā | Yes | Yes | No | No | shotforge-flightscope-xi |
 | FlightScope Xi | ShotForge 2.x | ShotForge 2.x, rēlā | Yes | Yes | No | No | shotforge2-flightscope-xi |
 | FlightScope Xi | ShotForge Classic | ShotForge Classic, rēlā | Yes | Yes | No | No | shotforgeClassic-flightscope-xi |
-| FlightScope Xi / X2 — assisted beta | Infinite Tees | rēlā for Infinite Tees | Yes | Yes | No | No | infinite-tees-flightscope-xi-x2-rela |
+| FlightScope Xi / X2 — assisted | Infinite Tees | rēlā for Infinite Tees | Yes | Yes | No | No | infinite-tees-flightscope-xi-x2-rela |
 | FlightScope Xi Range | Awesome Golf | Native / simulator only | Yes | Yes | No | No | awesomegolf-flightscope-xi-range |
 | FlightScope Xi Tour | Awesome Golf | Native / simulator only | Yes | Yes | No | No | awesomegolf-flightscope-xi-tour |
 | FlightScope Xi+ | Awesome Golf | Native / simulator only | Yes | Yes | No | No | awesomegolf-flightscope-xi-plus |
@@ -96,7 +96,7 @@ A successful connection or software test is not automatically proof of a real sh
 | Foresight GC2 | ShotForge | rēlā | Yes | Yes | No | No | shotforge-foresight-gc2 |
 | Foresight GC2 | ShotForge 2.x | ShotForge 2.x, rēlā | Yes | Yes | No | No | shotforge2-foresight-gc2 |
 | Foresight GC2 | ShotForge Classic | ShotForge Classic, rēlā | Yes | Yes | No | No | shotforgeClassic-foresight-gc2 |
-| Foresight GC2 — assisted beta | Infinite Tees | rēlā for Infinite Tees | Yes | Yes | No | No | infinite-tees-foresight-gc2-rela |
+| Foresight GC2 — assisted | Infinite Tees | rēlā for Infinite Tees | Yes | Yes | No | No | infinite-tees-foresight-gc2-rela |
 | Foresight GC3 | Awesome Golf | Native / simulator only | Yes | Yes | No | No | awesomegolf-foresight-gc3 |
 | Foresight GC3 | Big Splash Golf | rēlā + Foresight plug-in → Open Connect, OtherForesightPlugin.dll | Yes | Yes | No | No | opentee-foresight-gc3-rela |
 | Foresight GC3 | GSPro | Native / simulator only | Yes | Yes | No | No | gspro-foresight-gc3 |
@@ -124,7 +124,7 @@ A successful connection or software test is not automatically proof of a real sh
 | Full Swing KIT | ShotForge | rēlā | Yes | Yes | No | No | shotforge-full-swing-kit |
 | Full Swing KIT | ShotForge 2.x | ShotForge 2.x, rēlā | Yes | Yes | No | No | shotforge2-full-swing-kit |
 | Full Swing KIT | ShotForge Classic | ShotForge Classic, rēlā | Yes | Yes | No | No | shotforgeClassic-full-swing-kit |
-| Full Swing KIT — assisted beta | Infinite Tees | rēlā for Infinite Tees | Yes | Yes | No | No | infinite-tees-full-swing-kit-rela |
+| Full Swing KIT — assisted | Infinite Tees | rēlā for Infinite Tees | Yes | Yes | No | No | infinite-tees-full-swing-kit-rela |
 | Garmin Approach R10 | Awesome Golf | Native / simulator only | Yes | Yes | No | No | awesomegolf-garmin-r10 |
 | Garmin Approach R10 | Big Splash Golf | Bundled Garmin R10 bridge | Yes | Yes | No | No | opentee-r10-direct |
 | Garmin Approach R10 | Big Splash Golf | rēlā → Open Connect | Yes | Yes | No | No | opentee-garmin-r10-rela |
@@ -146,7 +146,7 @@ A successful connection or software test is not automatically proof of a real sh
 | Garmin R10 | ShotForge | rēlā | Yes | Yes | No | No | shotforge-garmin-r10 |
 | Garmin R10 | ShotForge 2.x | ShotForge 2.x, rēlā | Yes | Yes | No | No | shotforge2-garmin-r10 |
 | Garmin R10 | ShotForge Classic | ShotForge Classic, rēlā | Yes | Yes | No | No | shotforgeClassic-garmin-r10 |
-| Garmin R10 — assisted beta | Infinite Tees | rēlā for Infinite Tees | Yes | Yes | No | No | infinite-tees-garmin-r10-rela |
+| Garmin R10 — assisted | Infinite Tees | rēlā for Infinite Tees | Yes | Yes | No | No | infinite-tees-garmin-r10-rela |
 | GolfJoy | Big Splash Golf | rēlā → Open Connect | Yes | Yes | No | No | opentee-golfjoy-rela |
 | GolfJoy | Drills Golf Sim | rēlā | Yes | Yes | No | No | drills-golfjoy-rela |
 | GolfJoy | GSV Island | rēlā → Open Connect | Yes | Yes | No | No | gsvisland-golfjoy-rela |
@@ -170,7 +170,7 @@ A successful connection or software test is not automatically proof of a real sh
 | LAON VTrack | ShotForge Classic | ShotForge Classic, VTrackToolKit (LPGAgent), VTrack → ShotForge bridge | Yes | Yes | No | No | shotforgeClassic-vtrack-bridge |
 | LAON VTrack — assisted, hardware untested | Infinite Tees | Infinite Tees VTrack Bridge (untested) | Yes | Yes | No | No | infinite-tees-vtrack-bridge |
 | LAON VTrack — automatic buttons, hardware untested | Infinite Tees | Infinite Tees VTrack Bridge (untested) | Yes | Yes | No | No | infinite-tees-vtrack-auto |
-| Nova by Open Launch — assisted beta | Infinite Tees | rēlā for Infinite Tees | Yes | Yes | No | No | infinite-tees-nova-rela |
+| Nova by Open Launch — assisted | Infinite Tees | rēlā for Infinite Tees | Yes | Yes | No | No | infinite-tees-nova-rela |
 | NVisage N1 | GSPro | NVisage N-Connect | Yes | Yes | No | No | gspro-nvisage-n1 |
 | OpenLaunch NOVA | Big Splash Golf | rēlā → Open Connect | Yes | Yes | No | No | opentee-nova-rela |
 | OpenLaunch NOVA | Drills Golf Sim | rēlā | Yes | Yes | No | No | drills-nova-rela |
@@ -191,6 +191,7 @@ A successful connection or software test is not automatically proof of a real sh
 | ProTee VX | GSPro | Native / simulator only | Yes | Yes | Yes | Yes | gspro-default |
 | ProTee VX | GSV Island | ProTee Link first, otherwise rēlā | Yes | Yes | No | No | gsvisland-protee-vx-link |
 | ProTee VX | GSV Island | rēlā + ProTeeVXPlugin Socket Relay → Open Connect, ProTeeVXPlugin.dll | Yes | Yes | No | No | gsvisland-protee-vx-rela |
+| ProTee VX | manydivots | ProTee Link first, otherwise rēlā | Yes | Yes | No | No | manydivots-protee-vx-link |
 | ProTee VX | manydivots | rēlā + ProTeeVXPlugin Socket Relay → Open Connect, ProTeeVXPlugin.dll | Yes | Yes | No | No | manydivots-protee-vx-rela |
 | ProTee VX | MaxBogey Sim | rēlā + ProTeeVXPlugin Socket Relay → Open Connect, ProTeeVXPlugin.dll | Yes | Yes | Yes | No | maxbogey-protee-vx-rela |
 | ProTee VX | Muni Golf Sim | Native / simulator only | Yes | Yes | No | No | muni-protee-openconnect |
@@ -206,8 +207,8 @@ A successful connection or software test is not automatically proof of a real sh
 | ProTee VX | ShotForge Classic | ShotForge Classic, rēlā, ProTeeVXPlugin.dll | Yes | Yes | Yes | No | shotforgeClassic-protee-rela |
 | ProTee VX | ShotForge Classic | VGPConnect, VX Connector, ShotForge Classic | Yes | Yes | No | No | shotforgeClassic-default |
 | ProTee VX | TGC 2019 | Official ProTee Labs | Yes | Yes | No | No | tgc2019-vx-labs |
-| ProTee VX — assisted beta | Infinite Tees | VX Connector for Infinite Tees | Yes | Yes | No | No | infinite-tees-protee-vx |
-| ProTee VX — automatic beta | Infinite Tees | rēlā for Infinite Tees, ProTeeVXPlugin.dll | Yes | Yes | Yes | Yes | infinite-tees-protee-rela |
+| ProTee VX — assisted | Infinite Tees | VX Connector for Infinite Tees | Yes | Yes | No | No | infinite-tees-protee-vx |
+| ProTee VX — automatic | Infinite Tees | rēlā for Infinite Tees, ProTeeVXPlugin.dll | Yes | Yes | Yes | Yes | infinite-tees-protee-rela |
 | Rapsodo MLM2PRO | Awesome Golf | Native / simulator only | Yes | Yes | No | No | awesomegolf-rapsodo-mlm2pro |
 | Rapsodo MLM2PRO | Big Splash Golf | MLM2PRO Connector | Yes | Yes | No | No | opentee-mlm2pro-community |
 | Rapsodo MLM2PRO | Big Splash Golf | rēlā + MLM2PRO USB plug-in → Open Connect, MLM2ProPlugin.dll | Yes | Yes | No | No | opentee-mlm2pro-usb-rela |
@@ -227,7 +228,7 @@ A successful connection or software test is not automatically proof of a real sh
 | Rapsodo MLM2PRO | ShotForge Classic | ShotForge Classic, rēlā for Rapsodo MLM2PRO (USB), MLM2ProPlugin.dll | Yes | Yes | No | No | shotforgeClassic-mlm2pro-usb-rela |
 | Rapsodo MLM2PRO | ShotForge Classic | ShotForge Classic, rēlā, MLM2ProPlugin.dll | Yes | Yes | No | No | shotforgeClassic-rapsodo-mlm2pro |
 | Rapsodo MLM2PRO via Assistant | Awesome Golf | Native / simulator only | Yes | Yes | No | No | awesomegolf-rapsodo-mlm2pro-assistant |
-| Rapsodo MLM2PRO — assisted beta | Infinite Tees | MLM2PRO Bluetooth connector for Infinite Tees | Yes | Yes | No | No | infinite-tees-mlm2pro-bluetooth |
+| Rapsodo MLM2PRO — assisted | Infinite Tees | MLM2PRO Bluetooth connector for Infinite Tees | Yes | Yes | No | No | infinite-tees-mlm2pro-bluetooth |
 | Rapsodo MLM2XPRO | Awesome Golf | Native / simulator only | Yes | Yes | No | No | awesomegolf-rapsodo-mlm2xpro |
 | SkyTrak + | GSPro | SkyTrak with OpenSkyPlus2 | Yes | Yes | No | No | gspro-skytrak-plus |
 | SkyTrak Max | Big Splash Golf | rēlā → Open Connect | Yes | Yes | No | No | opentee-skytrak-max-rela |
@@ -249,7 +250,7 @@ A successful connection or software test is not automatically proof of a real sh
 | SkyTrak OG | ShotForge 2.x | ShotForge 2.x, rēlā | Yes | Yes | No | No | shotforge2-skytrak-og |
 | SkyTrak OG | ShotForge Classic | ShotForge Classic, rēlā | Yes | Yes | No | No | shotforgeClassic-skytrak-og |
 | SkyTrak OG | TGC 2019 | Official SkyTrak TGC Interface | Yes | Yes | No | No | tgc2019-skytrak-og-official |
-| SkyTrak — assisted beta | Infinite Tees | rēlā for Infinite Tees | Yes | Yes | No | No | infinite-tees-skytrak-rela |
+| SkyTrak — assisted | Infinite Tees | rēlā for Infinite Tees | Yes | Yes | No | No | infinite-tees-skytrak-rela |
 | SkyTrak+ | Big Splash Golf | rēlā → Open Connect | Yes | Yes | No | No | opentee-skytrak-plus-rela |
 | SkyTrak+ | Drills Golf Sim | rēlā | Yes | Yes | No | No | drills-skytrak-plus-rela |
 | SkyTrak+ | GSV Island | rēlā → Open Connect | Yes | Yes | No | No | gsvisland-skytrak-plus-rela |
@@ -261,8 +262,8 @@ A successful connection or software test is not automatically proof of a real sh
 | SkyTrak+ | ShotForge 2.x | ShotForge 2.x, rēlā | Yes | Yes | No | No | shotforge2-skytrak-plus |
 | SkyTrak+ | ShotForge Classic | ShotForge Classic, rēlā | Yes | Yes | No | No | shotforgeClassic-skytrak-plus |
 | SkyTrak+ | TGC 2019 | Official SkyTrak+ TGC Interface | Yes | Yes | No | No | tgc2019-skytrak-plus-official |
-| SkyTrak+ — assisted beta | Infinite Tees | rēlā for Infinite Tees | Yes | Yes | No | No | infinite-tees-skytrak-plus-rela |
-| Square HE — assisted beta | Infinite Tees | rēlā for Infinite Tees | Yes | Yes | No | No | infinite-tees-square-he-rela |
+| SkyTrak+ — assisted | Infinite Tees | rēlā for Infinite Tees | Yes | Yes | No | No | infinite-tees-skytrak-plus-rela |
+| Square HE — assisted | Infinite Tees | rēlā for Infinite Tees | Yes | Yes | No | No | infinite-tees-square-he-rela |
 | Square Home Edition | Awesome Golf | Native / simulator only | Yes | Yes | No | No | awesomegolf-square-home |
 | Square Home Edition | Big Splash Golf | Bundled Square Golf bridge | Yes | Yes | No | No | opentee-square-home-direct |
 | Square Home Edition | Big Splash Golf | rēlā → Open Connect | Yes | Yes | No | No | opentee-square-he-rela |
@@ -297,7 +298,7 @@ A successful connection or software test is not automatically proof of a real sh
 | Square Omni | ShotForge 2.x | ShotForge 2.x, rēlā | Yes | Yes | No | No | shotforge2-square-omni |
 | Square Omni | ShotForge Classic | ShotForge Classic, rēlā | Yes | Yes | No | No | shotforgeClassic-square-omni |
 | Square Omni | Square Golf | Square Golf Launcher, Square Golf | Yes | Yes | No | No | square-golf-omni |
-| Square Omni — automatic beta | Infinite Tees | rēlā for Infinite Tees | Yes | Yes | Yes | Yes | infinite-tees-square-omni-rela |
+| Square Omni — automatic | Infinite Tees | rēlā for Infinite Tees | Yes | Yes | Yes | Yes | infinite-tees-square-omni-rela |
 | Uneekor | GSPro | Uneekor standalone connector (SimAdmin; select your installed EXE), Uneekor Third-party Connector | Yes | Yes | No | No | gspro-simadmin-uneekor |
 | Uneekor | GSV Island | rēlā + Uneekor community plug-in → Open Connect, OtherUneekorPlugin.dll | Yes | Yes | No | No | gsvisland-uneekor-plugin-rela |
 | Uneekor | GSV Island | Uneekor VIEW (subscription) | Yes | Yes | No | No | gsvisland-uneekor-view |
@@ -349,7 +350,7 @@ For rows marked Yes, configuration validation and the ChatGPT export/import/prev
 - **drills-web-protee-rela**: 1 November 2026: desktop to Web VX two shots and Web to desktop VX one shot confirmed with balls and data. Web opened fullscreen on projector; dedicated browser, bridge and managed connector cleanup tested without shots. Login persisted. No new clean-install/reboot hardware checklist; Verified not granted. 2026-11-17: The live startup and safe aim input passed. The operator separately reported a real shot in the web range. The release acceptance run used no shots. The owner subsequently reconfirmed real VX shot registration on this route. 24 November: the operator again confirmed real shots in Open Range after starting the VX tile from the internal 18.26.19 test Hub. The browser and bridge opened, but the Hub reported DeviceConnectionFailed at step 33 after 236 seconds. Shot delivery passed and full automatic startup acceptance remains open (internal session 20261124-154028-19bb88b8).
   - Verified: 1–2 November and 24 November: actual VX shots registered in the exact Drills Web Bridge workflow. Earlier tests documented start, desktop/Web switching and managed shutdown. The owner and release management approved Verified on the combined evidence; the Hub readiness timeout is a separate known limitation.
   - The Hub can report a startup timeout even when Drills Web is playable. This behavior is separate from verified shot delivery.
-- **gspro-default**: Operator confirmed ProTee VX to GSPro startup and software switching worked. Local development setup; closed-beta clean installation and reboot checklist pending. 2026-11-17: Started and returned to GSPro with the VX. Safe aim input was delivered. The release acceptance run used no shots.
+- **gspro-default**: Operator confirmed ProTee VX to GSPro startup and software switching worked. Local development setup; clean installation and reboot checklist pending. 2026-11-17: Started and returned to GSPro with the VX. Safe aim input was delivered. The release acceptance run used no shots.
   - Verified: 17 and 24 November: native VX route started, detected the ball and switched back successfully. On 24 November the operator confirmed real shots on this installed and tested route.
 - **maxbogey-protee-vx-rela**: 2026-12-04 on internal 18.26.29: MaxBogey Sim 1.0.5 accepted the local rēlā 0.1.4.2 Open Connect connection. ProTee Labs 1.12.21.0 was connected to the rēlā ProTee plugin in Socket Relay mode and rēlā showed Ready. The operator confirmed a real shot from the VX hitting area on the MaxBogey driving range while GSPro and GSPconnect were closed.
   - Assisted route. Use Connect > Other monitor in MaxBogey. Labs opened GSPro during the initial test startup on a PC with GSPro installed. A clean start on a PC without GSPro remains to be checked.
@@ -360,13 +361,13 @@ For rows marked Yes, configuration validation and the ChatGPT export/import/prev
   - Verified: 17 and 24 November: actual game and automatic Labs connection, GSPro round trip and game/launcher close. Operator confirms real VX shots. Manual window selection may occasionally be needed.
   - PurePlay may occasionally lose focus after startup. Use Back to PurePlay in FluJado Remote or select the PurePlay window.
 - **shotforge-protee-rela**: 26 October 2026: project owner confirms practical operation of the exact ProTee VX / rela / ShotForge route. This is not completion of the Verified hardware checklist.
-- **shotforge-default**: Operator tested a real shot and later confirmed ProTee VX switching worked. Readiness and connector restart fixes were tested locally; the earlier clean-install beta checklist was outside the recorded test.
+- **shotforge-default**: Operator tested a real shot and later confirmed ProTee VX switching worked. Readiness and connector restart fixes were tested locally; the earlier clean-install checklist was outside the recorded test.
   - Verified: The owner confirmed real VX shots and successful switching on this ShotForge route. The recorded route uses ProTee Labs, VGPConnect and VX Connector. The versioned ShotForge Classic and 2.x alternatives are separate profiles.
 - **shotforge2-protee-direct**: 2026-11-17: Classic to 2.x passed after the VX restart, with safe aim input delivered. The release acceptance run used no shots.
 - **shotforgeClassic-protee-rela**: 2026-11-17: Classic started after switching. This profile has no Play shortcuts. The release acceptance run used no shots.
-- **infinite-tees-protee-rela**: 2026-10-17: beta.14 assisted Hub workflow tested locally with ProTee VX, Infinite Tees Flat Range and a separate rela test installation. Device and simulator both reported Connected and Ready. A real shot appeared correctly in Infinite Tees, confirmed by the operator. Clean-install and reboot were outside this trial. 2026-10-17 beta.15 local startup/switch follow-up: automatic device/simulator connection without Continue, switching to the existing GSPro/ProTee VX route and back passed. No new real-shot test in this follow-up; no GSPro/Square Omni hardware claim.
-  - Verified: The 17 October beta.14 trial confirmed a real VX shot via rēlā and the ProTee VX plug-in. The beta.15 follow-up verified the automatic start/connection and GSPro round trip on that rēlā route. The owner reconfirmed physical shot registration. On 1 December, FluJado 18.26.23 with the current game path configured started Infinite Tees 2.0.9, build 1055 (launcher 0.1.9) and connected via ProTee Labs 1.12.20.1 and rēlā 0.1.4.2. Infinite Tees registered two real VX shots.
-  - After moving to the final-beta installation, point an existing tile at the newly installed game if it still uses the old download. Flat Range moved from the projector to the primary monitor in one launch.
+- **infinite-tees-protee-rela**: 2026-10-17: assisted Hub workflow tested locally with ProTee VX, Infinite Tees Flat Range and a separate rela test installation. Device and simulator both reported Connected and Ready. A real shot appeared correctly in Infinite Tees, confirmed by the operator. Clean-install and reboot were outside this trial. 2026-10-17, later version, local startup/switch follow-up: automatic device/simulator connection without Continue, switching to the existing GSPro/ProTee VX route and back passed. No new real-shot test in this follow-up; no GSPro/Square Omni hardware claim.
+  - Verified: The 17 October trial confirmed a real VX shot via rēlā and the ProTee VX plug-in. The follow-up verified the automatic start/connection and GSPro round trip on that rēlā route. The owner reconfirmed physical shot registration. On 1 December, FluJado 18.26.23 with the current game path configured started Infinite Tees 2.0.9, build 1055 (launcher 0.1.9) and connected via ProTee Labs 1.12.20.1 and rēlā 0.1.4.2. Infinite Tees registered two real VX shots.
+  - After installing the current Infinite Tees version, point an existing tile at the newly installed game if it still uses the old download. Flat Range moved from the projector to the primary monitor in one launch.
 - **awesomegolf-default**: Project owner confirms Square Omni / Awesome Golf practical testing. Status retained on 26 October 2026; no additional real-shot, reboot or certification claim is inferred from this update.
   - Verified: 24 November: automatic native Omni selection, fullscreen Optoma practice, Ready to Hit and user-confirmed real shots. PurePlay-to-Awesome Golf switch verified.
 - **opentee-omni-square-bridge**: 2026-12-04 on OpenTeeGolf Unreal 0.38.0: the simulator's bundled Square Golf bridge connected to the Omni, reported ready and recorded the user-confirmed shot (52 yd carry) on the driving range.
@@ -387,9 +388,9 @@ For rows marked Yes, configuration validation and the ChatGPT export/import/prev
   - PurePlay may occasionally lose focus after startup. Use Back to PurePlay in FluJado Remote or select the PurePlay window.
 - **shotforge-square-omni**: Operator confirmed the installed rela connection and startup route worked locally. The earlier full clean-install and reboot checklist was outside the recorded test. The owner separately confirmed real shots.
   - Verified: The owner confirmed that the installed ShotForge launcher/game flow and its rēlā configuration worked locally, and explicitly confirmed real Omni shots. No versioned Classic or 2.x profile inherits that evidence.
-- **infinite-tees-square-omni-rela**: 2026-10-17: beta.14 assisted Hub workflow tested locally with Square Omni, Infinite Tees Flat Range and a separate rela test installation. Device and simulator both reported Connected and Ready. A real shot appeared correctly in Infinite Tees, confirmed by the operator. Clean-install and reboot were outside this trial. 2026-10-17 beta.15 local startup/switch follow-up: automatic device/simulator connection without Continue, switching to the existing GSPro/ProTee VX route and back passed. No new real-shot test in this follow-up; no GSPro/Square Omni hardware claim.
-  - Verified: The 17 October trial confirmed a real Omni shot in the rēlā route. The beta.15 follow-up verified automatic connection and the switch round trip. The owner reconfirmed physical shot registration. On 1 December, FluJado 18.26.23 with the current game path configured switched from VX to Square Omni via rēlā 0.1.4.2 in Infinite Tees 2.0.9, build 1055 (launcher 0.1.9). Flat Range was fullscreen on the projector and registered two real Omni shots.
-  - After moving to the final-beta installation, point an existing tile at the newly installed game if it still uses the old download.
+- **infinite-tees-square-omni-rela**: 2026-10-17: assisted Hub workflow tested locally with Square Omni, Infinite Tees Flat Range and a separate rela test installation. Device and simulator both reported Connected and Ready. A real shot appeared correctly in Infinite Tees, confirmed by the operator. Clean-install and reboot were outside this trial. 2026-10-17, later version, local startup/switch follow-up: automatic device/simulator connection without Continue, switching to the existing GSPro/ProTee VX route and back passed. No new real-shot test in this follow-up; no GSPro/Square Omni hardware claim.
+  - Verified: The 17 October trial confirmed a real Omni shot in the rēlā route. The follow-up verified automatic connection and the switch round trip. The owner reconfirmed physical shot registration. On 1 December, FluJado 18.26.23 with the current game path configured switched from VX to Square Omni via rēlā 0.1.4.2 in Infinite Tees 2.0.9, build 1055 (launcher 0.1.9). Flat Range was fullscreen on the projector and registered two real Omni shots.
+  - After installing the current Infinite Tees version, point an existing tile at the newly installed game if it still uses the old download.
 - **muni-vtrack-native**: Tested by a customer: nine holes played in Muni with a VTrack.
   - Some users reported missed shots with this combination.
 

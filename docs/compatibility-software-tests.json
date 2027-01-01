@@ -1,5 +1,5 @@
 ﻿{
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "hardwareEmulation": false,
   "profiles": [
     {
@@ -1958,7 +1958,7 @@
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
-        "Clean beta.18.25 MSI live VX workflow. Startup and the return to GSPro passed after the VX restart. The Remote direction retry delivered one tap."
+        "Clean 18.25 MSI live VX workflow. Startup and the return to GSPro passed after the VX restart. The Remote direction retry delivered one tap."
       ],
       "softwareTestDate": "2026-11-17"
     },
@@ -1982,7 +1982,7 @@
         "Configuration validation",
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip",
-        "Clean beta.18.25 MSI live VX workflow. Open Range loaded and the safe aim input was delivered."
+        "Clean 18.25 MSI live VX workflow. Open Range loaded and the safe aim input was delivered."
       ],
       "softwareTestDate": "2026-11-17"
     },
@@ -2005,7 +2005,7 @@
         "Configuration validation",
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip",
-        "Clean beta.18.25 MSI live VX workflow. The live startup and safe aim input passed. The operator separately reported a real shot in the web range."
+        "Clean 18.25 MSI live VX workflow. The live startup and safe aim input passed. The operator separately reported a real shot in the web range."
       ],
       "softwareTestDate": "2026-11-17"
     },
@@ -2028,7 +2028,7 @@
         "Configuration validation",
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip",
-        "Clean beta.18.25 MSI live VX workflow. Started and returned to GSPro with the VX. Safe aim input was delivered."
+        "Clean 18.25 MSI live VX workflow. Started and returned to GSPro with the VX. Safe aim input was delivered."
       ],
       "softwareTestDate": "2026-11-17"
     },
@@ -2053,6 +2053,17 @@
         "Proposal preview and apply round-trip"
       ],
       "softwareTestDate": "2026-12-29"
+    },
+    {
+      "profileId": "manydivots-protee-vx-link",
+      "flowPrepared": true,
+      "softwareTested": true,
+      "softwareTestScope": [
+        "Configuration validation",
+        "ChatGPT context export and request import",
+        "Proposal preview and apply round-trip"
+      ],
+      "softwareTestDate": "2027-01-01"
     },
     {
       "profileId": "manydivots-protee-vx-rela",
@@ -2096,7 +2107,7 @@
         "Configuration validation",
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip",
-        "Clean beta.18.25 MSI live VX workflow. The simulator launched on the projector and the safe aim input was delivered."
+        "Clean 18.25 MSI live VX workflow. The simulator launched on the projector and the safe aim input was delivered."
       ],
       "softwareTestDate": "2026-11-17"
     },
@@ -2119,7 +2130,7 @@
         "Configuration validation",
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip",
-        "Clean beta.18.25 MSI live VX workflow. PurePlay to ProTee Labs passed. The video-forward command was delivered."
+        "Clean 18.25 MSI live VX workflow. PurePlay to ProTee Labs passed. The video-forward command was delivered."
       ],
       "softwareTestDate": "2026-11-17"
     },
@@ -2128,7 +2139,7 @@
       "flowPrepared": true,
       "softwareTested": true,
       "softwareTestScope": [
-        "Clean beta.18.25 MSI live VX workflow. The automatic VX flow and switch from PurePlay to ProTee Labs passed. Safe aim input was delivered."
+        "Clean 18.25 MSI live VX workflow. The automatic VX flow and switch from PurePlay to ProTee Labs passed. Safe aim input was delivered."
       ],
       "softwareTestDate": "2026-11-17"
     },
@@ -2173,7 +2184,7 @@
         "Configuration validation",
         "Isolated settings preparation / restoration and conflicts",
         "Exact ShotForge backend receiver and paired Labs TCP ownership",
-        "Clean beta.18.25 MSI live VX workflow. Classic to 2.x passed after the VX restart, with safe aim input delivered."
+        "Clean 18.25 MSI live VX workflow. Classic to 2.x passed after the VX restart, with safe aim input delivered."
       ],
       "softwareTestDate": "2026-11-17"
     },
@@ -2196,7 +2207,7 @@
         "Configuration validation",
         "ChatGPT context export and request import",
         "Proposal preview and apply round-trip",
-        "Clean beta.18.25 MSI live VX workflow. Classic started after switching. This profile has no Play shortcuts."
+        "Clean 18.25 MSI live VX workflow. Classic started after switching. This profile has no Play shortcuts."
       ],
       "softwareTestDate": "2026-11-17"
     },

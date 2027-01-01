@@ -1,0 +1,59 @@
+FluJado 18.26.42
+Release date: 2027-01-01
+
+This update builds on 18.26.41. We tried it on our test PC, without hitting balls. We tested the phone screen with a simulated phone and tablet, not on a real tablet. Lines below say what we only checked with automated tests or logs.
+
+### New features
+
+- manydivots: ProTee VX can now connect through ProTee Link, without rela and without GSPro. FluJado chooses ProTee Link in ProTee Labs and continues when manydivots is connected. You need the manydivots version of December 30, 2026 or newer, ProTee Labs 1.11.24, 1.12.24 or newer, and one file from ProTee. manydivots shows the steps, and the Quick Start explains it. Without that file, your tile keeps working through rela. On our test PC manydivots connected to the ProTee VX, the second time by itself. We have not hit real shots with it. This connection is a beta of manydivots and ProTee does not support it.
+- Backup & Restore now includes your own Remote Buttons. A backup from an earlier version still works: your current buttons then stay as they are.
+- ShotForge 2.2: new Remote buttons for Aim point distance, Shot camera, and the previous and next practice hole. The practice hole buttons work after you choose On-Course Practice in ShotForge.
+- Big Splash Golf: new Remote buttons for Slope colors, Hole flyover, Camera settings, Replay last shot and Take a drop. A drop costs a stroke, so your phone asks first. From Big Splash Golf 0.47 also Move ball on tee and See through trees. We have not tried Replay last shot in the simulator yet, because it needs a shot.
+
+### Improvements
+
+- If your ProTee VX does not connect, FluJado now says so on the PC and on your phone, and tells you what to check. It also does this when ProTee Labs shows the window "Connection troubleshooting". We checked the message against the logs of ProTee Labs on our test PC, not yet with a disconnected ProTee VX. With a connected ProTee VX it did not appear.
+- Before an update, FluJado checks whether there is enough free space on your drive and tells you how much it needs. This also starts with the next update. We checked this with automated tests.
+- A slow update download no longer stops after two minutes. It continues as long as data comes in, and you can cancel it. You notice this from the next update on. We checked this with a slow test server.
+- In ShotForge 2.1, the buttons for the green heat map and the free camera now have the right name. We have not tried them in ShotForge 2.1.
+- The version number no longer says "beta". This is FluJado 18.26.42. Update in the usual way from the previous version: your licence, settings and tiles stay.
+- The Infinite Tees routes are now called "assisted" or "automatic", without "beta". Tiles you already have get the new name. What was tested has not changed.
+
+### Not yet tested by us
+
+Please try these and tell us what you find.
+
+- Real shots, including ProTee VX with manydivots through ProTee Link, and everything that needs one, such as Mulligan and Replay last shot in Big Splash Golf.
+- This version on a real phone or tablet.
+- Which way Club up and Club down go in Infinite Tees and Square Golf.
+
+### In development
+
+- Marty Voice. It is not part of this version.
+
+### Known limitations
+
+- While Remote is on, FluJado keeps using part of your processor, even without a connected phone. On our test PC that was about half of one processor core or more. Turn Remote off when you do not use it.
+- Club choice and Hole map are not available in every simulator. Some simulators show a standard bag because FluJado cannot read your own bag there.
+- Club choice and Hole map expect the simulator's standard screen layout.
+- In ShotForge 2, choosing a club on your phone did not work on the range in our last test. On a course it worked.
+- Par By Design has no ready-made shortcut buttons, club choice or Hole map on your phone. In that game, ProTee VX needs rela. Launch monitors other than ProTee VX do not have a ready-made route yet.
+- For other games, and when ProTee Link is not available, ProTee VX can go through rela. With ProTee Labs 1.12.24 or 1.12.25 that needs GSPro installed on the PC. FluJado starts the GSPro connector so that ProTee Labs opens its connection. Leave the connector open. We have not tested this route without GSPro.
+- Right after pairing, your phone can show "Controls paused" for a few seconds. It continues by itself.
+- If ProTee Labs asks whether you want to update, a FluJado workflow waits for your answer. Your phone may only show that it is waiting. Look on the PC, bring ProTee Labs to the front and choose Update or Cancel.
+- The ProTee Labs 1.12.25 beta sometimes does not accept the GSPro connector. The new start order should prevent this. If it still happens on a rela route, FluJado restarts ProTee Labs once and then tells you. On the direct routes of ShotForge 2 and Muni there is no automatic restart. If it fails, start the tile again.
+- In manydivots, aiming to the right works, but your phone may not confirm it.
+- In manydivots, FluJado sometimes cannot read the current club against a bright background, for example after you aim to the side. Your phone then says so and the club stays the same. Press Club up or Club down and try again.
+- Whether Club up gives a shorter or a longer club differs per simulator. FluJado sends the simulator's shortcut and does not change the direction. In Big Splash Golf and Drills Web the buttons are called Longer club and Shorter club.
+- Big Splash Golf and MaxBogey have no Reset aim on the hole map. Tap the map again to aim somewhere else.
+- In Big Splash Golf, the aim and club buttons and a tap on the course move the ball while Move ball on tee is on. Press Move ball on tee again to go back to aiming.
+- Your current version still downloads this update. If that takes longer than two minutes, it stops. In that case, download the installer from the release page and run it over your existing installation.
+- FluJado reads from ProTee Labs whether your ProTee VX is connected. If a later version of ProTee Labs changes this, you see the earlier, more general message.
+- FluJado does not include the standalone Uneekor connector. It may no longer be available to new users.
+- Your phone needs to pair again after FluJado or Remote restarts.
+- If you uninstall FluJado and also delete all local data, the recovery copy of the last update can stay in %LOCALAPPDATA%, in a folder that starts with GolfSimHub-msi-recovery. You can delete that folder yourself after uninstalling.
+- Guided Setup places new tiles at the front of your dashboard. You can move them from the tile menu.
+
+Windows Installer 0.9.2642
+MSI size 67,571,712 bytes
+SHA-256 5ef0606a377fb3c5e4eb7e52a888aafaf627b808625e716abc44e868d9687307
