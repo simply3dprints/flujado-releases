@@ -1,21 +1,21 @@
 {
   "product": "GolfSimHub",
-  "version": "0.9.0-beta.18.26.41",
+  "version": "18.26.42",
   "installerUrl": "https://raw.githubusercontent.com/simply3dprints/flujado-releases/42795512d73fa490564c23c8c84fbc904550ee2f/downloads/FluJado-MSI-Transition-0.9.0-beta.18.24.exe",
   "sha256": "49c479fe1085f35b86980890e7c47ac29fc848cf7edae7c812b0d292e3e8cc63",
   "signingStatus": "unsigned-beta",
   "installerType": "msi",
   "legacyInstallerPurpose": "one-time-msi-transition",
   "msi": {
-    "installerUrl": "https://raw.githubusercontent.com/simply3dprints/flujado-releases/v0.9.0-beta.18.26.41/downloads/FluJado-Golf-Sim-Hub-0.9.0-beta.18.26.41.msi",
-    "sha256": "78EF7ED979323F7BCEAD414052FBBB227A2DC99E06460BFE6F643C33F6A6891B",
-    "productVersion": "0.9.2641"
+    "installerUrl": "https://raw.githubusercontent.com/simply3dprints/flujado-releases/v18.26.42/downloads/FluJado-Golf-Sim-Hub-18.26.42.msi",
+    "sha256": "5EF0606A377FB3C5E4EB7E52A888AAFAF627B808625E716ABC44E868D9687307",
+    "productVersion": "0.9.2642"
   },
-  "releaseNotesUrl": "https://raw.githubusercontent.com/simply3dprints/flujado-releases/v0.9.0-beta.18.26.41/docs/complete-early-access-18.26.41/RELEASE-NOTES.txt",
+  "releaseNotesUrl": "https://raw.githubusercontent.com/simply3dprints/flujado-releases/v18.26.42/docs/complete-early-access-18.26.42/RELEASE-NOTES.txt",
   "highlights": [
-    "Right-click or press and hold a tile to edit, move, hide or remove it.",
-    "Reset aim on the hole map now works in manydivots. Fewer wrong messages on your phone and dashboard.",
-    "ProTee VX connects more reliably: the GSPro connector is ready before ProTee Labs looks for it. Tested on our PC without hitting balls."
+    "ProTee VX can now connect to manydivots through ProTee Link, without rela.",
+    "New Remote buttons for ShotForge 2.2 and Big Splash Golf, and backups now include your own Remote Buttons.",
+    "FluJado tells you when your ProTee VX is not connected, and what to check."
   ],
-  "releasedAt": "2026-12-31"
+  "releasedAt": "2027-01-01"
 }
