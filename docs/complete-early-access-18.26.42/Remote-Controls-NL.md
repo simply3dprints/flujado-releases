@@ -27,7 +27,7 @@ Open **Smart Controls**. FluJado opent zelf het grote beeld van je simulator. St
 - **Typen:** tik eerst op het tekstvak, daarna op de toetsenbordknop.
 - **Zoomen:** gebruik twee vingers.
 - **Play:** de sneltoetsen van de simulator.
-- **Club:** kies een club, in simulators die dat ondersteunen.
+- **Club:** kies een club, in simulators die dat ondersteunen. Of **Club up** bij **Play** een kortere of een langere club geeft, verschilt per simulator. In Big Splash Golf en Drills Web heten de knoppen **Longer club** (langere club) en **Shorter club** (kortere club).
 - **Hole map:** tik op de kaart om te richten, in simulators die dat ondersteunen. **Reset aim** zet het richten terug en is alleen zichtbaar als de simulator dat kan.
 - **More:** meer sneltoetsen, het **Trackpad** en **Show FluJado**.
 
@@ -36,6 +36,12 @@ In welke simulators wij dit hebben getest, staat in [Smart Controls](SMART-CONTR
 ## 4. Eigen knoppen
 
 Kies op de pc het tandwiel en dan **Remote Buttons**. Per simulator kun je knoppen toevoegen, aanpassen, verbergen of verplaatsen. **Back to standard** zet de standaardknoppen terug.
+
+Je eigen knoppen zitten sinds FluJado 18.26.42 ook in de back-up. Die maak je met het tandwiel en dan **Backup & Restore**. Zet je een oudere back-up terug, dan blijven je huidige knoppen staan.
+
+## Zet Remote uit als je het niet gebruikt
+
+Zolang Remote aanstaat, gebruikt FluJado een deel van je processor, ook zonder telefoon. Met de schakelaar naast het telefoontje zet je Remote uit.
 
 ## Werkt het niet?
 

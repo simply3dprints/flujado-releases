@@ -32,7 +32,9 @@ Some PCs use **Smart App Control** or company rules that block unsigned files wi
 
 ## One-time update for existing installations
 
-If **Check for updates** is missing or does not work, download the official 18.26.42 MSI. Close the Hub and run this MSI over your existing installation. Open FluJado and confirm 18.26.42 in the lower-right corner. Future checks are available under the gear icon → **Help & support → Check for updates**.
+In FluJado 18.26.41 and older, an update download stops if it takes longer than two minutes. Your FluJado keeps working. In that case, install the update once with the steps below. From 18.26.42 on, a slow download continues as long as data comes in, and FluJado first checks whether your drive has enough free space.
+
+If **Check for updates** is missing or does not work, or the download stops, download the official 18.26.42 MSI. Close the Hub and run this MSI over your existing installation. Open FluJado and confirm 18.26.42 in the lower-right corner. Future checks are available under the gear icon → **Help & support → Check for updates**.
 
 ## Continue after the Trial
 

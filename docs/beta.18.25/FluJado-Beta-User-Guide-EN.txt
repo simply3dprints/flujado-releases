@@ -1,3 +1,5 @@
+This guide is for an old version (beta.18.25) and its download link is old too. For the current guides and download, go to https://flujado.com/pages/guides
+
 ## New in beta.18.25
 
 Update from 18.24 using Menu → Check for updates → Install update. On a new PC, use the MSI. Remote is off by default. See the illustrated guide in the same release folder (Remote-Controls-EN.md) for pairing, switching and Play.

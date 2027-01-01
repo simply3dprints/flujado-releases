@@ -25,6 +25,12 @@ With ProTee Labs 1.12.24 or 1.12.25, routes that connect ProTee VX through rēl�
 
 If ProTee Labs asks about an update, FluJado waits. Choose **Cancel** to continue right away, or update ProTee Labs first and start the tile again.
 
+### If FluJado says your ProTee VX is not connected
+
+The message **Your ProTee VX is not connected.** appears on the PC and on your phone when ProTee Labs reports no connection with your ProTee VX. Check that your ProTee VX is on and that its network cable is plugged in. Close ProTee Labs, also when it shows the window **Connection troubleshooting**. Then choose **Retry** on the PC.
+
+We checked this message against the logs of ProTee Labs, not yet with a disconnected ProTee VX. If it appears while your ProTee VX works, tell us.
+
 ### Par By Design with ProTee VX
 
 Install Par By Design with your own access from its maker. In Guided Setup, select **Par By Design** and **ProTee VX**. The tile opens the launcher, presses **Play** for you and connects ProTee VX through rēlā. If the launcher is updating or asks a question, finish that first and press **Play** yourself. FluJado then continues.
@@ -33,7 +39,7 @@ Install Par By Design with your own access from its maker. In Guided Setup, sele
 
 - **Smartphone switch** enables Remote Control. Follow the first-use setup and use the QR button to pair a device. Choose the gear icon and then **Remote Control Setup** or **Remote Connection Check** whenever you need them. See the [Remote Control Setup Guide](REMOTE-CONTROL-SETUP.html).
 - **Fullscreen icon** enters or exits fullscreen. **F11** toggles fullscreen. **Esc** returns to the windowed view.
-- **Gear** opens the existing menu. Select **Settings** for configuration or **Presentation** for shared-room controls.
+- **Gear** opens the menu. Select **Settings** for configuration or **Presentation** for shared-room controls.
 - **Power** opens **Exit & Shutdown**.
 - To check for updates, choose the gear icon, then **Help & support → Check for updates**.
 
@@ -55,6 +61,16 @@ To change a tile without opening Settings, right-click it on Home, or press and 
 
 Open the gear icon and choose **Remote Buttons**. Add, edit, hide or move buttons for each simulator. **Back to standard** restores the original buttons.
 
+## Back up and restore your setup
+
+1. Choose the gear icon and then **Backup & Restore**.
+2. Select **Create backup...** and choose where to save the file. Save your changes in Settings first.
+3. To go back, select **Restore backup...** and review what it contains before you confirm.
+
+A backup contains your tiles, workflows, program paths, screens, appearance and your own Remote Buttons. It does not contain your licence, your simulators or their settings.
+
+Your own Remote Buttons are included from FluJado 18.26.42. If you restore a backup from an earlier version, your current buttons stay as they are.
+
 ## If the Remote QR page does not open
 
 Open **Remote Connection Check** and expand **Firewall rule details**. FluJado distinguishes an explicit firewall block, a missing Private allow rule and Windows policy that prevents local repair. If **Fix Firewall Access** is unavailable, the status explains why and shows which reported rules need review. Use **Open Windows Firewall** to review them with a Windows administrator. A block takes precedence over an allow rule.
@@ -65,7 +81,7 @@ Use **Copy connection diagnostics** to copy a report without pairing codes, toke
 
 ## Use more than one screen
 
-Open **Settings → Display Setup**. Choose screens by number for the FluJado dashboard, golf simulator, launch monitor or connector, and other apps. **Identify displays** shows the same numbers on the connected screens. The overview updates as you make changes, and **Save changes** applies them for the next launch. Multiple roles can share one screen.
+Open **Settings → Display Setup**. Choose screens by number for the FluJado dashboard, golf simulator, launch monitor or connector, and other apps. **Identify displays** shows the same numbers on the connected screens. The overview updates as you make changes, and **Save and return to the Hub** applies them for the next launch. Multiple roles can share one screen.
 
 In **Tiles & screens**, use **Open this tile on** to select a screen for a specific tile. In **Apps & connectors**, use **Open this app on** for a particular program. **Use default display** returns to the appropriate role. A disconnected screen preference stays saved. FluJado can open the dashboard on the Windows primary screen until the preferred screen returns.
 
@@ -128,6 +144,6 @@ Open **Help & support → Check for updates** from the gear menu or choose **Che
 
 ## Hub keyboard shortcuts
 
-Use Left and Right to browse, Enter to open a tile, F11 for fullscreen, Esc for windowed view, Backspace to go back and Ctrl+Alt+H to bring FluJado forward. The configured shortcuts are shown at the bottom of the dashboard. Simulator shortcuts are listed by active game in Remote Play and in the [compatibility catalog](../../COMPATIBILITY.md).
+Use Left and Right to browse, Enter to open a tile, F11 for fullscreen, Esc for windowed view, Backspace to go back and Ctrl+Alt+H to bring FluJado forward. The configured shortcuts are shown at the bottom of the dashboard. Simulator shortcuts are listed by active game on the **Play** tab in FluJado Remote and in the [compatibility catalog](../../COMPATIBILITY.md).
 
 For assistance, contact support@flujado.com.

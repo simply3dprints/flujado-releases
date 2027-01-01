@@ -55,8 +55,20 @@ Close an open club list in GSPro before you choose a club on your phone.
 2. Tap the place you want to aim at. Use **+** and **−** to zoom.
 3. Select **Reset aim** to return to the standard aim. You see this button only when the simulator supports it.
 
-## Other simulators
+## New buttons in ShotForge 2.2 and Big Splash Golf
 
+You find these on the **Play** tab.
+
+| Simulator | Buttons | Good to know |
+|---|---|---|
+| ShotForge 2.2 | **Aim point distance**, **Shot camera** | Only in ShotForge 2.2 or newer |
+| ShotForge 2.2 | **Previous practice hole**, **Next practice hole** | Choose **On-Course Practice** in ShotForge first |
+| Big Splash Golf | **Slope colors**, **Hole flyover**, **Camera settings** | |
+| Big Splash Golf | **Replay last shot** | We have not tried this yet, because it needs a shot |
+| Big Splash Golf | **Take a drop (+1 stroke)** | Costs a stroke, so your phone asks you to confirm |
+| Big Splash Golf 0.47 or newer | **Move ball on tee**, **See through trees** | Use **Move ball on tee** before the tee shot and press it again when you are done |
+
+## Other simulators
 
 | What | Tested by us in |
 |---|---|
@@ -87,6 +99,7 @@ If a tap does not do what you expect, tell us which simulator and screen you use
 | No club in the simulator. | Select **Club down** once, then choose your club. |
 | Not sent. Tap again. | The image changed while you tapped. Tap again. |
 | The image is less sharp than before | Your PC or Wi-Fi may be slow. FluJado is designed to try the sharp image again later. |
+| Your ProTee VX is not connected. | Check that your ProTee VX is on and that its network cable is plugged in. Close ProTee Labs, also when it shows the window **Connection troubleshooting**. Then choose **Retry** on the PC. |
 | Waiting for ProTee Labs to open… | ProTee Labs may be asking about an update. Look on the PC, bring ProTee Labs to the front and choose **Update** or **Cancel**. |
 
 ## Marty Voice
